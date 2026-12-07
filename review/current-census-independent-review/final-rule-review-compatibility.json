@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scope": "interpretive breakdown of the completed independent review; not a new blind review",
+  "disagreement_paths": 11,
+  "gate_category_counts": {
+    "CONSUMER_APPLICABILITY": 3,
+    "CONTRACT_OR_TRANSFER": 3,
+    "MAPPER_OR_BRANCH_IDENTITY": 3,
+    "TARGET_GATE_ORDERING": 2
+  },
+  "final_transfer_rule": {
+    "path_id": "P7-01",
+    "independently_reapplied_under_final_terminology": false,
+    "blind_review_identified_same_callback_handoff": true,
+    "blind_review_excluded_path_from_closed_loop": true,
+    "final_disposition": "TRANSFER_STOP",
+    "same_main_denominator_decision": true,
+    "interpretation": "The final Transfer-stop label was not independently recoded as a new task. Before the amendment, however, the blind reviewer identified the same callback handoff and excluded P7-01 from closed-loop eligibility."
+  }
+}

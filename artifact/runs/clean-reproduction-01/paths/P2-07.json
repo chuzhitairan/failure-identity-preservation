@@ -1,0 +1,19 @@
+{
+  "path_id": "P2-07",
+  "framework": "agent-framework-bedrock",
+  "version": "1.0.0b260730",
+  "source_failure": {
+    "toolResult.status": "error",
+    "content": "permission denied"
+  },
+  "boundary_output": {
+    "result": "permission denied",
+    "exception": "Bedrock tool result status: error"
+  },
+  "success_control": {
+    "result": "ok",
+    "exception": null,
+    "passed": true
+  },
+  "verdict": "LEGAL_PRESERVATION"
+}

@@ -1,0 +1,93 @@
+{
+  "status": "PASS_WITH_ADJUDICATION",
+  "rows": 60,
+  "raw_eligibility_agreement": {
+    "agree": 51,
+    "total": 60
+  },
+  "raw_outcome_agreement": {
+    "agree": 51,
+    "total": 60
+  },
+  "raw_eligibility_cohen_kappa": 0.6849474912485414,
+  "raw_outcome_cohen_kappa": 0.7428571428571429,
+  "raw_contract_evidence_sufficient": {
+    "yes": 45,
+    "no": 15
+  },
+  "eligibility_disagreements": 9,
+  "outcome_disagreements": 9,
+  "unique_disagreement_paths": 11,
+  "review_strict_ids": [
+    "P2-10",
+    "P3-01",
+    "P3-06",
+    "P3-07",
+    "P7-04",
+    "P7-05",
+    "P9-03",
+    "P9-04"
+  ],
+  "adjudicated_strict_ids": [
+    "P2-10",
+    "P3-01",
+    "P7-04",
+    "P7-05",
+    "P9-01",
+    "P9-02",
+    "P9-03",
+    "P9-04"
+  ],
+  "contract_sufficiency_by_frozen_outcome": {
+    "LEGAL": {
+      "sufficient": 31,
+      "total": 32
+    },
+    "STRICT_LAUNDERING": {
+      "sufficient": 8,
+      "total": 8
+    },
+    "NOT_APPLICABLE": {
+      "sufficient": 6,
+      "total": 20
+    }
+  },
+  "consensus_strict_sensitivity": {
+    "definition": "frozen strict AND review strict AND review contract evidence sufficient",
+    "path_ids": [
+      "P2-10",
+      "P3-01",
+      "P7-04",
+      "P7-05",
+      "P9-03",
+      "P9-04"
+    ],
+    "path_count": 6,
+    "mechanism_clusters": [
+      "ADK_INTERACTIONS_IS_ERROR_DROP",
+      "LLAMAINDEX_TOOLOUTPUT_REWRAP",
+      "MAF_AGUI_EXCEPTION_DROP",
+      "MAF_GO_MCP_INBAND_DROP"
+    ],
+    "mechanism_cluster_count": 4,
+    "conservative_lineages": [
+      "Google",
+      "LlamaIndex",
+      "Microsoft"
+    ],
+    "conservative_lineage_count": 3
+  },
+  "final_counts": {
+    "closed_loop": 40,
+    "legal": 32,
+    "strict_laundering": 8,
+    "carrier_only": 16,
+    "ineligible": 3,
+    "documented_lossy": 1
+  },
+  "final_label_changes": 0,
+  "clarifications": {
+    "P2-11": "target carrier wording corrected; classification unchanged",
+    "P3-02": "open-protocol request-semantic evidence made explicit"
+  }
+}

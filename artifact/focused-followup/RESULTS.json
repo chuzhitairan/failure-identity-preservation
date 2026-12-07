@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "go_target_cells": 90,
+  "same_as_wrapper": 90,
+  "decision_changes_by_limit": {
+    "0": 26,
+    "1": 12,
+    "3": 1
+  },
+  "wrapper_unchanged": true,
+  "FC1_connected_conditions": 3,
+  "FC2_original_conditions": 4,
+  "FC2_target_regression_conditions": 4,
+  "native_packages_passed": 2,
+  "scope": "Two known preservation scopes; no upgrade of all 31 historical records; no discovery or annotation accuracy evaluation",
+  "raw_sha256": {
+    "artifact/focused-followup/raw/go-native-run.json": "ed5c092c784acba8b1c2ff31ce5759a08efbc369b75acf6339c532c7921a0759",
+    "artifact/focused-followup/raw/go-target-controls.log": "839aa2583b059e62750aa8048d8ecb280febf79e2b445d01af2af4ec4e378f63",
+    "artifact/focused-followup/raw/go-target-matrix.log": "d2949e273b31bbe98bcd58b0c225356a4ed446cf1cf833119388d35e8be2bf03",
+    "artifact/focused-followup/raw/go-target-packages.log": "2826d777bc241636d54459a435c253066c6cac0f28b4d92fbf487cf696726450",
+    "artifact/focused-followup/raw/go-target-run.json": "94c807465cad58b8c6719cecb47ee1f8c6fb9019d2f6d34fe243d40497462eff",
+    "artifact/focused-followup/raw/native-go-control.log": "9b93840c930c4da6addc98052ac1809dc167d5cb4e09481011718c372aec1654",
+    "artifact/focused-followup/raw/pydantic-connected.json": "706724b6b3b96b260631d85935be8667398585ff019e4f3be4e5d2482ed56d89"
+  }
+}

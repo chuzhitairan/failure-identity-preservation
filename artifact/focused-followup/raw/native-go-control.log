@@ -1,0 +1,16 @@
+=== RUN   TestFocusedNativeControl
+=== RUN   TestFocusedNativeControl/failed_true_limit_0
+    research_focused_control_test.go:48: FOCUSED_CONTROL failed=true limit=0 stopped=true continued=false target_error=not_observed_before_stop
+=== RUN   TestFocusedNativeControl/failed_true_limit_1
+    research_focused_control_test.go:48: FOCUSED_CONTROL failed=true limit=1 stopped=false continued=true target_error=true
+=== RUN   TestFocusedNativeControl/failed_false_limit_0
+    research_focused_control_test.go:48: FOCUSED_CONTROL failed=false limit=0 stopped=false continued=true target_error=false
+=== RUN   TestFocusedNativeControl/failed_false_limit_1
+    research_focused_control_test.go:48: FOCUSED_CONTROL failed=false limit=1 stopped=false continued=true target_error=false
+--- PASS: TestFocusedNativeControl (0.00s)
+    --- PASS: TestFocusedNativeControl/failed_true_limit_0 (0.00s)
+    --- PASS: TestFocusedNativeControl/failed_true_limit_1 (0.00s)
+    --- PASS: TestFocusedNativeControl/failed_false_limit_0 (0.00s)
+    --- PASS: TestFocusedNativeControl/failed_false_limit_1 (0.00s)
+PASS
+ok  	github.com/microsoft/agent-framework-go/agent/harness/toolautocall	0.496s

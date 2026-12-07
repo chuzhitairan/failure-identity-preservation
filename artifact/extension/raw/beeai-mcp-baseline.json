@@ -1,0 +1,201 @@
+{
+  "project": "BeeAI Framework TypeScript",
+  "verdict": "STRICT_CANDIDATE",
+  "source_patched": false,
+  "tool_calling_agent_rows": [
+    {
+      "condition": "observed-failure",
+      "source_is_error": true,
+      "target_tool_message_output_type": "text",
+      "target_tool_message_output_value": "{\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"boom\"}]}",
+      "target_tool_call_id": "call_mcp",
+      "diagnostic_text_preserved": true,
+      "target_tool_message": {
+        "role": "tool",
+        "content": [
+          {
+            "type": "tool-result",
+            "toolCallId": "call_mcp",
+            "toolName": "demo_mcp",
+            "output": {
+              "type": "text",
+              "value": "{\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"boom\"}]}"
+            }
+          }
+        ]
+      },
+      "final_text": "done"
+    },
+    {
+      "condition": "preserved-failure",
+      "source_is_error": true,
+      "target_tool_message_output_type": "error-text",
+      "target_tool_message_output_value": "ToolError: [{\"type\":\"text\",\"text\":\"boom\"}]",
+      "target_tool_call_id": "call_mcp",
+      "diagnostic_text_preserved": true,
+      "target_tool_message": {
+        "role": "tool",
+        "content": [
+          {
+            "type": "tool-result",
+            "toolCallId": "call_mcp",
+            "toolName": "demo_mcp",
+            "output": {
+              "type": "error-text",
+              "value": "ToolError: [{\"type\":\"text\",\"text\":\"boom\"}]"
+            }
+          }
+        ]
+      },
+      "final_text": "done"
+    },
+    {
+      "condition": "successful-explicit",
+      "source_is_error": false,
+      "target_tool_message_output_type": "text",
+      "target_tool_message_output_value": "{\"isError\":false,\"content\":[{\"type\":\"text\",\"text\":\"ok\"}]}",
+      "target_tool_call_id": "call_mcp",
+      "diagnostic_text_preserved": true,
+      "target_tool_message": {
+        "role": "tool",
+        "content": [
+          {
+            "type": "tool-result",
+            "toolCallId": "call_mcp",
+            "toolName": "demo_mcp",
+            "output": {
+              "type": "text",
+              "value": "{\"isError\":false,\"content\":[{\"type\":\"text\",\"text\":\"ok\"}]}"
+            }
+          }
+        ]
+      },
+      "final_text": "done"
+    },
+    {
+      "condition": "successful-default",
+      "source_is_error": null,
+      "target_tool_message_output_type": "text",
+      "target_tool_message_output_value": "{\"content\":[{\"type\":\"text\",\"text\":\"ok-default\"}]}",
+      "target_tool_call_id": "call_mcp",
+      "diagnostic_text_preserved": true,
+      "target_tool_message": {
+        "role": "tool",
+        "content": [
+          {
+            "type": "tool-result",
+            "toolCallId": "call_mcp",
+            "toolName": "demo_mcp",
+            "output": {
+              "type": "text",
+              "value": "{\"content\":[{\"type\":\"text\",\"text\":\"ok-default\"}]}"
+            }
+          }
+        ]
+      },
+      "final_text": "done"
+    },
+    {
+      "condition": "failed-empty",
+      "source_is_error": true,
+      "target_tool_message_output_type": "text",
+      "target_tool_message_output_value": "{\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"\"}]}",
+      "target_tool_call_id": "call_mcp",
+      "diagnostic_text_preserved": true,
+      "target_tool_message": {
+        "role": "tool",
+        "content": [
+          {
+            "type": "tool-result",
+            "toolCallId": "call_mcp",
+            "toolName": "demo_mcp",
+            "output": {
+              "type": "text",
+              "value": "{\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"\"}]}"
+            }
+          }
+        ]
+      },
+      "final_text": "done"
+    },
+    {
+      "condition": "success-error-words",
+      "source_is_error": false,
+      "target_tool_message_output_type": "text",
+      "target_tool_message_output_value": "{\"isError\":false,\"content\":[{\"type\":\"text\",\"text\":\"error failed permission denied\"}]}",
+      "target_tool_call_id": "call_mcp",
+      "diagnostic_text_preserved": true,
+      "target_tool_message": {
+        "role": "tool",
+        "content": [
+          {
+            "type": "tool-result",
+            "toolCallId": "call_mcp",
+            "toolName": "demo_mcp",
+            "output": {
+              "type": "text",
+              "value": "{\"isError\":false,\"content\":[{\"type\":\"text\",\"text\":\"error failed permission denied\"}]}"
+            }
+          }
+        ]
+      },
+      "final_text": "done"
+    }
+  ],
+  "requirement_agent_rows": [
+    {
+      "condition": "observed-failure",
+      "source_is_error": true,
+      "step_error": null,
+      "step_error_message": null,
+      "step_output": "{\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"boom\"}]}",
+      "iteration": 2,
+      "final_text": "done"
+    },
+    {
+      "condition": "preserved-failure",
+      "source_is_error": true,
+      "step_error": "ToolError",
+      "step_error_message": "[{\"type\":\"text\",\"text\":\"boom\"}]",
+      "step_output": "",
+      "iteration": 2,
+      "final_text": "done"
+    },
+    {
+      "condition": "successful-explicit",
+      "source_is_error": false,
+      "step_error": null,
+      "step_error_message": null,
+      "step_output": "{\"isError\":false,\"content\":[{\"type\":\"text\",\"text\":\"ok\"}]}",
+      "iteration": 2,
+      "final_text": "done"
+    },
+    {
+      "condition": "successful-default",
+      "source_is_error": null,
+      "step_error": null,
+      "step_error_message": null,
+      "step_output": "{\"content\":[{\"type\":\"text\",\"text\":\"ok-default\"}]}",
+      "iteration": 2,
+      "final_text": "done"
+    },
+    {
+      "condition": "failed-empty",
+      "source_is_error": true,
+      "step_error": null,
+      "step_error_message": null,
+      "step_output": "{\"isError\":true,\"content\":[{\"type\":\"text\",\"text\":\"\"}]}",
+      "iteration": 2,
+      "final_text": "done"
+    },
+    {
+      "condition": "success-error-words",
+      "source_is_error": false,
+      "step_error": null,
+      "step_error_message": null,
+      "step_output": "{\"isError\":false,\"content\":[{\"type\":\"text\",\"text\":\"error failed permission denied\"}]}",
+      "iteration": 2,
+      "final_text": "done"
+    }
+  ]
+}

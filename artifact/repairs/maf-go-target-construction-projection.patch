@@ -1,0 +1,58 @@
+diff --git a/agent/harness/toolautocall/autocall.go b/agent/harness/toolautocall/autocall.go
+index 265e55b..b83e7dc 100644
+--- a/agent/harness/toolautocall/autocall.go
++++ b/agent/harness/toolautocall/autocall.go
+@@ -22,6 +22,7 @@ import (
+ 	"github.com/microsoft/agent-framework-go/internal/slogx"
+ 	"github.com/microsoft/agent-framework-go/message"
+ 	"github.com/microsoft/agent-framework-go/tool"
++	"github.com/modelcontextprotocol/go-sdk/mcp"
+ 
+ 	"go.opentelemetry.io/otel/attribute"
+ 	"go.opentelemetry.io/otel/codes"
+@@ -1166,6 +1167,7 @@ func (f *autocall) createFunctionResultContent(result functionInvocationResult)
+ 
+ 		return &message.FunctionResultContent{
+ 			CallID: result.call.CallID,
++			Error:  mcpInBandExecutionError(functionResult),
+ 			Result: functionResult,
+ 		}
+ 	}
+@@ -1188,6 +1190,37 @@ func (f *autocall) createFunctionResultContent(result functionInvocationResult)
+ 	}
+ }
+ 
++// mcpInBandExecutionError projects an MCP tool-execution failure from the raw
++// representation preserved by mcptool into the host error state consumed by
++// the auto-call budget. The wrapper's normal-return contract remains unchanged.
++func mcpInBandExecutionError(result any) error {
++	var contents []message.Content
++	switch value := result.(type) {
++	case []message.Content:
++		contents = value
++	case message.Contents:
++		contents = []message.Content(value)
++	default:
++		return nil
++	}
++
++	for _, content := range contents {
++		if content == nil || content.Header() == nil {
++			continue
++		}
++		raw, ok := content.Header().RawRepresentation.(*mcp.CallToolResult)
++		if !ok || raw == nil || !raw.IsError {
++			continue
++		}
++		diagnostic := strings.TrimSpace(message.Contents(contents).Text())
++		if diagnostic == "" {
++			diagnostic = "MCP tool returned an in-band execution error"
++		}
++		return errors.New(diagnostic)
++	}
++	return nil
++}
++
+ // processToolApprovalResponses do the following:
+ //   - Removes all ToolApprovalRequestContent and ToolApprovalResponseContent from msgs.
+ //   - Recreates tool call content for any ToolApprovalResponseContent that hasn't been handled yet.

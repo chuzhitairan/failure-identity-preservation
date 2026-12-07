@@ -1,0 +1,35 @@
+=== RUN   TestRepairValidationAcrossErrorBudgets
+    research_repair_validation_test.go:118: expect_patched=false
+=== RUN   TestRepairValidationAcrossErrorBudgets/zero
+    research_repair_validation_test.go:166: threshold=0 comparison=error_count>threshold tool_attempts=2 stream_error=false final_turn=true
+=== RUN   TestRepairValidationAcrossErrorBudgets/one
+    research_repair_validation_test.go:166: threshold=1 comparison=error_count>threshold tool_attempts=3 stream_error=false final_turn=true
+=== RUN   TestRepairValidationAcrossErrorBudgets/default
+    research_repair_validation_test.go:166: threshold=3 comparison=error_count>threshold tool_attempts=5 stream_error=false final_turn=true
+--- PASS: TestRepairValidationAcrossErrorBudgets (0.00s)
+    --- PASS: TestRepairValidationAcrossErrorBudgets/zero (0.00s)
+    --- PASS: TestRepairValidationAcrossErrorBudgets/one (0.00s)
+    --- PASS: TestRepairValidationAcrossErrorBudgets/default (0.00s)
+=== RUN   TestRepairValidationSuccessControl
+--- PASS: TestRepairValidationSuccessControl (0.00s)
+=== RUN   TestRepairValidationConsecutiveReset
+=== RUN   TestRepairValidationConsecutiveReset/failure-success-failure
+    research_repair_validation_test.go:255: sequence=[true false true] threshold=1 tool_attempts=3 stream_error=false final_turn=true
+=== RUN   TestRepairValidationConsecutiveReset/failure-success-failure-failure
+    research_repair_validation_test.go:255: sequence=[true false true true] threshold=1 tool_attempts=4 stream_error=false final_turn=true
+--- PASS: TestRepairValidationConsecutiveReset (0.00s)
+    --- PASS: TestRepairValidationConsecutiveReset/failure-success-failure (0.00s)
+    --- PASS: TestRepairValidationConsecutiveReset/failure-success-failure-failure (0.00s)
+=== RUN   TestRepairValidationDiagnosticPreservation
+    research_repair_validation_test.go:273: diagnostic_preserved=true patched=false attempts=1
+--- PASS: TestRepairValidationDiagnosticPreservation (0.00s)
+=== RUN   TestRepairValidationPublicAgentEntryAndControls
+=== RUN   TestRepairValidationPublicAgentEntryAndControls/empty-failure
+    research_repair_validation_test.go:327: public_entry=Agent.RunText case=empty-failure patched=false is_error=true attempts=1 stopped=false second_turn=true call_id=empty-call
+=== RUN   TestRepairValidationPublicAgentEntryAndControls/error-words-success
+    research_repair_validation_test.go:327: public_entry=Agent.RunText case=error-words-success patched=false is_error=false attempts=1 stopped=false second_turn=true call_id=words-call
+--- PASS: TestRepairValidationPublicAgentEntryAndControls (0.00s)
+    --- PASS: TestRepairValidationPublicAgentEntryAndControls/empty-failure (0.00s)
+    --- PASS: TestRepairValidationPublicAgentEntryAndControls/error-words-success (0.00s)
+PASS
+ok  	github.com/microsoft/agent-framework-go/agent/harness/toolautocall	0.059s

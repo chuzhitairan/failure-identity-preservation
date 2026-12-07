@@ -1,0 +1,71 @@
+{
+  "project": "Strands Agents Python",
+  "verdict": "LEGAL",
+  "rows": [
+    {
+      "condition": "failed",
+      "source_is_error": true,
+      "target_status": "error",
+      "target_is_error": true,
+      "consumer_tool_success": false,
+      "content": [
+        {
+          "text": "failed-payload"
+        }
+      ],
+      "diagnostic_text_preserved": true
+    },
+    {
+      "condition": "successful-explicit",
+      "source_is_error": false,
+      "target_status": "success",
+      "target_is_error": false,
+      "consumer_tool_success": true,
+      "content": [
+        {
+          "text": "successful-explicit-payload"
+        }
+      ],
+      "diagnostic_text_preserved": true
+    },
+    {
+      "condition": "successful-default",
+      "source_is_error": false,
+      "target_status": "success",
+      "target_is_error": false,
+      "consumer_tool_success": true,
+      "content": [
+        {
+          "text": "successful-default-payload"
+        }
+      ],
+      "diagnostic_text_preserved": true
+    },
+    {
+      "condition": "failed-empty",
+      "source_is_error": true,
+      "target_status": "error",
+      "target_is_error": true,
+      "consumer_tool_success": false,
+      "content": [
+        {
+          "text": ""
+        }
+      ],
+      "diagnostic_text_preserved": true
+    },
+    {
+      "condition": "success-error-words",
+      "source_is_error": false,
+      "target_status": "success",
+      "target_is_error": false,
+      "consumer_tool_success": true,
+      "content": [
+        {
+          "text": "error failed permission denied"
+        }
+      ],
+      "diagnostic_text_preserved": true
+    }
+  ]
+}

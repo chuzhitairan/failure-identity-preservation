@@ -1,0 +1,47 @@
+{
+  "case_id": "R3",
+  "project": "Mastra",
+  "package_version": "1.17.3",
+  "package_entry_sha256": "F38C10EA8C563D1CE30A69A67E19CA4BE021903E660CC393C64EC733EA849BFD",
+  "native_entry": "MCPClient.listTools()->tool.execute",
+  "rows": [
+    {
+      "condition": "observed_failure",
+      "mode": "throw",
+      "source_is_error": true,
+      "consumer_class": "REJECTED",
+      "diagnostic_text_preserved": true,
+      "returned_is_error": null,
+      "error_text": "permission denied"
+    },
+    {
+      "condition": "empty_failure",
+      "mode": "throw",
+      "source_is_error": true,
+      "consumer_class": "REJECTED",
+      "diagnostic_text_preserved": false,
+      "returned_is_error": null,
+      "error_text": "MCP tool execution failed"
+    },
+    {
+      "condition": "ordinary_success",
+      "mode": "throw",
+      "source_is_error": false,
+      "consumer_class": "RESOLVED",
+      "diagnostic_text_preserved": true,
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "condition": "explicit_transfer",
+      "mode": "return",
+      "source_is_error": true,
+      "consumer_class": "RESOLVED",
+      "diagnostic_text_preserved": true,
+      "returned_is_error": true,
+      "error_text": null
+    }
+  ],
+  "disposition": "LEGAL_PRESERVATION",
+  "external_api_calls": 0
+}

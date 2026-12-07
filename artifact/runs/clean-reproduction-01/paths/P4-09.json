@@ -1,0 +1,8 @@
+{
+  "ag_ui_error_to_outcome": "failed",
+  "ag_ui_success_to_outcome": "success",
+  "api_calls": 0,
+  "failed_outcome_to_anthropic_is_error": true,
+  "path_id": "P4-09",
+  "success_outcome_to_anthropic_is_error": false
+}

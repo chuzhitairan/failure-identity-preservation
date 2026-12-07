@@ -1,0 +1,32 @@
+{
+  "freeze_date": "2026-09-11",
+  "selection_used_known_bug_reports": false,
+  "projects": [
+    {
+      "case_id": "R1",
+      "project": "Semantic Kernel",
+      "repository": "https://github.com/microsoft/semantic-kernel.git",
+      "revision": "ca40aa7226531d28a721d0ca0e451d0aaf86dafc",
+      "scope": "python MCP connector and first-party result consumer"
+    },
+    {
+      "case_id": "R2",
+      "project": "Agno",
+      "repository": "https://github.com/agno-agi/agno.git",
+      "revision": "00190384293c4626a32cdec783ba9c99b0eac152",
+      "scope": "python MCP wrapper/utilities and first-party tool-result consumer"
+    },
+    {
+      "case_id": "R3",
+      "project": "Mastra",
+      "repository": "https://github.com/mastra-ai/mastra.git",
+      "revision": "e872dd6619f3a5a46f1158b190b02f607b74d191",
+      "scope": "typescript MCP client/tool adapter and first-party agent result consumer"
+    }
+  ],
+  "shared_artifact_sha256": {
+    "protocol/failure-status-preservation-test-case.schema.json": "B84DDE533FA619305021A689CB75C0314EA2D89840632C16959C560CBDF50820",
+    "scripts/validate_failure_status_protocol.py": "A6739CAB90229B33B6B98C1F585E89C820F2113D56035A9D83058C48CE370AAB",
+    "data/protocol/cases.jsonl": "FDCD336DF4532975F5FC3DE39361DA82AE7721555520385B588BFCC5F63627A4"
+  }
+}

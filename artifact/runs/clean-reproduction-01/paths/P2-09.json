@@ -1,0 +1,16 @@
+{
+  "path_id": "P2-09",
+  "framework": "agent-framework-claude",
+  "version": "1.0.0b260813",
+  "source_failure": {
+    "ResultMessage.is_error": true,
+    "result": "permission denied"
+  },
+  "boundary_exception": "Claude API error: permission denied",
+  "success_control": {
+    "exception": null,
+    "update_count": 0,
+    "passed": true
+  },
+  "verdict": "LEGAL_PRESERVATION"
+}

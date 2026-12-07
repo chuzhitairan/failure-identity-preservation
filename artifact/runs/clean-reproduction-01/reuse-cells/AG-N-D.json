@@ -1,0 +1,22 @@
+{
+  "cell_id": "AG-N-D",
+  "framework": "autogen-agentchat",
+  "framework_version": "0.7.5",
+  "boundary": "native",
+  "policy": "default-AssistantAgent",
+  "stimulus": {
+    "kind": "IMPLEMENTATION_EXCEPTION",
+    "is_error": null,
+    "text": "E_RETRY: retry with id=good"
+  },
+  "expected_owner": "agent-loop",
+  "observed_owner": "agent-loop",
+  "model_visible_text": "[{\"content\": \"run probe\", \"source\": \"user\", \"type\": \"UserMessage\"}, {\"content\": [{\"id\": \"call-1\", \"arguments\": \"{}\", \"name\": \"probe_tool\"}], \"thought\": null, \"source\": \"probe\", \"type\": \"AssistantMessage\"}, {\"content\": [{\"content\": \"E_RETRY: retry with id=good\", \"name\": \"probe_tool\", \"call_id\": \"call-1\", \"is_error\": true}], \"type\": \"FunctionExecutionResultMessage\"}, {\"content\": \"scripted-final\", \"thought\": null, \"source\": \"probe\", \"type\": \"AssistantMessage\"}]",
+  "explicit_error_identity": true,
+  "tool_attempts": 1,
+  "violated_obligations": [],
+  "verdict": "LEGAL_RECOVERY",
+  "material_consequence": false,
+  "final_text": "scripted-final",
+  "measurement_path": "public AssistantAgent + FunctionTool + ReplayChatCompletionClient"
+}

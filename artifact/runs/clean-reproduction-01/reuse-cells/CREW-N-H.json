@@ -1,0 +1,25 @@
+{
+  "cell_id": "CREW-N-H",
+  "framework": "crewai",
+  "framework_version": "1.15.20",
+  "boundary": "native",
+  "policy": "tool_failure_policy=raise",
+  "stimulus": {
+    "kind": "IMPLEMENTATION_EXCEPTION",
+    "is_error": null,
+    "text": "E_RETRY: retry with id=good"
+  },
+  "expected_owner": "host",
+  "observed_owner": "host",
+  "model_visible_text": null,
+  "explicit_error_identity": true,
+  "failure_reason": "exception",
+  "failure_recorded": true,
+  "host_exception_type": "ToolExecutionFailedError",
+  "host_exception_message": "Tool 'probe_tool' failed: E_RETRY: retry with id=good (code: RuntimeError)",
+  "tool_attempts": 1,
+  "violated_obligations": [],
+  "verdict": "LEGAL_RECOVERY",
+  "material_consequence": false,
+  "measurement_path": "public ToolFailure detection/policy path; MCP cell also executes MCPNativeTool"
+}

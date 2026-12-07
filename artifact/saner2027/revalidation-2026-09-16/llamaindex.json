@@ -1,0 +1,69 @@
+{
+  "cluster": "LLAMAINDEX_TOOLOUTPUT_REWRAP",
+  "representative_paths": [
+    "P9-01",
+    "P9-02",
+    "P9-03",
+    "P9-04"
+  ],
+  "package_version": "0.14.24",
+  "patch": {
+    "module": "llama_index.core.tools.function_tool",
+    "source_path_suffix": "site-packages/llama_index/core/tools/function_tool.py",
+    "source_sha256": "a41e33f3812bda6820a4568b74d74842ae3556ca59ce060c81fd609be51fac97",
+    "patched_sha256": "925115db54fdf538a1adefe0ac8a960613beed45b65201929f996aceabfb2fef",
+    "replacements": [
+      {
+        "old_sha256": "3d2c45e8ae24db1309cab4a88d62737c962e9abf3aa19ce460b187ed33653871",
+        "new_sha256": "6b6d689c9b75b546c9d89037827e14c2299dee9eeba406ede4d4f3156a2fb5e3",
+        "occurrences": 1
+      },
+      {
+        "old_sha256": "5ec0bb578ab04e8d68c553970ccec99cf7e61985494ea7487155d8971aec2088",
+        "new_sha256": "d99132c232bde6e5b852ba74b4e01e6d9b6050c62832dfb1fa1acf0615c1d324",
+        "occurrences": 1
+      }
+    ]
+  },
+  "failure": {
+    "is_error": true,
+    "consumer_raised": "permission denied",
+    "direct_finalization_result": "AgentInput"
+  },
+  "success": {
+    "is_error": false,
+    "content": "ok",
+    "direct_finalization_result": "StopEvent"
+  },
+  "controls": {
+    "empty_failure": {
+      "is_error": true,
+      "content": "",
+      "direct_finalization_result": "AgentInput"
+    },
+    "diagnostic_word_success": {
+      "is_error": false,
+      "content": "error failed permission denied",
+      "consumer_raised": null
+    },
+    "diagnostic_text_preserved": {
+      "typed_failure": "permission denied",
+      "mcp_failure": "meta=None content=[TextContent(type='text', text='permission denied', annotations=None, meta=None)] structured_content=None is_error=True result_type='complete'"
+    },
+    "call_id_not_applicable": {
+      "reason": "FunctionTool reconstructs ToolOutput; the call identifier is owned by ToolSelection/ToolCallResult rather than this target type."
+    }
+  },
+  "mcp_public_flow": {
+    "path_id": "P9-04",
+    "factory": "McpToolSpec.to_tool_list_async",
+    "consumer": "FunctionCallingLLM.apredict_and_call",
+    "patch_application": "real FunctionTool mapper source compiled in memory and bound into the public MCP factory",
+    "failure_is_error": true,
+    "failure_consumer_raised": "meta=None content=[TextContent(type='text', text='permission denied', annotations=None, meta=None)] structured_content=None is_error=True result_type='complete'",
+    "success_is_error": false,
+    "success_consumer_raised": null
+  },
+  "repair_validation": "PASS",
+  "api_calls": 0
+}

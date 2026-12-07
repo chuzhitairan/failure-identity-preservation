@@ -1,0 +1,21 @@
+{
+  "status": "PASS_ONE_RULE_CHANGE",
+  "interpretation": "rule change, not wording-only clarification",
+  "original": {
+    "eligible_paths": 40,
+    "conforming": 32,
+    "affected": 8
+  },
+  "final": {
+    "eligible_paths": 39,
+    "conforming": 31,
+    "affected": 8
+  },
+  "transfer_stops": [
+    "P7-01"
+  ],
+  "changed_path_count": 1,
+  "affected_cluster_count_unchanged": true,
+  "conforming_success_default_paths": 25,
+  "independent_review_scope": "The reported 60-path agreement statistics describe the original task. The final analysis applies this explicit post-review rule audit and does not reuse those statistics as validation of the amended disposition."
+}

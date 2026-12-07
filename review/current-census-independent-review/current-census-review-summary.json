@@ -1,0 +1,95 @@
+{
+  "status": "READY_FOR_ADJUDICATION",
+  "rows": 60,
+  "eligibility_agreement": {
+    "agree": 51,
+    "total": 60,
+    "rate": 0.85,
+    "cohen_kappa": 0.6849474912485414,
+    "frozen_counts": {
+      "INELIGIBLE": 3,
+      "CLOSED_LOOP": 40,
+      "CARRIER_ONLY": 16,
+      "DOCUMENTED_LOSSY": 1
+    },
+    "review_counts": {
+      "DOCUMENTED_LOSSY": 3,
+      "CLOSED_LOOP": 41,
+      "CARRIER_ONLY": 15,
+      "INELIGIBLE": 1
+    },
+    "disagreement_ids": [
+      "P1-01",
+      "P1-02",
+      "P1-03",
+      "P2-11",
+      "P3-02",
+      "P3-06",
+      "P3-07",
+      "P7-01",
+      "P10-01"
+    ]
+  },
+  "outcome_agreement": {
+    "agree": 51,
+    "total": 60,
+    "rate": 0.85,
+    "cohen_kappa": 0.7428571428571429,
+    "frozen_counts": {
+      "NOT_APPLICABLE": 20,
+      "LEGAL": 32,
+      "STRICT_LAUNDERING": 8
+    },
+    "review_counts": {
+      "NOT_APPLICABLE": 19,
+      "LEGAL": 33,
+      "STRICT_LAUNDERING": 8
+    },
+    "disagreement_ids": [
+      "P1-03",
+      "P2-11",
+      "P3-02",
+      "P3-06",
+      "P3-07",
+      "P7-01",
+      "P9-01",
+      "P9-02",
+      "P10-01"
+    ]
+  },
+  "strict_set_agreement": {
+    "frozen": [
+      "P2-10",
+      "P3-01",
+      "P7-04",
+      "P7-05",
+      "P9-01",
+      "P9-02",
+      "P9-03",
+      "P9-04"
+    ],
+    "review": [
+      "P2-10",
+      "P3-01",
+      "P3-06",
+      "P3-07",
+      "P7-04",
+      "P7-05",
+      "P9-03",
+      "P9-04"
+    ],
+    "same_set": false
+  },
+  "contract_sufficiency_counts": {
+    "YES": 45,
+    "NO": 15
+  },
+  "follow_up_counts": {
+    "NO": 45,
+    "YES": 15
+  },
+  "confidence_counts": {
+    "HIGH": 45,
+    "MEDIUM": 15
+  }
+}

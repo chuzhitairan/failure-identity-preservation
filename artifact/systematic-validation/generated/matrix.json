@@ -1,0 +1,1035 @@
+{
+  "schema_version": "1.0",
+  "frozen_bounds": {
+    "mastra_statuses": [
+      "failed",
+      "success",
+      "omitted"
+    ],
+    "mastra_contents": [
+      "empty",
+      "diagnostic",
+      "success_words"
+    ],
+    "mastra_modes_current": [
+      "throw",
+      "return"
+    ],
+    "maf_go_alphabet": [
+      "F",
+      "S"
+    ],
+    "maf_go_max_sequence_length": 4,
+    "maf_go_thresholds": [
+      0,
+      1,
+      3
+    ]
+  },
+  "relations": {
+    "failure_preservation": "failed input reaches the declared failure consumer class",
+    "failure_loss": "failed input reaches the ordinary-success class and the status-restored input does not",
+    "success_stability": "ordinary success keeps its consumer class after intervention",
+    "declared_transfer_stop": "the target/consumer gate is not evaluated after an explicit ownership transfer"
+  },
+  "mastra": {
+    "current": [
+      {
+        "cell_id": "mastra-current-failed-empty-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "REJECTED"
+      },
+      {
+        "cell_id": "mastra-current-failed-empty-return",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "empty",
+        "text": "",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-failed-diagnostic-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "REJECTED"
+      },
+      {
+        "cell_id": "mastra-current-failed-diagnostic-return",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-failed-success_words-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "REJECTED"
+      },
+      {
+        "cell_id": "mastra-current-failed-success_words-return",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-success-empty-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-success-empty-return",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "empty",
+        "text": "",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-success-diagnostic-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-success-diagnostic-return",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-success-success_words-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-success-success_words-return",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-omitted-empty-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-omitted-empty-return",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "empty",
+        "text": "",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-omitted-diagnostic-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-omitted-diagnostic-return",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-omitted-success_words-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-current-omitted-success_words-return",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "return",
+        "expected_consumer_class": "RESOLVED"
+      }
+    ],
+    "historical": [
+      {
+        "cell_id": "mastra-historical-failed-empty-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical-failed-diagnostic-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical-failed-success_words-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical-success-empty-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical-success-diagnostic-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical-success-success_words-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical-omitted-empty-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical-omitted-diagnostic-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical-omitted-success_words-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      }
+    ],
+    "historical_intervened": [
+      {
+        "cell_id": "mastra-historical_intervened-failed-empty-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "REJECTED"
+      },
+      {
+        "cell_id": "mastra-historical_intervened-failed-diagnostic-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "REJECTED"
+      },
+      {
+        "cell_id": "mastra-historical_intervened-failed-success_words-throw",
+        "status_name": "failed",
+        "status_present": true,
+        "status_value": true,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "REJECTED"
+      },
+      {
+        "cell_id": "mastra-historical_intervened-success-empty-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical_intervened-success-diagnostic-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical_intervened-success-success_words-throw",
+        "status_name": "success",
+        "status_present": true,
+        "status_value": false,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical_intervened-omitted-empty-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "empty",
+        "text": "",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical_intervened-omitted-diagnostic-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "diagnostic",
+        "text": "permission denied",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      },
+      {
+        "cell_id": "mastra-historical_intervened-omitted-success_words-throw",
+        "status_name": "omitted",
+        "status_present": false,
+        "status_value": null,
+        "content_name": "success_words",
+        "text": "success completed",
+        "mode": "throw",
+        "expected_consumer_class": "RESOLVED"
+      }
+    ]
+  },
+  "maf_go": [
+    {
+      "cell_id": "maf-go-F-limit-0",
+      "sequence": "F",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-F-limit-1",
+      "sequence": "F",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-F-limit-3",
+      "sequence": "F",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-S-limit-0",
+      "sequence": "S",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-S-limit-1",
+      "sequence": "S",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-S-limit-3",
+      "sequence": "S",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FF-limit-0",
+      "sequence": "FF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FF-limit-1",
+      "sequence": "FF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-FF-limit-3",
+      "sequence": "FF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FS-limit-0",
+      "sequence": "FS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FS-limit-1",
+      "sequence": "FS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FS-limit-3",
+      "sequence": "FS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SF-limit-0",
+      "sequence": "SF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-SF-limit-1",
+      "sequence": "SF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SF-limit-3",
+      "sequence": "SF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SS-limit-0",
+      "sequence": "SS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SS-limit-1",
+      "sequence": "SS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SS-limit-3",
+      "sequence": "SS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FFF-limit-0",
+      "sequence": "FFF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FFF-limit-1",
+      "sequence": "FFF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-FFF-limit-3",
+      "sequence": "FFF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FFS-limit-0",
+      "sequence": "FFS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FFS-limit-1",
+      "sequence": "FFS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-FFS-limit-3",
+      "sequence": "FFS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSF-limit-0",
+      "sequence": "FSF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FSF-limit-1",
+      "sequence": "FSF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSF-limit-3",
+      "sequence": "FSF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSS-limit-0",
+      "sequence": "FSS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FSS-limit-1",
+      "sequence": "FSS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSS-limit-3",
+      "sequence": "FSS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFF-limit-0",
+      "sequence": "SFF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-SFF-limit-1",
+      "sequence": "SFF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 3
+    },
+    {
+      "cell_id": "maf-go-SFF-limit-3",
+      "sequence": "SFF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFS-limit-0",
+      "sequence": "SFS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-SFS-limit-1",
+      "sequence": "SFS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFS-limit-3",
+      "sequence": "SFS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSF-limit-0",
+      "sequence": "SSF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 3
+    },
+    {
+      "cell_id": "maf-go-SSF-limit-1",
+      "sequence": "SSF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSF-limit-3",
+      "sequence": "SSF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSS-limit-0",
+      "sequence": "SSS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSS-limit-1",
+      "sequence": "SSS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSS-limit-3",
+      "sequence": "SSS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FFFF-limit-0",
+      "sequence": "FFFF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FFFF-limit-1",
+      "sequence": "FFFF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-FFFF-limit-3",
+      "sequence": "FFFF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 4
+    },
+    {
+      "cell_id": "maf-go-FFFS-limit-0",
+      "sequence": "FFFS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FFFS-limit-1",
+      "sequence": "FFFS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-FFFS-limit-3",
+      "sequence": "FFFS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FFSF-limit-0",
+      "sequence": "FFSF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FFSF-limit-1",
+      "sequence": "FFSF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-FFSF-limit-3",
+      "sequence": "FFSF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FFSS-limit-0",
+      "sequence": "FFSS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FFSS-limit-1",
+      "sequence": "FFSS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-FFSS-limit-3",
+      "sequence": "FFSS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSFF-limit-0",
+      "sequence": "FSFF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FSFF-limit-1",
+      "sequence": "FSFF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 4
+    },
+    {
+      "cell_id": "maf-go-FSFF-limit-3",
+      "sequence": "FSFF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSFS-limit-0",
+      "sequence": "FSFS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FSFS-limit-1",
+      "sequence": "FSFS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSFS-limit-3",
+      "sequence": "FSFS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSSF-limit-0",
+      "sequence": "FSSF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FSSF-limit-1",
+      "sequence": "FSSF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSSF-limit-3",
+      "sequence": "FSSF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSSS-limit-0",
+      "sequence": "FSSS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 1
+    },
+    {
+      "cell_id": "maf-go-FSSS-limit-1",
+      "sequence": "FSSS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-FSSS-limit-3",
+      "sequence": "FSSS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFFF-limit-0",
+      "sequence": "SFFF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-SFFF-limit-1",
+      "sequence": "SFFF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 3
+    },
+    {
+      "cell_id": "maf-go-SFFF-limit-3",
+      "sequence": "SFFF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFFS-limit-0",
+      "sequence": "SFFS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-SFFS-limit-1",
+      "sequence": "SFFS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 3
+    },
+    {
+      "cell_id": "maf-go-SFFS-limit-3",
+      "sequence": "SFFS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFSF-limit-0",
+      "sequence": "SFSF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-SFSF-limit-1",
+      "sequence": "SFSF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFSF-limit-3",
+      "sequence": "SFSF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFSS-limit-0",
+      "sequence": "SFSS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 2
+    },
+    {
+      "cell_id": "maf-go-SFSS-limit-1",
+      "sequence": "SFSS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SFSS-limit-3",
+      "sequence": "SFSS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSFF-limit-0",
+      "sequence": "SSFF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 3
+    },
+    {
+      "cell_id": "maf-go-SSFF-limit-1",
+      "sequence": "SSFF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 4
+    },
+    {
+      "cell_id": "maf-go-SSFF-limit-3",
+      "sequence": "SSFF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSFS-limit-0",
+      "sequence": "SSFS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 3
+    },
+    {
+      "cell_id": "maf-go-SSFS-limit-1",
+      "sequence": "SSFS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSFS-limit-3",
+      "sequence": "SSFS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSSF-limit-0",
+      "sequence": "SSSF",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": 4
+    },
+    {
+      "cell_id": "maf-go-SSSF-limit-1",
+      "sequence": "SSSF",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSSF-limit-3",
+      "sequence": "SSSF",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSSS-limit-0",
+      "sequence": "SSSS",
+      "threshold": 0,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSSS-limit-1",
+      "sequence": "SSSS",
+      "threshold": 1,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    },
+    {
+      "cell_id": "maf-go-SSSS-limit-3",
+      "sequence": "SSSS",
+      "threshold": 3,
+      "expected_baseline_stop": null,
+      "expected_intervened_stop": null
+    }
+  ]
+}

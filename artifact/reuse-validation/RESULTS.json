@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "freeze_date": "2026-09-11",
+  "projects_preselected": 3,
+  "current_dispositions": {
+    "INELIGIBLE_STOP": 1,
+    "TRANSFER_STOP": 2,
+    "CONFORMING": 1
+  },
+  "historical_version_contrast": {
+    "affected": 1,
+    "conforming": 1
+  },
+  "historical_mapper_intervention": "PASS",
+  "native_condition_executions": 18,
+  "external_api_calls": 0,
+  "frozen_v1_schema_or_relation_changes": 0,
+  "post_freeze_reporting_amendment": true,
+  "post_freeze_rule_amendment": true,
+  "case_specific_adapter_nonblank_lines": 228,
+  "frozen_shared_hashes": {
+    "protocol/failure-status-preservation-test-case.schema.json": "B84DDE533FA619305021A689CB75C0314EA2D89840632C16959C560CBDF50820",
+    "scripts/validate_failure_status_protocol.py": "A6739CAB90229B33B6B98C1F585E89C820F2113D56035A9D83058C48CE370AAB",
+    "data/protocol/cases.jsonl": "FDCD336DF4532975F5FC3DE39361DA82AE7721555520385B588BFCC5F63627A4"
+  },
+  "raw_sha256": {
+    "agno.json": "A2C4BA89AE2C7BB3D95991AC0628AE7CC38D6CB3D5C9F9517B266F73C60CCC5A",
+    "mastra-1.12.0-intervened.json": "A3B79142B05EBB9D5384B34988D76DA73AC48CEF8857090E69DABABF7120F1FE",
+    "mastra-1.12.0.json": "89F3A2A73E090FAEFD9825EFF293AD5EDADAEC7BF7241D20594C374828B1BF6A",
+    "mastra-1.17.3.json": "3B82CC9AC67BAF9D1E4D71F11B968F92D252E9339DD01D0FD2A951F2BA28E2F3",
+    "semantic-kernel.json": "440F2920694D3D3F98E98C21E552BA80F7CACEF3DC206AE96D6283A0B05BF74C"
+  },
+  "package_entry_sha256": {
+    "mastra-1.12.0": "C53C85544373DDFA0895A2558C8ED09CFB79F16F7A0876FE5A183A4F31C956E9",
+    "mastra-1.17.3": "F38C10EA8C563D1CE30A69A67E19CA4BE021903E660CC393C64EC733EA849BFD"
+  },
+  "outcomes": [
+    {
+      "case_id": "R1",
+      "project": "Semantic Kernel",
+      "boundary_disposition": "INELIGIBLE_STOP",
+      "gate_outcome": "STOP_NO_TARGET",
+      "relation_outcome": "NOT_APPLICABLE",
+      "reason": "The reconstructed target list exposes no machine-readable failure carrier, so the target gate stops the chain."
+    },
+    {
+      "case_id": "R2",
+      "project": "Agno",
+      "boundary_disposition": "TRANSFER_STOP",
+      "gate_outcome": "STOP_EXPLICIT_TRANSFER",
+      "relation_outcome": "NOT_APPLICABLE",
+      "reason": "First-party code and regression tests assign MCP execution failures to ordinary model-loop traffic."
+    },
+    {
+      "case_id": "R3-D",
+      "project": "Mastra 1.17.3",
+      "boundary_disposition": "CONFORMING",
+      "gate_outcome": "ELIGIBLE",
+      "relation_outcome": "FAILURE_PRESERVATION + SUCCESS_STABILITY",
+      "reason": "Default mode rejects failed MCP results while false and omitted status resolve."
+    },
+    {
+      "case_id": "R3-R",
+      "project": "Mastra 1.17.3",
+      "boundary_disposition": "TRANSFER_STOP",
+      "gate_outcome": "STOP_EXPLICIT_TRANSFER",
+      "relation_outcome": "NOT_APPLICABLE",
+      "reason": "The explicit return option retains the raw isError envelope and transfers handling to the caller."
+    },
+    {
+      "case_id": "R3-H",
+      "project": "Mastra 1.12.0",
+      "boundary_disposition": "HISTORICAL_AFFECTED",
+      "gate_outcome": "ELIGIBLE",
+      "relation_outcome": "FAILURE_LOSS + SUCCESS_STABILITY",
+      "reason": "Failure and success both resolve; a status-only mapper intervention reverses failure and retains success."
+    }
+  ],
+  "interpretation": "A post-freeze rule amendment moved explicit transfer outside the conjunctive target/consumer gate. The reuse roster and native observations are unchanged; a separate row-level audit applies the amended rule to the original census. The Mastra historical public-entry contrast is causally reversed by a status-only mapper intervention."
+}

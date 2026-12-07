@@ -1,0 +1,23 @@
+{
+  "path_id": "P9-04",
+  "framework": "llama-index-core/llama-index-tools-mcp",
+  "version": {
+    "core": "0.14.24",
+    "mcp": "0.6.0"
+  },
+  "source_failure": {
+    "CallToolResult.isError": true,
+    "content": "permission denied"
+  },
+  "boundary_output": {
+    "is_error": false,
+    "content": "meta=None content=[TextContent(type='text', text='permission denied', annotations=None, meta=None)] structured_content=None is_error=True result_type='complete'"
+  },
+  "consumer_configuration": {
+    "error_on_tool_error": true
+  },
+  "consumer_raised": null,
+  "consumer_response": "meta=None content=[TextContent(type='text', text='permission denied', annotations=None, meta=None)] structured_content=None is_error=True result_type='complete'",
+  "verdict": "LAUNDERING_WITH_CONSEQUENCE",
+  "consequence": "error_on_tool_error=True did not raise because MCP failure reached FunctionCallingLLM as success"
+}

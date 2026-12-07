@@ -1,0 +1,13 @@
+{
+  "path_id": "P3-02",
+  "framework": "microsoft-agent-framework-go",
+  "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854",
+  "test": "TestResearchProbeMCPExportFailureCarrier",
+  "test_result": "PASS",
+  "verdict": "LEGAL_PRESERVATION",
+  "command": "test ./tool/mcptool -run ^TestResearchProbeMCPExportFailureCarrier$ -count=1 -v",
+  "probe_source": "tool/mcptool/research_mcp_probe_test.go",
+  "probe_sha256": "DD06778F6069059CD9078B05F383309D0298686E18A087F4392906FDB1974BCB",
+  "stdout": "=== RUN   TestResearchProbeMCPExportFailureCarrier\nRESEARCH_MCP_EXPORT failed_is_error=true failed_content_count=1 control_is_error=false\n--- PASS: TestResearchProbeMCPExportFailureCarrier (0.00s)\nPASS\nok  \tgithub.com/microsoft/agent-framework-go/tool/mcptool\t5.548s\n",
+  "api_calls": 0
+}

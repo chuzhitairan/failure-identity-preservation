@@ -1,0 +1,21 @@
+{
+  "path_id": "P8-04",
+  "framework": "autogen-core",
+  "version": "0.7.5",
+  "source_failure": {
+    "ToolExecutionException": "permission denied"
+  },
+  "boundary_output": {
+    "content": [
+      {
+        "content": "Error: ",
+        "name": "probe_tool",
+        "call_id": "call-1",
+        "is_error": true
+      }
+    ],
+    "type": "FunctionExecutionResultMessage"
+  },
+  "downstream_model_request_is_error": true,
+  "verdict": "LEGAL_PRESERVATION"
+}

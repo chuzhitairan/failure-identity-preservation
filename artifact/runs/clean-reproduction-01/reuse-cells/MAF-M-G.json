@@ -1,0 +1,26 @@
+{
+  "cell_id": "MAF-M-G",
+  "framework": "microsoft-agent-framework",
+  "framework_version": "1.17.0",
+  "boundary": "mcp",
+  "policy": "include_detailed_errors=False",
+  "stimulus": {
+    "kind": "ERROR_TEXT",
+    "is_error": true,
+    "text": "E_RETRY: retry with id=good"
+  },
+  "expected_owner": "model",
+  "observed_owner": "model",
+  "model_visible_text": "Error: Function failed.",
+  "explicit_error_identity": true,
+  "structured_preserved": false,
+  "loop_continued": true,
+  "host_exception_type": null,
+  "host_exception_message": null,
+  "tool_attempts": 1,
+  "violated_obligations": [],
+  "verdict": "LEGAL_RECOVERY",
+  "material_consequence": false,
+  "final_text": "scripted-final",
+  "measurement_path": "public FunctionInvocationLayer loop"
+}

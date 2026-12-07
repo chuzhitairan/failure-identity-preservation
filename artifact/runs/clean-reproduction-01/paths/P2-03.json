@@ -1,0 +1,16 @@
+{
+  "path_id": "P2-03",
+  "framework": "agent-framework-core",
+  "version": "1.17.0",
+  "source_failure": {
+    "task_result.isError": true,
+    "content": "permission denied"
+  },
+  "boundary_exception": "permission denied",
+  "success_control": {
+    "exception": null,
+    "value": "ok",
+    "passed": true
+  },
+  "verdict": "LEGAL_PRESERVATION"
+}

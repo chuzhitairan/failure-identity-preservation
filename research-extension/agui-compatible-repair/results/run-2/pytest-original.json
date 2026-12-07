@@ -1,0 +1,2335 @@
+{
+  "variant": "original",
+  "maf_revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+  "pytest_version": "9.1.1",
+  "mapper_sha256": "a975ff8c799581aae2e3393bd5a34e91b9cab74d9bf52cfabff0c6d19645408d",
+  "runner_sha256": "2c5372846f62622ae3deec61f5b60346292fff41df29ea228490668f802200db",
+  "inputs": [
+    {
+      "path": "python/packages/ag-ui/tests/ag_ui/test_message_adapters.py",
+      "sha256": "dd9dc8cda031db3a250c74c12179e5e4bb9c444be199d20e45d2b70589e08b13"
+    },
+    {
+      "path": "python/packages/ag-ui/tests/ag_ui/conftest.py",
+      "sha256": "17f441dd4145ca0a0eac5fc87aa9fa51c9572c9ec8941edd1c2aa368fac2c6bb"
+    },
+    {
+      "path": "python/packages/ag-ui/pyproject.toml",
+      "sha256": "ecfa0cb003a2e62da1d9c125b56e38bcd724fceca97eb17609fa7d84092a27e8"
+    }
+  ],
+  "exit_code": 0,
+  "counts": {
+    "passed": 128,
+    "failed": 0,
+    "skipped": 0
+  },
+  "events": [
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_basic",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_basic",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_basic",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_basic",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_basic",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_basic",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_normalizes_dict_roles",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_normalizes_dict_roles",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_normalizes_dict_roles",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_normalizes_roles",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_normalizes_roles",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_normalizes_roles",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_result_to_agent_framework",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_result_to_agent_framework",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_result_to_agent_framework",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[None]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[None]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[None]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[true]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[true]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[true]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[false]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[false]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[false]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[1]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[1]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[1]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[0]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[0]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[0]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[approved5]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[approved5]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_function_approval_requires_real_boolean[approved5]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[True-True]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[True-True]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[True-True]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[False-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[False-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[False-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[true-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[true-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[true-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[1-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[1-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[1-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[None-False]",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[None-False]",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_tool_approval_accepted_requires_real_boolean[None-False]",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_updates_tool_call_arguments",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_updates_tool_call_arguments",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_updates_tool_call_arguments",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_confirm_changes_maps_to_function_call",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_confirm_changes_maps_to_function_call",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_confirm_changes_maps_to_function_call",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_confirm_changes_falls_back_to_sibling_call",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_confirm_changes_falls_back_to_sibling_call",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_confirm_changes_falls_back_to_sibling_call",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_generate_task_steps_maps_to_function_call",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_generate_task_steps_maps_to_function_call",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_approval_from_generate_task_steps_maps_to_function_call",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multiple_messages_to_agent_framework",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multiple_messages_to_agent_framework",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multiple_messages_to_agent_framework",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_empty_messages",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_empty_messages",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_empty_messages",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_function_approvals",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_function_approvals",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_function_approvals",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_system_role",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_system_role",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_system_role",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_non_string_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_non_string_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_non_string_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_legacy_binary_to_agent_framework",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_legacy_binary_to_agent_framework",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_legacy_binary_to_agent_framework",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_draft_source_base64_to_agent_framework",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_draft_source_base64_to_agent_framework",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_draft_source_base64_to_agent_framework",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_invalid_base64_logs_warning",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_invalid_base64_logs_warning",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_invalid_base64_logs_warning",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_mixed_order_preserved",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_mixed_order_preserved",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_multimodal_mixed_order_preserved",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_message_without_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_message_without_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_message_without_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_preserves_multimodal_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_preserves_multimodal_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_preserves_multimodal_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_reads_base64_value_field",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_reads_base64_value_field",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_reads_base64_value_field",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_base64_value_preferred_over_data",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_base64_value_preferred_over_data",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_base64_value_preferred_over_data",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_base64_data_field_backward_compat",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_base64_data_field_backward_compat",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_snapshot_format_base64_data_field_backward_compat",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_with_tool_calls_to_agent_framework",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_with_tool_calls_to_agent_framework",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_with_tool_calls_to_agent_framework",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_with_tool_calls",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_with_tool_calls",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_with_tool_calls",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_multiple_text_contents",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_multiple_text_contents",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_multiple_text_contents",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_no_message_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_no_message_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_no_message_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_system_role",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_system_role",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_system_role",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_empty_contents",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_empty_contents",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_empty_contents",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_custom_contents",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_custom_contents",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_custom_contents",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_dict",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_dict",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_dict",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_none",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_none",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_none",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_string",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_string",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_string",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_empty_list",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_empty_list",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_empty_list",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_single_text_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_single_text_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_single_text_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_multiple_text_contents",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_multiple_text_contents",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_multiple_text_contents",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_parallel_function_results_not_collapsed",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_parallel_function_results_not_collapsed",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_parallel_function_results_not_collapsed",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_parallel_function_results_none_result",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_parallel_function_results_none_result",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_parallel_function_results_none_result",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_with_text_preserves_both",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_with_text_preserves_both",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agent_framework_to_agui_function_result_with_text_preserves_both",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_empty",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_empty",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_empty",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_multiple",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_multiple",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_multiple",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_non_text",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_non_text",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_extract_text_from_contents_non_text",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_with_tool_calls",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_with_tool_calls",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_with_tool_calls",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_tool_result",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_tool_result",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_agent_framework_tool_result",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_messages_to_snapshot_format_empty",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_messages_to_snapshot_format_empty",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_messages_to_snapshot_format_empty",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_messages_to_snapshot_format_basic",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_messages_to_snapshot_format_basic",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_messages_to_snapshot_format_basic",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_multiple_approvals_and_logic",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_multiple_approvals_and_logic",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_multiple_approvals_and_logic",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_skip_on_user_followup",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_skip_on_user_followup",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_skip_on_user_followup",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_does_not_skip_server_owned_approval_call",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_does_not_skip_server_owned_approval_call",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_does_not_skip_server_owned_approval_call",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_does_not_skip_current_resume_decision",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_does_not_skip_current_resume_decision",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_pending_tool_does_not_skip_current_resume_decision",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_consecutive_assistant_tool_calls_closes_previous_call",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_consecutive_assistant_tool_calls_closes_previous_call",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_consecutive_assistant_tool_calls_closes_previous_call",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_history_ending_with_tool_call_closes_pending_call",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_history_ending_with_tool_call_closes_pending_call",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_history_ending_with_tool_call_closes_pending_call",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_tool_result_clears_pending_confirm",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_tool_result_clears_pending_confirm",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_tool_result_clears_pending_confirm",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_non_standard_role_resets_state",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_non_standard_role_resets_state",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_non_standard_role_resets_state",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_json_confirm_changes_response",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_json_confirm_changes_response",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_json_confirm_changes_response",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_tool_results",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_tool_results",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_tool_results",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_assistant_tool_calls",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_assistant_tool_calls",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_assistant_tool_calls",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_by_message_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_by_message_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_by_message_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_preserves_repeated_confirmations_with_distinct_ids",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_preserves_repeated_confirmations_with_distinct_ids",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_preserves_repeated_confirmations_with_distinct_ids",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_preserves_repeated_system_messages_with_distinct_ids",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_preserves_repeated_system_messages_with_distinct_ids",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_preserves_repeated_system_messages_with_distinct_ids",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_skips_replayed_system_messages_with_same_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_skips_replayed_system_messages_with_same_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_skips_replayed_system_messages_with_same_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_without_message_id_uses_content_hash",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_without_message_id_uses_content_hash",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_without_message_id_uses_content_hash",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_without_message_id_preserves_different_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_without_message_id_preserves_different_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_without_message_id_preserves_different_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_handles_none_contents",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_handles_none_contents",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_handles_none_contents",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_mixed_id_and_no_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_mixed_id_and_no_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_mixed_id_and_no_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_replaces_empty_tool_result",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_replaces_empty_tool_result",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_replaces_empty_tool_result",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_empty_string_message_id_falls_back_to_content_hash",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_empty_string_message_id_falls_back_to_content_hash",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_empty_string_message_id_falls_back_to_content_hash",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_empty_string_message_id_deduplicates_same_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_empty_string_message_id_deduplicates_same_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_deduplicate_empty_string_message_id_deduplicates_same_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_source_type_fallback",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_source_type_fallback",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_source_type_fallback",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_data_uri_prefix",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_data_uri_prefix",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_data_uri_prefix",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_binary_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_binary_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_binary_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_string_items_in_list",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_string_items_in_list",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_string_items_in_list",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_non_dict_non_str_items",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_non_dict_non_str_items",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_non_dict_non_str_items",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_part_type_with_text",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_part_type_with_text",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_part_type_with_text",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_part_type_without_text",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_part_type_without_text",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_unknown_part_type_without_text",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_none",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_none",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_none",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_non_str_non_list_non_none",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_non_str_non_list_non_none",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_convert_agui_content_non_str_non_list_non_none",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_input_image_to_binary",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_input_image_to_binary",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_input_image_to_binary",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_mime_type_snake_case",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_mime_type_snake_case",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_mime_type_snake_case",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_text_only_list_collapsed",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_text_only_list_collapsed",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_text_only_list_collapsed",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_legacy_binary_data_and_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_legacy_binary_data_and_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_legacy_binary_data_and_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_action_execution_id_fallback",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_action_execution_id_fallback",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_action_execution_id_fallback",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_result_key_instead_of_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_result_key_instead_of_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_result_key_instead_of_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_dict_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_dict_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_dict_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_list_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_list_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_tool_message_list_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_action_execution_id_without_role",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_action_execution_id_without_role",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_action_execution_id_without_role",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_non_dict_tool_call_skipped",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_non_dict_tool_call_skipped",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_non_dict_tool_call_skipped",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_empty_content_default",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_empty_content_default",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_empty_content_default",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_dict_tool_msg_without_tool_call_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_dict_tool_msg_without_tool_call_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_dict_tool_msg_without_tool_call_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_argument_serialization_none",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_argument_serialization_none",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_argument_serialization_none",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_argument_serialization_object",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_argument_serialization_object",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_argument_serialization_object",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_tool_call_id_normalization",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_tool_call_id_normalization",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_tool_call_id_normalization",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_dict_tool_msg_without_tool_call_id",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_dict_tool_msg_without_tool_call_id",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_dict_tool_msg_without_tool_call_id",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_none_content",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_none_content",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_none_content",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_confirm_changes_with_approval_accepted",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_confirm_changes_with_approval_accepted",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_confirm_changes_with_approval_accepted",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_json_accepted_text_for_pending_confirm",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_json_accepted_text_for_pending_confirm",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_sanitize_json_accepted_text_for_pending_confirm",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_no_data_no_url",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_no_data_no_url",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_no_data_no_url",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_binary_source_type",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_binary_source_type",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_binary_source_type",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_non_dict_item_in_content_list",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_non_dict_item_in_content_list",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_non_dict_item_in_content_list",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_non_dict_tool_call_skipped",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_non_dict_tool_call_skipped",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_non_dict_tool_call_skipped",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_tool_call_without_function_payload",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_tool_call_without_function_payload",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_snapshot_tool_call_without_function_payload",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_action_name_without_role",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_action_name_without_role",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_action_name_without_role",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_tool_message_content_none",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_tool_message_content_none",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_to_framework_tool_message_content_none",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_fresh_approval_is_still_processed",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_fresh_approval_is_still_processed",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_agui_fresh_approval_is_still_processed",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_skipped_on_inbound",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_skipped_on_inbound",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_skipped_on_inbound",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_preserved_in_snapshot_format",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_preserved_in_snapshot_format",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_preserved_in_snapshot_format",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_with_encrypted_value_in_snapshot_format",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_with_encrypted_value_in_snapshot_format",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_with_encrypted_value_in_snapshot_format",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_encrypted_value_snake_case_normalized",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_encrypted_value_snake_case_normalized",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_reasoning_encrypted_value_snake_case_normalized",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_multi_turn_with_reasoning_in_prior_snapshot",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_multi_turn_with_reasoning_in_prior_snapshot",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::TestReasoningRoundTrip::test_multi_turn_with_reasoning_in_prior_snapshot",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_base64_value_field",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_base64_value_field",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_base64_value_field",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_data_source_value_field",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_data_source_value_field",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_data_source_value_field",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_base64_data_field_backward_compat",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_base64_data_field_backward_compat",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_base64_data_field_backward_compat",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_value_preferred_over_data",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_value_preferred_over_data",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_value_preferred_over_data",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_unknown_source_value_fallback",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_unknown_source_value_fallback",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_unknown_source_value_fallback",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_url_value_field",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_url_value_field",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_url_value_field",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_url_field_backward_compat",
+      "phase": "setup",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_url_field_backward_compat",
+      "phase": "call",
+      "outcome": "passed",
+      "longrepr": null
+    },
+    {
+      "nodeid": "test_message_adapters.py::test_parse_multimodal_media_part_url_field_backward_compat",
+      "phase": "teardown",
+      "outcome": "passed",
+      "longrepr": null
+    }
+  ],
+  "stdout": "........................................................................ [ 56%]\n........................................................                 [100%]\n128 passed in 0.27s\n",
+  "scope": "Pinned message-adapter test file and its conftest; not full project CI"
+}

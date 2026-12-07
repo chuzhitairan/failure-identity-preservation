@@ -1,0 +1,26 @@
+diff --git a/agent/harness/toolautocall/autocall.go b/agent/harness/toolautocall/autocall.go
+--- a/agent/harness/toolautocall/autocall.go
++++ b/agent/harness/toolautocall/autocall.go
+@@ -1171,9 +1171,13 @@ func (f *autocall) createFunctionResultContent(result functionInvocationResult)
+ 	}
+ 
+ 	functionResult := "Error: Unknown error."
++	functionErr := result.err
+ 	switch result.status {
+ 	case functionInvocationStatusNotFound:
+ 		functionResult = fmt.Sprintf("Error: Requested function %q not found.", result.call.Name)
++		if functionErr == nil {
++			functionErr = fmt.Errorf("requested function %q not found", result.call.Name)
++		}
+ 	case functionInvocationStatusException:
+ 		functionResult = "Error: Function failed."
+ 		if f.includeDetailedErrors && result.err != nil {
+@@ -1183,7 +1187,7 @@ func (f *autocall) createFunctionResultContent(result functionInvocationResult)
+ 
+ 	return &message.FunctionResultContent{
+ 		CallID: result.call.CallID,
+-		Error:  result.err,
++		Error:  functionErr,
+ 		Result: functionResult,
+ 	}
+ }

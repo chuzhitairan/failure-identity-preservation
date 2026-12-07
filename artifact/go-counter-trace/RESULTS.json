@@ -1,0 +1,332 @@
+{
+  "status": "PASS",
+  "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854",
+  "toolchain": "go version go1.26.5 windows/amd64",
+  "cells_per_variant": 90,
+  "total_traced_executions": 270,
+  "matrix_sha256": "c31db401d31c4c5f7f80cfeb9aeabe83fda3aa91b8d513f9f6e4812d2317cbcd",
+  "trace_patch_sha256": "78563fb24ae1c48bf0681adfcc373113d520882cbc6486ce153f7675a70534dd",
+  "same_decision_failure_cells": 39,
+  "same_decision_divergent_any_step": 39,
+  "same_decision_divergent_final_counter": 21,
+  "representatives": [
+    {
+      "sequence": "F",
+      "limit": 1,
+      "original": {
+        "decision": "continue",
+        "counters": [
+          0
+        ],
+        "final_counter": 0,
+        "stop_paths": [
+          "continue"
+        ]
+      },
+      "wrapper_edit": {
+        "decision": "continue",
+        "counters": [
+          1
+        ],
+        "final_counter": 1,
+        "stop_paths": [
+          "continue"
+        ]
+      },
+      "target_edit": {
+        "decision": "continue",
+        "counters": [
+          1
+        ],
+        "final_counter": 1,
+        "stop_paths": [
+          "continue"
+        ]
+      }
+    },
+    {
+      "sequence": "F-S-F",
+      "limit": 1,
+      "original": {
+        "decision": "continue",
+        "counters": [
+          0,
+          0,
+          0
+        ],
+        "final_counter": 0,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "wrapper_edit": {
+        "decision": "continue",
+        "counters": [
+          1,
+          0,
+          1
+        ],
+        "final_counter": 1,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "target_edit": {
+        "decision": "continue",
+        "counters": [
+          1,
+          0,
+          1
+        ],
+        "final_counter": 1,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue"
+        ]
+      }
+    },
+    {
+      "sequence": "F-F-F",
+      "limit": 3,
+      "original": {
+        "decision": "continue",
+        "counters": [
+          0,
+          0,
+          0
+        ],
+        "final_counter": 0,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "wrapper_edit": {
+        "decision": "continue",
+        "counters": [
+          1,
+          2,
+          3
+        ],
+        "final_counter": 3,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "target_edit": {
+        "decision": "continue",
+        "counters": [
+          1,
+          2,
+          3
+        ],
+        "final_counter": 3,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue"
+        ]
+      }
+    },
+    {
+      "sequence": "F-F-S-F",
+      "limit": 3,
+      "original": {
+        "decision": "continue",
+        "counters": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "final_counter": 0,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "wrapper_edit": {
+        "decision": "continue",
+        "counters": [
+          1,
+          2,
+          0,
+          1
+        ],
+        "final_counter": 1,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "target_edit": {
+        "decision": "continue",
+        "counters": [
+          1,
+          2,
+          0,
+          1
+        ],
+        "final_counter": 1,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "continue"
+        ]
+      }
+    },
+    {
+      "sequence": "F-S-F-F",
+      "limit": 3,
+      "original": {
+        "decision": "continue",
+        "counters": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "final_counter": 0,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "wrapper_edit": {
+        "decision": "continue",
+        "counters": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "final_counter": 2,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "target_edit": {
+        "decision": "continue",
+        "counters": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "final_counter": 2,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "continue"
+        ]
+      }
+    },
+    {
+      "sequence": "F-S-F-F",
+      "limit": 1,
+      "original": {
+        "decision": "continue",
+        "counters": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "final_counter": 0,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "continue"
+        ]
+      },
+      "wrapper_edit": {
+        "decision": "stop@4",
+        "counters": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "final_counter": 1,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "short_circuit_exception"
+        ]
+      },
+      "target_edit": {
+        "decision": "stop@4",
+        "counters": [
+          1,
+          0,
+          1,
+          2
+        ],
+        "final_counter": 2,
+        "stop_paths": [
+          "continue",
+          "continue",
+          "continue",
+          "threshold_exceeded"
+        ]
+      }
+    }
+  ],
+  "variants": {
+    "original": {
+      "tracked_changed_files": [
+        "agent/harness/toolautocall/autocall.go"
+      ],
+      "traces_json": "artifact/go-counter-trace/raw/original-traces.json",
+      "traces_json_sha256": "e0948dd8e0ec82e3499876d08cfb0d0d03f4d18966507a7af90b294096540597",
+      "traces_log": "artifact/go-counter-trace/raw/original-traces.log",
+      "traces_log_sha256": "947fe9de187fe69f97c9bbcebc40464714ef8a49017beafcd81dd1e4043f86f4",
+      "native_packages_log": "artifact/go-counter-trace/raw/original-native-packages.log",
+      "native_packages_passed": true
+    },
+    "wrapper_edit": {
+      "tracked_changed_files": [
+        "agent/harness/toolautocall/autocall.go",
+        "tool/mcptool/mcp.go"
+      ],
+      "traces_json": "artifact/go-counter-trace/raw/wrapper_edit-traces.json",
+      "traces_json_sha256": "2e2c69da84f40b21a09ce8aa6dc919933b16fa73b8fcf80cbb4d55ec1509581b",
+      "traces_log": "artifact/go-counter-trace/raw/wrapper_edit-traces.log",
+      "traces_log_sha256": "6320d30b4129465257060cc3501cfff5ad41caa4d63cd9c67ae44a903c06faac",
+      "native_packages_log": null,
+      "native_packages_passed": null
+    },
+    "target_edit": {
+      "tracked_changed_files": [
+        "agent/harness/toolautocall/autocall.go"
+      ],
+      "traces_json": "artifact/go-counter-trace/raw/target_edit-traces.json",
+      "traces_json_sha256": "da9c9242bd6e525ee9db09d06ea64fc43033a81201a70a741eb9567838830874",
+      "traces_log": "artifact/go-counter-trace/raw/target_edit-traces.log",
+      "traces_log_sha256": "fa23ee98263e995bb7d90d68e835f351039e77d9ae8d8b47a78d96305053670b",
+      "native_packages_log": "artifact/go-counter-trace/raw/target_edit-native-packages.log",
+      "native_packages_passed": true
+    }
+  }
+}

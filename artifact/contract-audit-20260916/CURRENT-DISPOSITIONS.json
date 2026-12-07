@@ -1,0 +1,137 @@
+{
+  "version": "draft35-after-v2",
+  "received_date": "2026-09-16",
+  "review_actual_date": null,
+  "independent_human_static_review": true,
+  "independent_experimental_replication": false,
+  "new_module_discovery_evaluated": false,
+  "raw_return_sha256": "2BA9C2D401771749AA6EA1C8AE85E43AADB3F0726495AAC97C0753F076661029",
+  "main_counts": {
+    "DIRECT": 1,
+    "CONDITIONAL": 4,
+    "UNRESOLVED": 2,
+    "POLICY_CONTRAST": 1
+  },
+  "extension_counts": {
+    "CONDITIONAL": 1
+  },
+  "preservation_contrast": {
+    "review_unit": "v2:S1-callback",
+    "runtime_scope": "static review only in this return",
+    "adds_main_path": false
+  },
+  "rows": [
+    {
+      "path_id": "P2-10",
+      "set": "main",
+      "implementation": "MAF Python",
+      "source": "Content.exception / AG-UI ToolMessage.error",
+      "disposition": "DIRECT",
+      "review_units": [
+        "v1:N4",
+        "v2:S3-outbound",
+        "v2:S3-inbound"
+      ],
+      "basis": "Explicit failure-field semantics, same-call dedicated serializers and HTTP/provider lifecycle",
+      "runtime": "artifact/runs/minimal-repair-validation/raw/maf-python.json"
+    },
+    {
+      "path_id": "P3-01",
+      "set": "main",
+      "implementation": "MAF Go",
+      "source": "MCP in-band execution failure",
+      "disposition": "POLICY_CONTRAST",
+      "review_units": [
+        "v1:N3"
+      ],
+      "basis": "Pinned nil-error test plus September 9 member clarification rejects MCP-specific auto-call handling",
+      "runtime": "artifact/focused-followup/raw/go-target-matrix.log"
+    },
+    {
+      "path_id": "P7-04",
+      "set": "main",
+      "implementation": "Google ADK",
+      "source": "Interactions failure step/delta",
+      "disposition": "CONDITIONAL",
+      "review_units": [
+        "v1:N7"
+      ],
+      "basis": "Paired direction correspondence; forward symmetry remains inferred",
+      "runtime": "artifact/runs/minimal-repair-validation/raw/google-adk.json"
+    },
+    {
+      "path_id": "P7-05",
+      "set": "main",
+      "implementation": "Google ADK",
+      "source": "Interactions failure step/delta",
+      "disposition": "CONDITIONAL",
+      "review_units": [
+        "v1:N7"
+      ],
+      "basis": "Paired direction correspondence; forward symmetry remains inferred",
+      "runtime": "artifact/runs/minimal-repair-validation/raw/google-adk.json"
+    },
+    {
+      "path_id": "P9-01",
+      "set": "main",
+      "implementation": "LlamaIndex",
+      "source": "Ordinary ToolOutput return",
+      "disposition": "UNRESOLVED",
+      "review_units": [
+        "v1:N2",
+        "v2:S1-direct"
+      ],
+      "basis": "Target exists; ordinary return's authority as outer host result is not established",
+      "runtime": "artifact/runs/minimal-repair-validation/raw/llamaindex.json"
+    },
+    {
+      "path_id": "P9-02",
+      "set": "main",
+      "implementation": "LlamaIndex",
+      "source": "Ordinary ToolOutput return",
+      "disposition": "UNRESOLVED",
+      "review_units": [
+        "v1:N2",
+        "v2:S1-direct"
+      ],
+      "basis": "Target exists; ordinary return's authority as outer host result is not established",
+      "runtime": "artifact/runs/minimal-repair-validation/raw/llamaindex.json"
+    },
+    {
+      "path_id": "P9-03",
+      "set": "main",
+      "implementation": "LlamaIndex",
+      "source": "First-party MCP CallToolResult",
+      "disposition": "CONDITIONAL",
+      "review_units": [
+        "v2:S2-MCP"
+      ],
+      "basis": "Dedicated adapter and authoritative remote result; host failure-class correspondence remains inferred",
+      "runtime": "artifact/runs/minimal-repair-validation/raw/llamaindex.json"
+    },
+    {
+      "path_id": "P9-04",
+      "set": "main",
+      "implementation": "LlamaIndex",
+      "source": "First-party MCP CallToolResult",
+      "disposition": "CONDITIONAL",
+      "review_units": [
+        "v2:S2-MCP"
+      ],
+      "basis": "Dedicated adapter and authoritative remote result; host failure-class correspondence remains inferred",
+      "runtime": "artifact/runs/minimal-repair-validation/raw/llamaindex.json"
+    },
+    {
+      "path_id": "BeeAI-TS-extension",
+      "set": "extension",
+      "implementation": "BeeAI TypeScript",
+      "source": "MCP in-band execution failure",
+      "disposition": "CONDITIONAL",
+      "review_units": [
+        "v1:N5"
+      ],
+      "basis": "Base Tool contract plus analogous TS failures; exact MCP class correspondence remains inferred",
+      "runtime": "artifact/extension/raw/beeai-mcp-baseline.json"
+    }
+  ]
+}

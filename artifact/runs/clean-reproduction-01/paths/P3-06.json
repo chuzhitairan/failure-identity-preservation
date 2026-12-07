@@ -1,0 +1,13 @@
+{
+  "path_id": "P3-06",
+  "framework": "microsoft-agent-framework-go",
+  "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854",
+  "test": "TestResearchProbeAGUIFailureCarrier",
+  "test_result": "PASS",
+  "verdict": "CARRIER_LOSS_NO_EXECUTED_POLICY_CONSEQUENCE",
+  "command": "test ./provider/aguiprovider -run ^TestResearchProbeAGUIFailureCarrier$ -count=1 -v",
+  "probe_source": "provider/aguiprovider/research_probe_test.go",
+  "probe_sha256": "AD78A61585B14D359554E37F14F7C0CBE9C4AC9D9E7789D394CA0A54F812143C",
+  "stdout": "=== RUN   TestResearchProbeAGUIFailureCarrier\nRESEARCH_PROBE multi={\"id\":\"msg-1\",\"role\":\"tool\",\"content\":\"permission denied\",\"toolCallId\":\"call-1\"} single={\"id\":\"msg-1\",\"role\":\"tool\",\"content\":\"permission denied\",\"toolCallId\":\"call-1\"} multi_error=\"\" single_error=\"\"\nRESEARCH_CONTROL multi={\"id\":\"msg-control\",\"role\":\"tool\",\"content\":\"ok\",\"toolCallId\":\"call-control\"} error=\"\"\n--- PASS: TestResearchProbeAGUIFailureCarrier (0.00s)\nPASS\nok  \tgithub.com/microsoft/agent-framework-go/provider/aguiprovider\t0.672s\n",
+  "api_calls": 0
+}

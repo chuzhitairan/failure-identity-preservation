@@ -1,0 +1,16 @@
+{
+  "path_id": "P4-10",
+  "framework": "pydantic-ai",
+  "version": "2.40.0",
+  "source_failure": {
+    "exception_type": "ToolFailed",
+    "message": "permission denied"
+  },
+  "durable_variant": "_ToolFailed",
+  "reconstructed_exception": "permission denied",
+  "success_control": {
+    "durable_variant": "_ToolReturn",
+    "value": "ok"
+  },
+  "verdict": "LEGAL_PRESERVATION"
+}

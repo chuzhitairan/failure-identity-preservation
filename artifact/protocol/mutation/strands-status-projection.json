@@ -1,0 +1,51 @@
+{
+  "project": "Strands Agents Python",
+  "revision": "66101c7d5f810dc744b5be18b933af3441e00210",
+  "purpose": "SEEDED_REGRESSION_SENSITIVITY_ONLY",
+  "mutation": {
+    "operator": "DELETE_FAILURE_STATUS_PROJECTION",
+    "source_sha256": "ED781D8DCF9E54605BCA1F01EF0CDB8A57DC975244DAE26067E633EF2A15C9BD",
+    "mutant_sha256": "87BB548CE9DCAE238E56F16A902126325C6031BCBC20DAD6B88CEAD419E3C03F",
+    "replacement_count": 1,
+    "old": "status: ToolResultStatus = \"error\" if tool_error else \"success\"",
+    "new": "status: ToolResultStatus = \"success\""
+  },
+  "released": {
+    "failed": {
+      "condition": "failed",
+      "source_is_error": true,
+      "target_status": "error",
+      "consumer_tool_success": false,
+      "diagnostic_text": "permission denied"
+    },
+    "success": {
+      "condition": "success",
+      "source_is_error": false,
+      "target_status": "success",
+      "consumer_tool_success": true,
+      "diagnostic_text": "error words in successful data"
+    }
+  },
+  "mutant": {
+    "failed": {
+      "condition": "failed",
+      "source_is_error": true,
+      "target_status": "success",
+      "consumer_tool_success": true,
+      "diagnostic_text": "permission denied"
+    },
+    "success": {
+      "condition": "success",
+      "source_is_error": false,
+      "target_status": "success",
+      "consumer_tool_success": true,
+      "diagnostic_text": "error words in successful data"
+    }
+  },
+  "shared_relation": {
+    "mutant_failure_equals_success": true,
+    "mutant_differs_from_preserved_release": true
+  },
+  "verdict": "MUTANT_DETECTED",
+  "external_api_calls": 0
+}

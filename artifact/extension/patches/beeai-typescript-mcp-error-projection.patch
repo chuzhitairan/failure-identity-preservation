@@ -1,0 +1,23 @@
+diff --git a/typescript/src/tools/mcp.ts b/typescript/src/tools/mcp.ts
+index 5f4d94f..0000000 100644
+--- a/typescript/src/tools/mcp.ts
++++ b/typescript/src/tools/mcp.ts
+@@
+-import { BaseToolRunOptions, ToolEmitter, ToolInput, JSONToolOutput, Tool } from "@/tools/base.js";
++import {
++  BaseToolRunOptions,
++  ToolEmitter,
++  ToolInput,
++  JSONToolOutput,
++  Tool,
++  ToolError,
++} from "@/tools/base.js";
+@@
+     const result = await this.client.callTool({ name: this.name, arguments: input }, undefined, {
+       signal: run.signal,
+     });
++    if (result.isError) {
++      throw new ToolError(JSON.stringify(result.content));
++    }
+     return new MCPToolOutput(result);
+   }

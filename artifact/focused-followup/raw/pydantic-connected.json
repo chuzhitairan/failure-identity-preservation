@@ -1,0 +1,71 @@
+{
+  "case_id": "FC1",
+  "status": "PASS",
+  "python": "3.12.14",
+  "versions": {
+    "pydantic-ai": "2.40.0",
+    "ag-ui-protocol": "0.1.22",
+    "anthropic": "1.4.0"
+  },
+  "rows": [
+    {
+      "condition": "failed",
+      "source_error": "permission denied",
+      "loaded_outcome": "failed",
+      "consumer_input_outcome": "failed",
+      "actual_mapper_output_used": true,
+      "intervention": null,
+      "request_block": {
+        "tool_use_id": "call-1",
+        "type": "tool_result",
+        "content": [
+          {
+            "text": "permission denied",
+            "type": "text"
+          }
+        ],
+        "is_error": true
+      }
+    },
+    {
+      "condition": "success",
+      "source_error": null,
+      "loaded_outcome": "success",
+      "consumer_input_outcome": "success",
+      "actual_mapper_output_used": true,
+      "intervention": null,
+      "request_block": {
+        "tool_use_id": "call-1",
+        "type": "tool_result",
+        "content": [
+          {
+            "text": "permission denied",
+            "type": "text"
+          }
+        ],
+        "is_error": false
+      }
+    },
+    {
+      "condition": "status_erased",
+      "source_error": "permission denied",
+      "loaded_outcome": "failed",
+      "consumer_input_outcome": "success",
+      "actual_mapper_output_used": false,
+      "intervention": "erase outcome",
+      "request_block": {
+        "tool_use_id": "call-1",
+        "type": "tool_result",
+        "content": [
+          {
+            "text": "permission denied",
+            "type": "text"
+          }
+        ],
+        "is_error": false
+      }
+    }
+  ],
+  "model_or_provider_requests": 0,
+  "scope": "Connected request-serialization consumer; no model behavior or general conformance claim"
+}

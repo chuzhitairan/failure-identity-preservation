@@ -1,0 +1,13 @@
+# Generated from ../../environment-matrix.json; do not hand-edit.
+[project]
+name = "failure-identity-llamaindex"
+version = "0.0.0"
+description = "Pinned execution cell for the failure-identity artifact"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "llama-index-core==0.14.24",
+  "llama-index-tools-mcp==0.6.0",
+]
+
+[tool.uv]
+package = false

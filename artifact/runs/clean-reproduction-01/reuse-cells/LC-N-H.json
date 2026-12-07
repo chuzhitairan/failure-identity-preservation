@@ -1,0 +1,23 @@
+{
+  "cell_id": "LC-N-H",
+  "framework": "langchain",
+  "framework_version": "1.4.0",
+  "boundary": "native",
+  "policy": "ToolRetryMiddleware(on_failure=error)",
+  "stimulus": {
+    "kind": "IMPLEMENTATION_EXCEPTION",
+    "is_error": null,
+    "text": "E_RETRY: retry with id=good"
+  },
+  "expected_owner": "host",
+  "observed_owner": "host",
+  "model_visible_text": null,
+  "explicit_error_identity": null,
+  "host_exception_type": "RuntimeError",
+  "host_exception_message": "E_RETRY: retry with id=good; id=bad",
+  "tool_attempts": 2,
+  "violated_obligations": [],
+  "verdict": "LEGAL_RECOVERY",
+  "material_consequence": false,
+  "measurement_path": "public ToolRetryMiddleware.wrap_tool_call path"
+}

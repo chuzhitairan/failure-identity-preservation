@@ -1,0 +1,9 @@
+case_id,project_family,condition,source_failure,target_state,consumer_state,verdict,raw_receipt
+E2-01-F,Strands Agents,observed failure,isError=true,status=error,tool_success=false,LEGAL,artifact/extension/raw/strands-mcp-boundary.json
+E2-01-S1,Strands Agents,explicit success,isError=false,status=success,tool_success=true,LEGAL,artifact/extension/raw/strands-mcp-boundary.json
+E2-01-S2,Strands Agents,default success,isError omitted,status=success,tool_success=true,LEGAL,artifact/extension/raw/strands-mcp-boundary.json
+E3-01-F,BeeAI Framework,observed failure,isError=true,JSONToolOutput / ordinary ToolMessage,RequirementAgent step.error=null,STRICT_LAUNDERING,artifact/extension/raw/beeai-mcp-baseline.json
+E3-01-P,BeeAI Framework,preserved failure,isError=true,ToolError / error ToolMessage,RequirementAgent step.error=ToolError,STRICT_LAUNDERING,artifact/extension/raw/beeai-mcp-baseline.json
+E3-01-S1,BeeAI Framework,explicit success,isError=false,JSONToolOutput / ordinary ToolMessage,RequirementAgent step.error=null,CONTROL_PASS,artifact/extension/raw/beeai-mcp-baseline.json
+E3-01-S2,BeeAI Framework,default success,isError omitted,JSONToolOutput / ordinary ToolMessage,RequirementAgent step.error=null,CONTROL_PASS,artifact/extension/raw/beeai-mcp-baseline.json
+E3-01-R,BeeAI Framework,real mapper source patch,isError=true,ToolError / error ToolMessage,RequirementAgent step.error=ToolError,SOURCE_PATCH_PASS,artifact/extension/raw/beeai-mcp-source-patched.json

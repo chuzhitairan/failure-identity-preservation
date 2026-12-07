@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "case_declarations": 6,
+  "manual_eligibility_questions_per_candidate": 5,
+  "manual_observation_projection_per_executable_case": 1,
+  "core_condition_executions": 23,
+  "control_case_applications": {
+    "PASS": 32,
+    "NOT_APPLICABLE": 25,
+    "NOT_TESTED": 3
+  },
+  "case_specific_adapter_nonblank_loc": {
+    "C1": 140,
+    "C2": 321,
+    "C3": 155,
+    "C4": 255,
+    "C5": 229,
+    "C6": 58
+  },
+  "case_specific_adapter_total_nonblank_loc": 1158,
+  "current_case_specific_adapter_nonblank_loc": {
+    "C1": 224,
+    "C2": 321,
+    "C3": 155,
+    "C4": 255,
+    "C5": 229,
+    "C6": 58
+  },
+  "current_case_specific_adapter_total_nonblank_loc": 1242,
+  "postfreeze_c1_factorial_additional_nonblank_loc": 84,
+  "shared_relation_validator_nonblank_loc": 214,
+  "pre_scoped_extension": {
+    "projects": 3,
+    "adapter_not_required_after_ownership_stop": 1,
+    "executable_adapters": 2,
+    "eligibility_or_outcome_category_changes": 0,
+    "dispositions": {
+      "INELIGIBLE": 1,
+      "LEGAL": 1,
+      "STRICT_STATUS_LOSS": 1
+    }
+  },
+  "interpretation": "LOC measures retained case-specific glue, not elapsed investigation time. Boundary discovery, ownership, contract judgment, and native adapter code remain manual."
+}

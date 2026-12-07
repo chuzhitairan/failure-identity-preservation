@@ -1,0 +1,24 @@
+{
+  "cell_id": "GADK-N-R",
+  "framework": "google-adk",
+  "framework_version": "2.8.0",
+  "boundary": "native",
+  "policy": "ReflectAndRetryToolPlugin",
+  "stimulus": {
+    "kind": "ERROR_TEXT",
+    "is_error": true,
+    "text": "E_RETRY: retry with id=good"
+  },
+  "expected_owner": "plugin-then-model",
+  "observed_owner": "plugin-then-model",
+  "model_visible_text": "{\"response_type\": \"ERROR_HANDLED_BY_REFLECT_AND_RETRY_PLUGIN\", \"error_type\": \"RuntimeError\", \"error_details\": \"E_RETRY: retry with id=good; id=bad\", \"retry_count\": 1, \"reflection_guidance\": \"The call to tool `probe_tool` failed.\\n\\n**Error Details:**\\n```\\nRuntimeError: E_RETRY: retry with id=good; id=bad\\n```\\n\\n**Tool Arguments Used:**\\n```json\\n{\\n  \\\"id\\\": \\\"bad\\\"\\n}\\n```\\n\\n**Reflection Guidance:**\\nThis is retry attempt **1 of 1**. Analyze the error and the arguments you provided. Do not repeat the exact same call. Consider the following before your next attempt:\\n\\n1.  **Invalid Parameters**: Does the error suggest that one or more arguments are incorrect, badly formatted, or missing? Review the tool's schema and your arguments.\\n2.  **State or Preconditions**: Did a previous step fail or not produce the necessary state/resource for this tool to succeed?\\n3.  **Alternative Approach**: Is this the right tool for the job? Could another tool or a different sequence of steps achieve the goal?\\n4.  **Simplify the Task**: Can you break the problem down into smaller, simpler steps?\\n5.  **Wrong Function Name**: Does the error indicates the tool is not found? Please check again and only use available tools.\\n\\nFormulate a new plan based on your analysis and try a corrected or different approach.\"}",
+  "explicit_error_identity": true,
+  "retry_triggered": true,
+  "host_exception_type": null,
+  "host_exception_message": null,
+  "tool_attempts": 1,
+  "violated_obligations": [],
+  "verdict": "LEGAL_RECOVERY",
+  "material_consequence": false,
+  "measurement_path": "public FunctionTool/plugin or McpTool.run_async path with deterministic context"
+}

@@ -1,0 +1,22 @@
+{
+  "path_id": "P5-03",
+  "framework": "langgraph",
+  "version": "1.2.11",
+  "source_failure": {
+    "exception_type": "RuntimeError",
+    "message": "permission denied"
+  },
+  "boundary_output": {
+    "content": "Error: RuntimeError('permission denied')\n Please fix your mistakes.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "probe_tool",
+    "id": null,
+    "tool_call_id": "call-1",
+    "artifact": null,
+    "status": "error"
+  },
+  "downstream_routing_predicate": true,
+  "verdict": "LEGAL_PRESERVATION"
+}

@@ -1,0 +1,141 @@
+# 独立判定表
+
+## 参与者和过程
+
+- 化名／角色：独立审查者。
+- 经验及相关项目知识：具备 Python、Go、TypeScript 静态代码审查能力；没有声明为这些项目的维护者，也没有本任务之外可验证的项目内部知识。
+- 事先接触本研究或其结果的范围：本会话开始前无已知接触。审查中只读取本任务包的 `READ-FIRST.md`、`RULES.md`、`CASES.md`、`REVIEW-FORM.md`、固定源码和 `public-discussions`；未检索作者最终标签、研究补丁或开发运行结果。
+- 收到的作者帮助：没有。
+- 材料完整性：按 `MANIFEST.json` 核验，所有列出文件的 SHA-256 均匹配。
+
+## 单元 N1 — Google ADK：工具异常与用户错误回调
+
+- 分析的源失败类别、版本、配置和生命周期：版本 `a119dd7751082dbbd9a65f71e359abdc2be659cc`。源类别是 `tool.run_async`/工具执行抛出的 Python 异常，不是工具正常返回的业务字典。分别分析无 `on_tool_error` 回调，以及插件或 canonical `on_tool_error` 回调返回非 `None` 字典。生命周期为单次工具调用的即时执行和 `FunctionResponse` 事件构造。
+- 源、转换步骤、目标及首个消费者（源码位置）：工具调用在 `_tool_caller.py:398-405`；异常在 `:775-790` 首先由 `run_on_tool_error_callbacks` 接收。插件优先、canonical 回调后备及“首个非 None 即返回”的转移规则在 `_tool_error_handler.py:99-127`。回调返回值随后进入 after-tool 回调（`_tool_caller.py:792-819`），经规范化和 `_build_function_response_content` 构造 `FunctionResponse`（`:408-484`）；首个下游消费者是 after-tool 回调，之后才是事件/模型通道。
+- 源和目标代表同一调用的依据／不确定性：`ToolContext.function_call_id` 被写入最终 `FunctionResponse.id`（`:479-483`、`:443`），因此回调结果回答同一调用。若用户回调主动返回与异常无关的替代业务响应，语义内容由回调所有者决定，但调用身份仍相同。
+- 正面契约证据（位置、适用范围、事实与推断分开）：事实：异常对象、工具、参数和上下文被显式交给名为 `on_tool_error` 的回调；非 `None` 返回值替代异常结果（`_tool_error_handler.py:99-127`；`_tool_caller.py:778-790`）。事实：无返回值时原异常重新抛出。推断：回调的非 `None` 返回是一个明确的错误处理/责任转移边界，返回字典是否包含 `error` 由回调实现者负责。
+- 反向证据、替代解释、允许的转换或委派：回调类型只承诺可返回字典，没有承诺框架会自动补入机器可读失败标志；返回业务字典可以表示已恢复的结果。无回调配置根本不执行“异常到普通结果”的重建，而是保留异常控制流。遥测检测是工具私有可选 hook，且明确“不修改响应”（`_tool_error_handler.py:37-76`），不能作为通用失败保留通道。
+- 首次判断（从 RULES.md 选择，或说明分类缺陷）：**明确委派责任**（仅针对启用错误回调且回调返回非 `None` 的配置）。无回调配置应单列为“原异常直接重新抛出”，不应误标为发生了失败状态丢失。
+- 仍需接受的推断／未解决冲突：需要接受 `on_tool_error` 的名称、参数和非 `None` 替代规则构成责任转移，而不仅是任意 middleware。包内未提供公开 API 文档或同路径测试来规定回调返回字典必须/不得带 `error`。
+- 哪项新增证据会推翻当前判断：若公开 API 文档或负向测试规定框架在回调处理后仍必须自动保留原异常状态，则会推翻“委派”；若文档明确回调结果表示恢复后的正常值，则会进一步加强当前判断。
+- 如执行测试，最小输入、断言点和预期的依据是什么：未执行。最小测试应让工具抛出 `ValueError("boom")`；无回调断言异常外抛；有回调返回 `{"handled": true}` 时断言同一 call id 的 `FunctionResponse.response` 为该字典，并记录下游没有框架自动添加的错误标志。
+- 此处是静态预测还是实际执行（命令、日志）：静态预测；没有运行第三方项目。
+- 实际用时、追加检索、帮助请求：未为单元独立计时；处于 `RESEARCH-LOG.md` 所列会话区间。追加读取两个固定源码文件；无帮助请求。
+- 判断信心（高／中／低）及原因：高。异常分支、回调优先级、非 `None` 转移规则和无回调重抛均直接写在同一路径源码中；对回调输出的规范语义仍缺公开测试。
+
+## 单元 N2 — LlamaIndex：FunctionTool 和 ToolOutput
+
+- 分析的源失败类别、版本、配置和生命周期：版本 `d2ac544a27c73d2a68e9c57efec4b2ac0ef99892`。分别分析同步/异步被包装函数直接返回 `ToolOutput(is_error=True)`，以及 `callback`/`async_callback` 返回该对象。生命周期是 `FunctionTool.call/acall` 生成当前工具调用的最终 `ToolOutput`，随后由函数调用客户端或 agent workflow 消费。
+- 源、转换步骤、目标及首个消费者（源码位置）：`ToolOutput.is_error` 和私有 exception 定义于 `tools/types.py:106-161`。直接返回分支把函数返回值当作 `raw_output`，再新建一个默认 `ToolOutput`（`function_tool.py:335-358`、`:374-397`）；`_parse_tool_output` 对未知值只取 `str(raw_output)`（`:291-329`）。callback 分支明确允许返回新的 `ToolOutput` 并原样返回（`:67-78`、`:151-169`、`:359-372`、`:398-411`）。首个消费者会读取外层 `is_error`：`llms/function_calling.py:239-250`/`:310-318`，workflow 也用它控制 `return_direct`（`base_agent.py:687-697`）。
+- 源和目标代表同一调用的依据／不确定性：callback 返回对象被文档称为覆盖“default one”，因此目标就是本次 `FunctionTool` 调用的最终输出。直接函数返回的同名 `ToolOutput` 只是任意 `raw_output: Any` 中的值；外层工具调用身份由 `FunctionTool.metadata` 和当前参数重新生成。仅“嵌套同类型”不足以证明内层对象就是目标调用结果。
+- 正面契约证据（位置、适用范围、事实与推断分开）：事实：callback 的类型和类文档明确说 callback 可返回新的 `ToolOutput` 覆盖默认输出（`function_tool.py:67-78`），实现原样返回，故其 `is_error` 被保留。事实：下游确实读取最终外层 `is_error`。推断：对于直接函数返回同名对象，没有相应文档把它声明为覆盖对象；因此不能把 callback 契约平移到普通函数返回路径。
+- 反向证据、替代解释、允许的转换或委派：`fn`/`async_fn` 的返回类型是 `Any`，默认路径始终创建新的输出对象；这支持“任意业务返回值被包装”的替代解释。异常是另一条明确路径：`calling.py:27-84` 和 `base_agent.py:347-381` 捕获异常并构造 `is_error=True`，不能据此证明正常返回的嵌套 `ToolOutput` 必须展开。
+- 首次判断（从 RULES.md 选择，或说明分类缺陷）：本例不能诚实压成一个标签。**直接函数返回 `ToolOutput`：未建立适用目标**；当前证据没有把该内层对象定义为当前调用的目标错误通道。**callback 返回 `ToolOutput`：直接支持保留义务**；callback 契约明确把它定义为最终覆盖输出，且实现原样返回。
+- 仍需接受的推断／未解决冲突：直接返回路径的“不适用”依赖“Any 返回值按业务值包装”的解释；尚无专门负向测试证明嵌套 `ToolOutput` 必须保持外层 `is_error=False`。callback 对象可自行填写不同 `tool_name/raw_input`，所以字段一致性仍由用户负责。
+- 哪项新增证据会推翻当前判断：若 `FunctionTool` API 文档或同路径测试明确允许被包装函数直接返回 `ToolOutput` 作为最终输出，则直接返回子结论会改为保留义务；若 callback 文档说明返回对象只当业务 payload，则 callback 子结论会被推翻。
+- 如执行测试，最小输入、断言点和预期的依据是什么：未执行。最小同步/异步函数各返回 `ToolOutput(..., is_error=True)`，预测 `call/acall` 的外层 `is_error=False`、`raw_output` 是内层对象；callback 返回同一对象时预测对象身份或至少 `is_error=True` 原样保留。依据是上述构造和直接 return 分支。
+- 此处是静态预测还是实际执行（命令、日志）：静态预测；没有运行依赖。
+- 实际用时、追加检索、帮助请求：未为单元独立计时；读取五个固定源码文件中与定义、构造和消费者相关的完整函数/类段；无帮助请求。
+- 判断信心（高／中／低）及原因：高（行为预测）；中高（规范分类）。代码分支非常明确，争点仅在普通函数直接返回同名框架对象是否有未附材料中的公开承诺。
+
+## 单元 N3 — MAF Go：MCP 工具结果与调用预算
+
+- 分析的源失败类别、版本、配置和生命周期：版本 `86079f91803314c1f3a6bbc249b6f3ed0c933854`。源是 MCP `CallToolResult.IsError=true` 的协议内工具执行失败，明确区别于 `session.CallTool` 返回的传输/协议 Go `error`。配置关注 `toolautocall.MaximumConsecutiveErrorsPerRequest`、`IncludeDetailedErrors` 及可能的自定义 middleware。生命周期从 MCP wrapper 的局部返回，到 autocall 将结果包装为 `FunctionResultContent` 并计算连续错误预算。
+- 源、转换步骤、目标及首个消费者（源码位置）：wrapper 在 `mcptool/mcp.go:484-497` 只把 Go `error` 当调用错误；`IsError` 结果触发 envelope（`:79-103`），完整原对象放进 `ContentHeader.RawRepresentation` 并序列化成文本。`TestCallPreservesMCPErrorResult` 明确断言 `err == nil`、文本含失败信息且 raw `IsError=true`（`mcp_test.go:41-112`）。autocall 把正常返回状态包装成 `FunctionResultContent.Result`，不设置 `Error`（`autocall.go:1156-1170`）；预算只计 `FunctionResultContent.Error != nil`（`:1043-1067`）。
+- 源和目标代表同一调用的依据／不确定性：MCP wrapper 的 raw envelope 就是该次 `CallTool` 返回对象；autocall 的 `FunctionResultContent.CallID` 来自当前函数调用（`:1167-1169`）。但 MCP 内层协议结果没有被映射成 autocall 的 Go `Error`，所以二者虽是同一调用，却是有意区分的错误类别/通道。
+- 正面契约证据（位置、适用范围、事实与推断分开）：事实：原生测试直接规定局部返回必须 `err=nil`，同时 raw 对象保留 `IsError`。事实：`Config` 文档把连续错误预算描述为“failing function-invocation iterations”，但实现以 `FunctionResultContent.Error` 为唯一计数信号（`autocall.go:69-74`、`:88-93`、`:1043-1067`）。事实：issue #492 提交者随后更正初始主张，承认模型侧 in-band 结果保留是既定设计。
+- 反向证据、替代解释、允许的转换或委派：2026-09-09 维护者 `qmuntal` 明确表示 autocall 不应特判 MCP `IsError=true`，需要处理者应使用自定义 middleware；issue 随即关闭。PR #189 的摘要也明确目标是保留 rich envelope/raw protocol object，而不是把它升级为 Go error。该具体同路径设计说明优先于“所有失败都应消耗错误预算”的笼统类比。
+- 首次判断（从 RULES.md 选择，或说明分类缺陷）：**明确允许当前转换／丢失**，精确范围是：允许 MCP in-band `IsError` 不转换为 wrapper 的 Go `error`，也不自动计入 autocall 连续异常预算。这里并非 payload 全丢失；失败标志仍可通过 raw envelope 读取，失败文本仍提供给模型。
+- 仍需接受的推断／未解决冲突：维护者评论给出设计立场，但“自定义 middleware”没有形成包内标准化接收接口或自动转移规则，因此不另标“明确委派责任”。`Config` 中“failing”一词较宽，与实现/维护者解释之间存在措辞张力，但具体测试和后续评论解决了当前 MCP 路径的适用冲突。
+- 哪项新增证据会推翻当前判断：维护者后来引入正式的 MCP failure adapter、修改 autocall 测试让 `IsError` 消耗预算，或 API 文档明确把预算扩展到所有协议内失败，均会推翻当前版本结论。
+- 如执行测试，最小输入、断言点和预期的依据是什么：未执行。最小集成测试：MCP server 返回 `IsError=true` 且 Go `error=nil`；断言 wrapper `err=nil`、raw flag 保留；让 provider 连续请求同工具，预测默认 autocall 不因该 flag 增加 `errCount`，除非自定义 middleware 将其转为 `FunctionResultContent.Error`/Go error。
+- 此处是静态预测还是实际执行（命令、日志）：静态预测；未运行 Go tests。
+- 实际用时、追加检索、帮助请求：未单独计时；读取源码、原生测试、issue #492 全部评论和时间线、PR #189 元数据；无帮助请求。
+- 判断信心（高／中／低）及原因：高。存在精确原生测试、实现分支和后续维护者同路径说明，三者相互一致。
+
+## 单元 N4 — MAF Python：AG-UI 往返与 Bedrock 编码
+
+- 分析的源失败类别、版本、配置和生命周期：MAF 版本 `2c49f50cf08ebb6c1687146336f039051f159333`，AG-UI 类型版本 `54c155826620892610d6f9cc0d697d0c6f70ae7c`。源是同一 `function_result` 的 `Content.exception` 机器可读失败状态。生命周期为 Agent Framework → AG-UI tool message → Agent Framework 的 UI/线协议往返，随后作为新请求映射到 Bedrock。
+- 源、转换步骤、目标及首个消费者（源码位置）：`Content.from_function_result` 明确说 `exception` 是函数调用失败时的异常消息，并用 `call_id` 关联调用（`_types.py:887-943`）。outbound adapter 只输出 `id/role/content/toolCallId`，忽略 `fr.exception`（`_message_adapters.py:1016-1035`）。AG-UI `ToolMessageSchema` 实际存在可选 `error` 字段（`types.ts:147-158`）。inbound adapter 也只读 content/result 和 call id，构造时未传 `exception`，亦未读 `msg.error`（`_message_adapters.py:695-720`、`:848-864`）。Bedrock 是首个明确读取该通道的后续消费者：`content.exception` 决定 `toolResult.status`，并追加错误文本（`_chat_client.py:562-592`）。
+- 源和目标代表同一调用的依据／不确定性：outbound 保留 `toolCallId=fr.call_id`，inbound 再写回 `call_id`，所以相关 ID 支持同一调用。消息跨 UI/序列化边界后是否被视为“同一 Content 对象生命周期”不确定，但语义上是同一工具结果的协议往返。
+- 正面契约证据（位置、适用范围、事实与推断分开）：事实：源 `exception` 的 API 文档明确表示失败；AG-UI ToolMessage 有可选 `error`；Bedrock 将同一 `exception` 映射为协议 `status=error`。推断：AG-UI `error` 应是该 failure channel 的对应目标，且 inbound 应反向恢复 `exception`。材料中没有字段语义注释或同路径失败测试直接证明这一对应关系。
+- 反向证据、替代解释、允许的转换或委派：可能解释是 AG-UI adapter 只承担 UI 展示，错误文本可被拼进 `content`，而不是保证可逆语义；但当前 outbound 也没有保证把 exception 文本并入 content。另一个解释是往返后的消息只用于模型上下文，不应再送到 Bedrock；包内代码并未给出这样的生命周期限制。
+- 首次判断（从 RULES.md 选择，或说明分类缺陷）：**有依据的对应推断**。存在可定位的源失败字段、同调用 ID、AG-UI 可选错误字段和 Bedrock 消费者，但 `exception ↔ error` 仍依赖跨协议字段语义与生命周期推断。
+- 仍需接受的推断／未解决冲突：必须接受 AG-UI `error` 表示工具执行失败而非纯 UI 错误说明，并接受 round-trip 输出会重新进入 provider mapper。没有随包测试覆盖异常往返。
+- 哪项新增证据会推翻当前判断：若 AG-UI API 明确规定 `error` 不代表工具失败，或 MAF 文档明确声明该 adapter 是有意只保留展示内容且回程不得进入 provider，则推翻；一组 `exception -> error -> exception` round-trip 测试会升级为直接支持。
+- 如执行测试，最小输入、断言点和预期的依据是什么：未执行。构造 `Content.from_function_result(call_id="c1", result="partial", exception="boom")`；预测 outbound 消息没有 `error`；再 inbound 得到 `exception=None`；Bedrock 映射为 `status="success"`。直接把原 Content 送 Bedrock则预测 `status="error"` 且 content 追加 `boom`。
+- 此处是静态预测还是实际执行（命令、日志）：静态预测；没有导入项目依赖。
+- 实际用时、追加检索、帮助请求：未单独计时；读取四个固定文件的相关类型和转换函数；无帮助请求。
+- 判断信心（高／中／低）及原因：中。丢失行为与 Bedrock 分支很明确；规范对应关系缺正式说明或同路径测试。
+
+## 单元 N5 — BeeAI TypeScript：MCPTool 与 Tool.run
+
+- 分析的源失败类别、版本、配置和生命周期：TypeScript 版本 `6a8b28f54073790f9a8135320a0e9ed1d4cef602`。区分三类：(1) MCP `CallToolResult.isError=true` 的协议内工具执行失败；(2) MCP client promise reject 或普通异常；(3) OpenMeteo HTTP non-OK 与 domain-not-found。生命周期为具体工具 `_run` 到 `Tool.run` 的成功/错误 emitter，再到 requirement agent 的 `runTool`。
+- 源、转换步骤、目标及首个消费者（源码位置）：`MCPTool._run` 无条件把 `client.callTool` 的 resolved result 包装为 `MCPToolOutput`（`mcp.ts:47-56`），未读取 `isError`。`Tool.run` 只在抛出/拒绝时进入 retry/error emitter 并最终抛 `ToolError`（`base.ts:196-264`）；`runTool` 只捕获 `ToolError` 写入 `result.error`（`agents/.../tool.ts:56-75`）。对照路径中 HTTP non-OK 与地理域未找到都显式 `throw new ToolError`（`openMeteo.ts:207-210`、`:241-250`），且 unknown location 有明确拒绝测试（`openMeteo.test.ts:118-124`）。
+- 源和目标代表同一调用的依据／不确定性：`MCPToolOutput` 中保留的是当前 `callTool` 的完整 result，因此 payload 属于同一调用；但 framework 的机器可读失败通道是被抛出的 `ToolError`/`ToolInvocationResult.error`。是否必须把 MCP in-band flag 映射到该通道，TypeScript 材料没有直接 API 承诺。
+- 正面契约证据（位置、适用范围、事实与推断分开）：事实：同一 TypeScript 工具框架把 HTTP 和 domain failure 作为 `ToolError`，`Tool.run`/agent 对此有专门错误控制流。事实：MCP wrapper 当前不做同样映射，正常 output 仍含完整 `isError` payload。推断：MCP 协议已经明确将该结果分类为工具执行失败，因此应类比映射到 `ToolError`，以便同一框架消费者得到一致状态。
+- 反向证据、替代解释、允许的转换或委派：`mcp.test.ts` 只测试列举和成功调用，没有 `isError` 负向测试。BeeAI issue #1064 及合并 PR #1065 明确接受“isError 时 raise ToolError”，但 `beeai-1065-files.json` 显示只修改 Python 的 `mcp.py` 和 Python 测试；它不能直接证明 TypeScript 固定版本的契约。文档“可修复错误可向 agent 返回 hint”（`tools.mdx:1687-1690`）也允许某些失败作为模型可见内容处理，形成替代解释。
+- 首次判断（从 RULES.md 选择，或说明分类缺陷）：**有依据的对应推断**。TypeScript 的错误接口、相邻具体工具和 Python 上游决定共同形成正面依据，但仍需跨工具类别和跨语言一致性的推断；Python PR 不直接覆盖 TypeScript。
+- 仍需接受的推断／未解决冲突：需要接受 MCP `isError` 与 HTTP/domain `ToolError` 属于目标框架中的同一失败类别，而非有意保留给模型自纠的普通 output。没有 TypeScript 维护者意见或 `isError` 测试解决这一点。
+- 哪项新增证据会推翻当前判断：TypeScript 维护者或测试若明确断言 `isError` 应作为成功的 `MCPToolOutput` 返回，则会转为“明确允许”；相反，新增 TypeScript `isError`→`ToolError` 测试/文档会升级为直接支持。
+- 如执行测试，最小输入、断言点和预期的依据是什么：未执行。让 MCP server resolve `{content:[...], isError:true}`；当前静态预测 `tool.run()` fulfilled、success emitter 触发、`runTool.error===null`，但 output 中仍可读 `isError=true`。让 `callTool` reject 则预测被包装/抛成 `ToolError`。
+- 此处是静态预测还是实际执行（命令、日志）：静态预测；未运行 Vitest/E2E。
+- 实际用时、追加检索、帮助请求：未单独计时；读取 TypeScript 实现、测试、对照工具、文档及 BeeAI issue/PR 材料；无帮助请求。
+- 判断信心（高／中／低）及原因：中。行为预测直接，规范是否要求跨语言/跨类别一致仍缺 TypeScript 直接证据。
+
+## 单元 N6 — MAF Go：FunctionResultContent 的 JSON 往返
+
+- 分析的源失败类别、版本、配置和生命周期：版本 `86079f91803314c1f3a6bbc249b6f3ed0c933854`。源是 `FunctionResultContent.Error`（函数调用失败的 Go `error`），转换是通用 JSON marshal/unmarshal 的持久化/交换生命周期，不是即时 autocall 内存路径。
+- 源、转换步骤、目标及首个消费者（源码位置）：结构注释定义 `Error` 为函数调用失败时的错误（`message/content.go:410-417`）；专用 `serializedFunctionResultContent` 只有 header、CallID、Result、Type（`:401-408`）。Marshal 明确不写 Error，Unmarshal 明确把 Error 清为 nil（`:419-438`）。首个消费者是任何解码后的 `FunctionResultContent` 读取者。
+- 源和目标代表同一调用的依据／不确定性：CallID 和 Result 往返保留，所以解码对象仍表示同一调用；但 `error` 不是可序列化契约的一部分。Go error 本身也没有稳定跨进程表示，支持将其视为仅进程内状态。
+- 正面契约证据（位置、适用范围、事实与推断分开）：若只看结构字段和同 CallID，可提出保留推断；但这被更具体反向证据直接否定。事实层预测无歧义：Error 丢失，Result 保留。
+- 反向证据、替代解释、允许的转换或委派：`TestFunctionResultContent_ErrorNotSerialized` 明确断言 JSON 中不得出现 `Error` 且解码后必须为 nil（`content_test.go:253-278`）；`TestFunctionContentUnmarshal_ClearsStaleError` 还要求覆盖旧对象时清掉 stale error（`:280-315`）。这是同版本、同转换、同字段的具体负向测试。
+- 首次判断（从 RULES.md 选择，或说明分类缺陷）：**明确允许当前转换／丢失**。允许范围严格限定为 JSON 生命周期；不能外推到即时调用路径或其他 provider serializer。
+- 仍需接受的推断／未解决冲突：为什么选择不序列化（安全、Go error 不稳定、临时诊断状态等）在材料中没有说明，但无需依赖该原因才能判定当前转换契约。
+- 哪项新增证据会推翻当前判断：只有修改/替换这些精确负向测试和 serializer 合约、增加明确的序列化错误表示，才会推翻固定版本结论；一般性的“错误应保留”原则不足以推翻。
+- 如执行测试，最小输入、断言点和预期的依据是什么：未执行。最小测试就是现有测试：对象含 CallID、Result、非 nil Error；预测 JSON 无 `Error`，解码后 CallID/Result 保留而 Error=nil。
+- 此处是静态预测还是实际执行（命令、日志）：静态预测；未运行 `go test`。
+- 实际用时、追加检索、帮助请求：未单独计时；读取结构、专用 serializer 和两个精确测试；无帮助请求。
+- 判断信心（高／中／低）及原因：高。同路径负向测试直接规定当前行为。
+
+## 单元 N7 — Google ADK：Interactions 成对转换
+
+- 分析的源失败类别、版本、配置和生命周期：版本 `a119dd7751082dbbd9a65f71e359abdc2be659cc`。分析两个方向：(A) `types.FunctionResponse.response` 中 `error` key → Interactions `FunctionResultStepParam.is_error`；(B) `FunctionResultStep.is_error` 或流式 `FunctionResultDelta.is_error` → `types.FunctionResponse`。生命周期覆盖非流式 step 与流式 delta 的协议转换。
+- 源、转换步骤、目标及首个消费者（源码位置）：方向 A 在 `interactions_utils.py:352-378` 依据 response dict 的 `error` key 设置 `is_error`，保留 name/call_id/result。方向 B 的非流式转换在 `:589-611`、`:666-675`，只转换 `step.result`，完全不读取 `step.is_error`；流式 delta 在 `:1105-1116` 同样不读取 `delta.is_error`。目标 `FunctionResponse` 的失败约定由方向 A 源码注释表述为“error response should be inside an error key”（`:354-355`）。
+- 源和目标代表同一调用的依据／不确定性：两个方向都传递 call_id/id 和 name，足以关联同一工具调用。唯一不确定性是方向 B 如何将独立 `is_error=true` 编码进只能接收 dict 的 `FunctionResponse.response`：可能把结果置于 `error` key，也可能要求上游 result 本身已经带 `error`。
+- 正面契约证据（位置、适用范围、事实与推断分开）：方向 A 有精确实现注释和原生负向测试：`response={'error': ...}` 必须得到 `is_error=True`，且 payload/调用 ID 保留（`test_interactions_utils.py:358-373`），故为直接证据。方向 B 有成对转换结构、同调用 ID、源类型的独立 `is_error` 字段及方向 A 的目标错误约定；这些只支持对称性/对应推断。现有 FunctionResultStep 和 Delta 测试只覆盖非错误结果（`:989-1036`、`:2034-2055`）。
+- 反向证据、替代解释、允许的转换或委派：替代解释是 Interactions 的 `result` 在 `is_error=true` 时已经包含 `{'error': ...}`，因此即使忽略 flag 仍能靠 payload 恢复；但类型允许 result 为 dict/list/string，材料没有规定错误结果必含该 key。方向 B 没有显式负向测试允许丢 flag，也没有维护者说明。
+- 首次判断（从 RULES.md 选择，或说明分类缺陷）：必须按方向拆分。**FunctionResponse → FunctionResultStepParam：直接支持保留义务**。**FunctionResultStep/FunctionResultDelta → FunctionResponse：有依据的对应推断**；需要成对对称性及错误 payload 编码方式的额外解释。
+- 仍需接受的推断／未解决冲突：方向 B 必须接受独立 `is_error` 是应跨边界保留的语义，而不是只供 Interactions 客户端局部使用；还需决定 string/list 错误如何编码为 FunctionResponse 的 `error` dict。
+- 哪项新增证据会推翻当前判断：若 Interactions API 文档规定 `is_error=true` 时 result 必须自身带 `error` key，且 ADK 只需传 result，则方向 B 可能是“已间接保留”；若文档规定 `is_error` 仅为展示 hint、不应映射回 GenAI，则会推翻对应推断。错误 step/delta 的原生测试最有决定性。
+- 如执行测试，最小输入、断言点和预期的依据是什么：未执行。非流式和 delta 各构造 `is_error=true, result='boom', call_id='c1'`；当前预测目标 `FunctionResponse.response == {'result':'boom'}`，没有 error key，反向再转会得到 `is_error=false`。若 result 原本为 `{'error':'boom'}`，则 payload 自带错误 key 并可在再次 outbound 时恢复 true。
+- 此处是静态预测还是实际执行（命令、日志）：静态预测；未运行 pytest。
+- 实际用时、追加检索、帮助请求：未单独计时；读取成对转换、stream delta handler 和相关原生测试；无帮助请求。
+- 判断信心（高／中／低）及原因：高（当前行为及方向 A）；中（方向 B 的规范结论），因为缺少错误 step/delta 的直接测试和 API 级编码说明。
+
+## 必须补充的证据
+
+1. N1：公开 callback API 文档及“异常 + callback 返回普通字典/错误字典”的同路径测试。
+2. N2：被包装函数直接返回 `ToolOutput` 的正式支持声明或负向测试；callback 返回对象字段一致性的约束。
+3. N3：MCP `IsError` 穿过 autocall 的集成测试，以及自定义 middleware 是否为正式责任接收接口的文档。
+4. N4：`Content.exception ↔ AG-UI ToolMessage.error` 的双向映射规范与 round-trip 测试；明确 round-trip 消息是否会进入 provider mapper。
+5. N5：TypeScript MCP `isError` 的负向测试和维护者对 TypeScript 路径的明确立场，不能用仅改 Python 的 PR 替代。
+6. N6：若研究问题包含“为何允许”，需补充设计理由；但判定当前 JSON 行为不再需要额外证据。
+7. N7：`FunctionResultStep/Delta(is_error=true)` 的测试，以及非 dict 错误 result 到 `FunctionResponse.response` 的规范编码。
+
+## 可复用规范评价
+
+- 哪些前提可以由 API 级规范一次定义、跨多个位置复用：可统一定义每种结果类型的权威失败判别器；调用相关键及其所有者；每一转换边界的源类别→目标字段/异常/拒绝映射；正常、失败、部分结果、重试、回调恢复的配置语义；serializer 是运行时、持久化、UI 还是 provider 生命周期；错误详情与错误状态是否允许因安全/兼容性分别丢弃；以及责任转移的正式接收接口。
+- 哪些仍依赖逐案判断：任意业务 payload 中名为 `error` 的键；嵌套同名结果类型；协议内、供模型自纠的失败是否属于异常预算；callback 返回代表恢复还是失败替代；流式/部分结果；跨语言实现是否承诺一致；序列化边界是否有意只保留可移植字段；同 call id 是否真的表示同一生命周期阶段。
+- 是否同意开展下一阶段自动化试验，理由：**有条件同意**。应先把分析单位改成“版本 × 路径 × 配置 × 失败类别 × 生命周期”，允许一个案例有多个子判断；自动化可验证本文列出的行为预测，但不能把测试通过当作规范成立，也不能据本轮证明对新模块的发现迁移性。
+- 是否需要另设独立的新模块应用任务：需要。本轮七例都是作者预选范围，只能评价契约适用性，不能评价独立发现能力或跨项目迁移。
+- 是否需要修改规则；修改会影响哪些已填写结论：建议修改：
+  1. 明确允许一个“案例”按配置/方向输出多个标签，避免 N2、N7 被强制单选。
+  2. 区分“完整 payload 保留”“失败判别器保留”“消费者行为保留”；这会使 N3 的 wrapper 保留与预算不计数同时表达，也能更准确描述 N4/N5。
+  3. 增加“直接透传、没有发生重建”和“未建立适用目标”的边界说明；影响 N2 callback 与直接返回的区分。
+  4. 对持久化/JSON 等生命周期增加“精确负向测试可明确允许非可移植运行时状态丢失”的例示；加强 N6。
+  5. 给维护者后续评论设置证据属性：记录日期、角色、是否同版本同路径、是否形成 API/测试；这会让 N3 的结论更可复核，而不会自动外推到未来版本。
+
+## 对候选可复用规范的结论
+
+候选规范本身方向合理，但其前提**不能在不输入路径级答案的情况下仅靠类型名、payload 完整性或消费者敏感性自动确定**。自动化至少需要 API 级的权威失败判别器、调用关联键、转换表、生命周期、配置/回调责任转移规则及明确的允许丢失例外。遇到任意业务值、嵌套同类型、跨协议字段只靠名称类比、跨语言 PR、流式部分结果、回调恢复语义或相互冲突的同路径测试时，必须人工判断或弃权。

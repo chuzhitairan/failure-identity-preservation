@@ -1,0 +1,3 @@
+project_family,path,language,introduction_revision,introduction_date,repair_revision,repair_date,current_revision,current_state,interpretation
+BeeAI Framework,python/beeai_framework/tools/mcp/mcp.py,Python,,2025-02-19,fecb12717581864b7fae781de05ddbeda35adaf4,2025-09-03,6a8b28f54073790f9a8135320a0e9ed1d4cef602,LEGAL,"PR #1065 explicitly projects result.isError to ToolError and adds a negative test"
+BeeAI Framework,typescript/src/tools/mcp.ts,TypeScript,077f1056974dca13f676f019f5c90ed170d4a207,2025-01-09,,,6a8b28f54073790f9a8135320a0e9ed1d4cef602,STRICT_LAUNDERING,"the TypeScript path predated the Python repair and remained unchanged by that repair: cross-language partial fix"

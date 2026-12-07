@@ -1,0 +1,67 @@
+{
+  "case_id": "P2-10-CONSUMER",
+  "path_id": "P2-10",
+  "framework": "Microsoft Agent Framework Python",
+  "versions": {
+    "agent-framework-core": "1.17.0",
+    "agent-framework-ag-ui": "1.2.2",
+    "agent-framework-bedrock": "1.0.0b260730"
+  },
+  "source_failure": {
+    "exception": "permission denied"
+  },
+  "boundary_output": {
+    "id": "msg-1",
+    "role": "tool",
+    "content": "permission denied",
+    "toolCallId": "call-1"
+  },
+  "restored_carrier": {
+    "exception": null
+  },
+  "matched_consumer": "BedrockChatClient._convert_content_to_bedrock_block",
+  "laundered_consumer_state": {
+    "toolResult": {
+      "toolUseId": "call-1",
+      "content": [
+        {
+          "text": "permission denied"
+        }
+      ],
+      "status": "success"
+    }
+  },
+  "preserved_failure_consumer_state": {
+    "toolResult": {
+      "toolUseId": "call-1",
+      "content": [
+        {
+          "text": "permission denied"
+        },
+        {
+          "text": "permission denied"
+        }
+      ],
+      "status": "error"
+    }
+  },
+  "success_consumer_state": {
+    "toolResult": {
+      "toolUseId": "call-1",
+      "content": [
+        {
+          "text": "ok"
+        }
+      ],
+      "status": "success"
+    }
+  },
+  "transition": {
+    "laundered": "success",
+    "preserved_failure": "error",
+    "ordinary_success": "success"
+  },
+  "result_level": "STRICT_LAUNDERING",
+  "consumer_transition_class": "provider_wire_failure_status",
+  "api_calls": 0
+}

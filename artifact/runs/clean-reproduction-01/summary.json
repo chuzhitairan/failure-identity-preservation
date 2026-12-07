@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "run_kind": "CLEAN_ISOLATED_STRICT_MECHANISM_REPRESENTATIVES",
+  "receipts": [
+    {
+      "path_id": "P2-10",
+      "receipt": "P2-10-CONSUMER.json",
+      "verdict": "STRICT_LAUNDERING",
+      "consumer_transition_class": "provider_wire_failure_status",
+      "sha256": "294BB14ED7429A5616359DD346AAAB0D1C545CE3374AF33182DBEFE9AA702446"
+    },
+    {
+      "path_id": "P3-01",
+      "receipt": "P3-01-CONSUMER.json",
+      "verdict": "STRICT_LAUNDERING",
+      "consumer_transition_class": "error_budget_policy_route",
+      "sha256": "81AD94A641D0CB9CA4D860258062EF2C8EE803C49CD580D068C4809342D3F3F9"
+    },
+    {
+      "path_id": "P7-04",
+      "receipt": "P7-04-CONSUMER.json",
+      "verdict": "STRICT_LAUNDERING",
+      "consumer_transition_class": "provider_wire_failure_status",
+      "sha256": "D40061DA504F482E24E565D7AE8C44932F2A136650E5C43DDB540B72599BBC41"
+    },
+    {
+      "path_id": "P7-05",
+      "receipt": "P7-05-CONSUMER.json",
+      "verdict": "STRICT_LAUNDERING",
+      "consumer_transition_class": "provider_wire_failure_status",
+      "sha256": "93105DA42F77D2258DACBEACF0630E689574D78C9C42568457F82891E0386150"
+    },
+    {
+      "path_id": "P9-01",
+      "receipt": "P9-01-CONSUMER.json",
+      "verdict": "OBLIGATION_VIOLATION",
+      "consumer_transition_class": "return_direct_finalization",
+      "sha256": "07F166A7B05BE62A79075ED80E322105326FF25A55FBB3378E05324B49A52B95"
+    },
+    {
+      "path_id": "P9-02",
+      "receipt": "P9-02-CONSUMER.json",
+      "verdict": "LAUNDERING_WITH_CONSEQUENCE",
+      "consumer_transition_class": "error_on_tool_error_policy",
+      "sha256": "7EBD1732871EF5A31F64B5EF5111439D06C80EDA11CF453111553AC1F35C43C6"
+    },
+    {
+      "path_id": "P9-03",
+      "receipt": "P9-03-CONSUMER.json",
+      "verdict": "OBLIGATION_VIOLATION",
+      "consumer_transition_class": "return_direct_finalization",
+      "sha256": "CE912032AFD197935C5FD2E14C9EA2B5E94008A7909664383727180F0B5E8699"
+    },
+    {
+      "path_id": "P9-04",
+      "receipt": "P9-04-CONSUMER.json",
+      "verdict": "LAUNDERING_WITH_CONSEQUENCE",
+      "consumer_transition_class": "error_on_tool_error_policy",
+      "sha256": "C477DDD376FEED490089FF419C8AF6A1133711CB970D42B03A304B4F166FF88C"
+    }
+  ],
+  "path_receipts": 8,
+  "mechanism_clusters": 4,
+  "conservative_lineages": 3,
+  "consumer_transition_classes": 4,
+  "external_api_calls": 0,
+  "go_stdout_sha256": "1B58AA0545D200FD0527FFEE3777AD2FBF17665568C650F48F6F73A3C98C0F7A",
+  "llamaindex_success_control_sha256": "D1ED2EE8B7957FC26CC1E70BCEC6B99F9CBA5821E545DBCF9E09329348176365"
+}

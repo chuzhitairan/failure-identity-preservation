@@ -1,0 +1,56 @@
+[
+  {
+    "case_id": "C1",
+    "project": "Microsoft Agent Framework Python",
+    "cohort": "ORIGINAL",
+    "adapter_path": "artifact/probes/minimal-repair-validation/python_repair_validation.py",
+    "adapter_entry": "maf_python",
+    "case_specific_nonblank_loc": 224,
+    "evidence_locator": "artifact/runs/minimal-repair-validation/raw/maf-python.json"
+  },
+  {
+    "case_id": "C2",
+    "project": "Microsoft Agent Framework Go",
+    "cohort": "ORIGINAL",
+    "adapter_path": "artifact/probes/minimal-repair-validation/maf_go_repair_validation_test.go",
+    "adapter_entry": "whole-file probe",
+    "case_specific_nonblank_loc": 321,
+    "evidence_locator": "artifact/runs/minimal-repair-validation/raw/maf-go-patched.log"
+  },
+  {
+    "case_id": "C3",
+    "project": "Google ADK",
+    "cohort": "ORIGINAL",
+    "adapter_path": "artifact/probes/minimal-repair-validation/python_repair_validation.py",
+    "adapter_entry": "google_adk",
+    "case_specific_nonblank_loc": 155,
+    "evidence_locator": "artifact/runs/minimal-repair-validation/raw/google-adk.json"
+  },
+  {
+    "case_id": "C4",
+    "project": "LlamaIndex",
+    "cohort": "ORIGINAL",
+    "adapter_path": "artifact/probes/minimal-repair-validation/python_repair_validation.py",
+    "adapter_entry": "llamaindex",
+    "case_specific_nonblank_loc": 255,
+    "evidence_locator": "artifact/runs/minimal-repair-validation/raw/llamaindex.json"
+  },
+  {
+    "case_id": "C5",
+    "project": "BeeAI Framework TypeScript",
+    "cohort": "INDEPENDENT_EXTENSION",
+    "adapter_path": "artifact/extension/probes/beeai_mcp_public_entry_probe.ts",
+    "adapter_entry": "whole-file probe",
+    "case_specific_nonblank_loc": 229,
+    "evidence_locator": "artifact/extension/raw/beeai-mcp-source-patched.json"
+  },
+  {
+    "case_id": "C6",
+    "project": "Strands Agents Python",
+    "cohort": "INDEPENDENT_EXTENSION",
+    "adapter_path": "artifact/extension/probes/strands_mcp_boundary_probe.py",
+    "adapter_entry": "whole-file probe",
+    "case_specific_nonblank_loc": 58,
+    "evidence_locator": "artifact/extension/raw/strands-mcp-boundary.json"
+  }
+]

@@ -1,0 +1,6 @@
+case_id,project,configuration,source_failure_channel,target_control_channel,responsibility_evidence,first_dependent_consumer,gate_outcome,disposition
+C5,BeeAI TypeScript,current MCPTool,CallToolResult.isError,ToolError on MCPToolOutput,RequirementAgent branches on ToolError,RequirementAgent,ELIGIBLE,AFFECTED
+R1,Semantic Kernel,current MCP conversion,CallToolResult.isError,none,no explicit transfer evidence,not reached,STOP_NO_TARGET,INELIGIBLE_STOP
+R2,Agno,current MCP wrapper,CallToolResult.isError,ordinary ToolResult text,source comment and regression test assign handling to model loop,model loop,STOP_EXPLICIT_TRANSFER,TRANSFER_STOP
+R3-D,Mastra 1.17.3,onToolError=throw,CallToolResult.isError,rejected Promise with MastraError,default public option and first-party agent integration test,public tool boundary then failed-tool-call surfaces,ELIGIBLE,CONFORMING
+R3-R,Mastra 1.17.3,onToolError=return,CallToolResult.isError,raw CallToolResult retains isError,explicit public option transfers handling to caller,caller,STOP_EXPLICIT_TRANSFER,TRANSFER_STOP

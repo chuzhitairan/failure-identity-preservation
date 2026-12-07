@@ -1,0 +1,57 @@
+{
+  "phase": "target",
+  "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854",
+  "toolchain": "go version go1.26.5 windows/amd64",
+  "tracked_changed_files": [
+    "agent/harness/toolautocall/autocall.go"
+  ],
+  "commands": [
+    {
+      "label": "go-target-matrix",
+      "command": [
+        "go",
+        "test",
+        "./agent/harness/toolautocall",
+        "-run",
+        "^TestSystematicFailureSequences$",
+        "-count=1",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "artifact/focused-followup/raw/go-target-matrix.log",
+      "sha256": "d2949e273b31bbe98bcd58b0c225356a4ed446cf1cf833119388d35e8be2bf03"
+    },
+    {
+      "label": "go-target-controls",
+      "command": [
+        "go",
+        "test",
+        "./tool/mcptool",
+        "./agent/harness/toolautocall",
+        "-run",
+        "TestCallPreservesMCPErrorResult|TestTargetProjection|TestFocusedNativeControl",
+        "-count=1",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "artifact/focused-followup/raw/go-target-controls.log",
+      "sha256": "839aa2583b059e62750aa8048d8ecb280febf79e2b445d01af2af4ec4e378f63"
+    },
+    {
+      "label": "go-target-packages",
+      "command": [
+        "go",
+        "test",
+        "./tool/mcptool",
+        "./agent/harness/toolautocall",
+        "-count=1"
+      ],
+      "exit_code": 0,
+      "log": "artifact/focused-followup/raw/go-target-packages.log",
+      "sha256": "2826d777bc241636d54459a435c253066c6cac0f28b4d92fbf487cf696726450"
+    }
+  ],
+  "matrix_sha256": "c31db401d31c4c5f7f80cfeb9aeabe83fda3aa91b8d513f9f6e4812d2317cbcd",
+  "wrapper_sha256": "027cd0666dd66128b188639444162260fc492fa23a93c9ce5ce18d49a13b6271",
+  "target_constructor_sha256": "1f2ad69c0e4c0091de6760ca8f9a92d33fa38e57fa9db4dbb6e0c0f0845e3de4"
+}

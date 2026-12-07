@@ -1,0 +1,75 @@
+diff --git a/agent/harness/toolautocall/autocall.go b/agent/harness/toolautocall/autocall.go
+index 265e55b..05fd9a7 100644
+--- a/agent/harness/toolautocall/autocall.go
++++ b/agent/harness/toolautocall/autocall.go
+@@ -991,12 +991,25 @@ type functionInvocationResult struct {
+ 	err    error
+ }
+ 
++// consecutiveErrorTraceEvent records a read-only snapshot of autocall's native
++// consecutive-error counter for a single tool-invocation iteration.
++type consecutiveErrorTraceEvent struct {
++	ErrCountBefore int
++	ErrCountAfter  int
++	HostErrPresent bool
++	Stopped        bool
++	StopPath       string
++}
++
++var consecutiveErrorTraceHook func(consecutiveErrorTraceEvent)
++
+ func (f *autocall) processFunctionCalls(ctx context.Context, tools map[string]tool.SchemaTool, funcCalls []*message.FunctionCallContent, errCount int) (*message.Message, int, error) {
+ 	// We must add a response for every tool call, regardless of whether we successfully executed it or not.
+ 	// If we successfully execute it, we'll add the result. If we don't, we'll add an error.
+ 	if len(funcCalls) == 0 { // invariant
+ 		panic("function calls expected")
+ 	}
++	errCountBefore := errCount
+ 	captureCurrentIterationErrors := errCount < f.maximumConsecutiveErrorsPerRequest
+ 	// Process all functions. If there's more than one and concurrent invocation is enabled, do so in parallel.
+ 	results := make([]functionInvocationResult, 0, len(funcCalls))
+@@ -1021,6 +1034,15 @@ func (f *autocall) processFunctionCalls(ctx context.Context, tools map[string]to
+ 		for _, fc := range funcCalls {
+ 			result := f.processFunctionCall(ctx, tools, fc)
+ 			if !captureCurrentIterationErrors && result.status == functionInvocationStatusException {
++				if consecutiveErrorTraceHook != nil {
++					consecutiveErrorTraceHook(consecutiveErrorTraceEvent{
++						ErrCountBefore: errCountBefore,
++						ErrCountAfter:  errCount,
++						HostErrPresent: true,
++						Stopped:        true,
++						StopPath:       "short_circuit_exception",
++					})
++				}
+ 				return nil, errCount, result.err
+ 			}
+ 			results = append(results, result)
+@@ -1033,6 +1055,28 @@ func (f *autocall) processFunctionCalls(ctx context.Context, tools map[string]to
+ 	newMsg := f.createResponseMessage(results)
+ 	var err error
+ 	errCount, err = f.updateConsecutiveErrorCountOrThrow(ctx, newMsg, errCount)
++	if consecutiveErrorTraceHook != nil {
++		hostErrPresent := false
++		if newMsg != nil {
++			for _, content := range newMsg.Contents {
++				if frc, ok := content.(*message.FunctionResultContent); ok && frc.Error != nil {
++					hostErrPresent = true
++					break
++				}
++			}
++		}
++		stopPath := "continue"
++		if err != nil {
++			stopPath = "threshold_exceeded"
++		}
++		consecutiveErrorTraceHook(consecutiveErrorTraceEvent{
++			ErrCountBefore: errCountBefore,
++			ErrCountAfter:  errCount,
++			HostErrPresent: hostErrPresent,
++			Stopped:        err != nil,
++			StopPath:       stopPath,
++		})
++	}
+ 	if err != nil {
+ 		return nil, errCount, err
+ 	}

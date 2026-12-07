@@ -1,0 +1,21 @@
+--- a/python/packages/ag-ui/agent_framework_ag_ui/_message_adapters.py
++++ b/python/packages/ag-ui/agent_framework_ag_ui/_message_adapters.py
+@@ -857,7 +857,9 @@
+                 func_result = str(result_content)
+             chat_msg = Message(
+                 role="tool",
+-                contents=[Content.from_function_result(call_id=str(tool_call_id), result=func_result)],
++                contents=[Content.from_function_result(
++                    call_id=str(tool_call_id), result=func_result, exception=msg.get("error")
++                )],
+             )
+             if "id" in msg:
+                 chat_msg.message_id = msg["id"]
+@@ -1031,6 +1033,7 @@
+                         "role": "tool",
+                         "content": fr.result if fr.result is not None else "",
+                         "toolCallId": fr.call_id,
++                        **({"error": fr.exception} if fr.exception is not None else {}),
+                     }
+                 )
+             # A mixed message may also carry text / function_call contents alongside

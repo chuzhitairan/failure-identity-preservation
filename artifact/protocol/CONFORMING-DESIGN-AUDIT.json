@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "scope": "31 adjudicated conforming paths in the final current census",
+  "interpretation_limit": "Observed bridge patterns; not defect predictors and not repository-wide path completeness.",
+  "classification_method": {
+    "unit": "the primary source-to-target action of the registered mapper, not every operation in the full source-to-consumer path",
+    "tie_break": [
+      "preserve/unwrap when the source already is a typed failure and remains in that channel",
+      "status-to-typed when an explicit source discriminator is promoted to a host exception or typed failure",
+      "caught-failure-to-host-state when this mapper catches or receives a failed execution and materializes host state",
+      "explicit discriminator projection for the remaining direct flag/status projections"
+    ],
+    "validation_scope": "descriptive post-census coding; the earlier eligibility/outcome agreement statistics do not validate these labels"
+  },
+  "totals": {
+    "paths": 31,
+    "strategies": 4,
+    "success_default_targets": 25,
+    "native_test_scope": {
+      "CONSUMER": 12,
+      "CARRIER_ONLY": 13,
+      "NONE": 1,
+      "ALTERNATE_PATH": 5
+    }
+  },
+  "strategies": [
+    {
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "label": "Explicit discriminator projection",
+      "meaning": "The mapper writes an in-band failure/status discriminator into the target representation.",
+      "paths": 10,
+      "path_ids": [
+        "P10-02",
+        "P3-02",
+        "P4-08",
+        "P4-09",
+        "P5-01",
+        "P5-07",
+        "P7-02",
+        "P8-03",
+        "P8-04",
+        "P8-06"
+      ],
+      "project_families": 6,
+      "success_default_targets": 9,
+      "native_test_scope": {
+        "NONE": 0,
+        "CARRIER_ONLY": 8,
+        "CONSUMER": 1,
+        "ALTERNATE_PATH": 1
+      }
+    },
+    {
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "label": "Status to typed failure channel",
+      "meaning": "An in-band status is promoted to the host's exception or typed-error channel.",
+      "paths": 8,
+      "path_ids": [
+        "P2-01",
+        "P2-02",
+        "P2-03",
+        "P2-07",
+        "P2-09",
+        "P2-11",
+        "P4-01",
+        "P6-01"
+      ],
+      "project_families": 3,
+      "success_default_targets": 5,
+      "native_test_scope": {
+        "NONE": 1,
+        "CARRIER_ONLY": 1,
+        "CONSUMER": 5,
+        "ALTERNATE_PATH": 1
+      }
+    },
+    {
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "label": "Caught failure to host state",
+      "meaning": "A caught exception or failed execution is materialized in host state before consumption.",
+      "paths": 10,
+      "path_ids": [
+        "P2-04",
+        "P3-03",
+        "P4-02",
+        "P5-02",
+        "P5-03",
+        "P5-04",
+        "P5-05",
+        "P6-03",
+        "P8-01",
+        "P8-02"
+      ],
+      "project_families": 5,
+      "success_default_targets": 9,
+      "native_test_scope": {
+        "NONE": 0,
+        "CARRIER_ONLY": 4,
+        "CONSUMER": 5,
+        "ALTERNATE_PATH": 1
+      }
+    },
+    {
+      "strategy": "PRESERVE_OR_UNWRAP_TYPED_FAILURE",
+      "label": "Preserve or unwrap typed failure",
+      "meaning": "The boundary preserves an existing typed failure object or unwraps it without resetting status.",
+      "paths": 3,
+      "path_ids": [
+        "P4-10",
+        "P6-02",
+        "P6-04"
+      ],
+      "project_families": 2,
+      "success_default_targets": 2,
+      "native_test_scope": {
+        "NONE": 0,
+        "CARRIER_ONLY": 0,
+        "CONSUMER": 1,
+        "ALTERNATE_PATH": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "defined_before_execution": true,
+  "date": "2026-09-16",
+  "purpose": "Bounded follow-up to Draft 33, not new discovery or a retrospective upgrade of historical comparison labels",
+  "selection": "Existing inspectable probes and installed environments; selected to repair a disconnected chain and add a native policy control. Not a representative or held-out sample.",
+  "go_target_matrix": {
+    "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854",
+    "patch": "artifact/repairs/maf-go-target-construction-projection.patch",
+    "unchanged_adapter": "artifact/systematic-validation/adapters/maf_go_systematic_test.go",
+    "unchanged_matrix": "artifact/systematic-validation/generated/matrix.json",
+    "scope": "All 90 existing one-tool-per-iteration sequence/limit cells; no multi-tool claim",
+    "observations": ["stopping point", "final provider turn reached"],
+    "controls": "Existing target-projection wrapper/public-entry/threshold/reset tests and two native packages"
+  },
+  "FC1": {
+    "historical_context": "P4-09 was not a connected execution",
+    "source": "AG-UI ToolMessage.error",
+    "mapper": "AGUIAdapter.load_messages",
+    "target": "ToolReturnPart.outcome",
+    "consumer": "AnthropicModel._map_message error-status branch",
+    "conditions": ["failed", "success with the same diagnostic words", "failed result with target outcome erased"],
+    "expected_request_is_error": [true, false, false],
+    "constraints": "Feed the actual loaded ModelRequest into the real request mapper; preserve tool ID and content. No model request."
+  },
+  "FC2": {
+    "historical_context": "P3-03 native Go error path",
+    "source": "native function return error or nil",
+    "mapper": "auto-call invocation classification and FunctionResultContent construction",
+    "target": "FunctionResultContent.Error",
+    "consumer": "auto-call consecutive-error budget",
+    "conditions": "failure/success at limits 0 and 1 on the original implementation; the same text is used in successful content",
+    "expected": "Failure stops at limit 0 and continues with Error set at limit 1; success continues with Error nil at both limits",
+    "constraints": "Target observed on provider continuation; at limit 0 failure, the policy stops before that observation point."
+  },
+  "stop_rule": "Run the declared finite conditions, preserve failed attempts, and report the observed scope. Do not search for replacements based on favorable outcomes."
+}

@@ -1,0 +1,27 @@
+=== RUN   TestCallPreservesMCPErrorResult
+--- PASS: TestCallPreservesMCPErrorResult (0.00s)
+PASS
+ok  github.com/microsoft/agent-framework-go/tool/mcptool
+=== RUN   TestTargetProjectionPreservesWrapperContract
+    wrapper_contract=nil_error payload_preserved=true raw_is_error=true
+--- PASS: TestTargetProjectionPreservesWrapperContract (0.00s)
+=== RUN   TestTargetProjectionRestoresHostPolicy
+--- PASS: TestTargetProjectionRestoresHostPolicy (0.00s)
+    --- PASS: TestTargetProjectionRestoresHostPolicy/failure_limit_zero (0.00s)
+    --- PASS: TestTargetProjectionRestoresHostPolicy/failure_limit_one (0.00s)
+    --- PASS: TestTargetProjectionRestoresHostPolicy/success_limit_zero (0.00s)
+=== RUN   TestTargetProjectionAcrossBudgets
+    limit=0 stop_after=1 wrapper_error=nil
+    limit=1 stop_after=2 wrapper_error=nil
+    limit=3 stop_after=4 wrapper_error=nil
+--- PASS: TestTargetProjectionAcrossBudgets (0.00s)
+=== RUN   TestTargetProjectionConsecutiveReset
+    sequence=[true false true] stopped=false final_turn=true
+    sequence=[true false true true] stopped=true final_turn=false
+--- PASS: TestTargetProjectionConsecutiveReset (0.00s)
+PASS
+ok  github.com/microsoft/agent-framework-go/agent/harness/toolautocall
+
+Full package regression command:
+ok  github.com/microsoft/agent-framework-go/tool/mcptool
+ok  github.com/microsoft/agent-framework-go/agent/harness/toolautocall

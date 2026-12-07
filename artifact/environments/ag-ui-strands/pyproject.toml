@@ -1,0 +1,16 @@
+# Generated from ../../environment-matrix.json; do not hand-edit.
+[project]
+name = "failure-identity-ag-ui-strands"
+version = "0.0.0"
+description = "Pinned execution cell for the failure-identity artifact"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "ag-ui-a2ui-toolkit>=0.0.4",
+  "ag-ui-protocol>=0.1.22",
+  "fastapi>=0.115.12",
+  "pydantic>=2.11.2",
+  "strands-agents>=1.15.0",
+]
+
+[tool.uv]
+package = false

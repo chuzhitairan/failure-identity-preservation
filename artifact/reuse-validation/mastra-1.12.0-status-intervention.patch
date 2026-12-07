@@ -1,0 +1,16 @@
+--- a/dist/index.cjs
++++ b/dist/index.cjs
+@@
+                 const res = await this.client.callTool(
+@@
+                   }
+                 );
++                if (res.isError) {
++                  const errorText = (res.content ?? [])
++                    .filter((item) => item.type === "text")
++                    .map((item) => item.text)
++                    .filter(Boolean)
++                    .join("\n") || "MCP tool execution failed";
++                  throw new Error(errorText);
++                }
+                 this.log("debug", `Tool executed successfully: ${tool.name}`);

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "run_kind": "SECOND_CLEAN_ENVIRONMENT_MECHANISM_AND_CONTROL_REPLICATION",
+  "mechanism_clusters": 4,
+  "conservative_lineages": 3,
+  "consumer_transition_classes": 4,
+  "strict_representative_paths": [
+    "P2-10",
+    "P3-01",
+    "P7-04",
+    "P9-01",
+    "P9-02"
+  ],
+  "legal_controls": [
+    "P2-10 matched preserved failure and success",
+    "P3-01 native-error and ordinary-success controls",
+    "P7-04 matched preserved failure and success",
+    "P9 explicit success control"
+  ],
+  "external_api_calls": 0,
+  "receipts": [
+    {
+      "file": "P2-10-CONSUMER.json",
+      "sha256": "294BB14ED7429A5616359DD346AAAB0D1C545CE3374AF33182DBEFE9AA702446"
+    },
+    {
+      "file": "P3-01-CONSUMER.json",
+      "sha256": "3A6430E844C3C09D1AE5781C70D6F689D9CF80318C47F9BADB5DBE387D3CF773"
+    },
+    {
+      "file": "P7-04-CONSUMER.json",
+      "sha256": "D40061DA504F482E24E565D7AE8C44932F2A136650E5C43DDB540B72599BBC41"
+    },
+    {
+      "file": "P9-01-CONSUMER.json",
+      "sha256": "07F166A7B05BE62A79075ED80E322105326FF25A55FBB3378E05324B49A52B95"
+    },
+    {
+      "file": "P9-02-CONSUMER.json",
+      "sha256": "7EBD1732871EF5A31F64B5EF5111439D06C80EDA11CF453111553AC1F35C43C6"
+    },
+    {
+      "file": "P9-SUCCESS-CONTROL.json",
+      "sha256": "D1ED2EE8B7957FC26CC1E70BCEC6B99F9CBA5821E545DBCF9E09329348176365"
+    }
+  ]
+}

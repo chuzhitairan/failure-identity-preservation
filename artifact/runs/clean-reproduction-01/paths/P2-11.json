@@ -1,0 +1,17 @@
+{
+  "path_id": "P2-11",
+  "framework": "agent-framework-declarative",
+  "version": "1.0.3",
+  "source_failure": {
+    "MCPToolResult.is_error": true,
+    "error_message": "permission denied"
+  },
+  "boundary_output_state": "Error: permission denied",
+  "success_control": {
+    "output_state": [
+      "ok"
+    ],
+    "passed": true
+  },
+  "verdict": "LEGAL_PRESERVATION"
+}

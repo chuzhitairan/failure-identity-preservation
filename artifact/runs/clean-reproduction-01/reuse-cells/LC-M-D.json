@@ -1,0 +1,85 @@
+{
+  "framework": "langchain-mcp-adapters+langgraph",
+  "framework_version": "adapters-0.3.2/langgraph-1.2.11",
+  "source_commit": null,
+  "stimulus": {
+    "outcome_kind": "ERROR_STRUCTURED",
+    "is_error": true,
+    "text": "E_RETRY: retry with id=good",
+    "structured": {
+      "code": "E_RETRY",
+      "retryable": true,
+      "suggested_id": "good"
+    },
+    "exception_type": null
+  },
+  "policy": "handle_tool_errors=True+ToolNode-default",
+  "model_visible_text": "[{'type': 'text', 'text': 'E_RETRY: retry with id=good', 'id': 'lc_f7492e59-eb86-4a15-905b-b36f0f8ed79d'}]",
+  "model_visible_error": true,
+  "explicit_error_identity": true,
+  "structured_preserved": false,
+  "structured_loss_changed_control_flow": false,
+  "loop_continued": true,
+  "run_returned": true,
+  "host_exception_type": null,
+  "workflow_status": "recoverable_error",
+  "retry_triggered": false,
+  "error_triggered": true,
+  "tool_attempts": 1,
+  "success_effects": 0,
+  "upstream_documented": true,
+  "upstream_test_covered": true,
+  "applicable_obligations": [],
+  "violated_obligations": [],
+  "declared_per_call_interface": null,
+  "documented_projection": null,
+  "official_raw_side_channel": null,
+  "configured_owner": null,
+  "observed_owner": "model",
+  "configuration_restores_obligation": null,
+  "material_consequence": false,
+  "notes": [
+    "Public converter + ToolNode + StateGraph loop",
+    "Default adapter policy explicitly documents status=error for isError=true"
+  ],
+  "fate": "MODEL_VISIBLE_ERROR",
+  "raw_protocol_result": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "E_RETRY: retry with id=good",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": {
+      "code": "E_RETRY",
+      "retryable": true,
+      "suggested_id": "good"
+    },
+    "isError": true
+  },
+  "tool_message": {
+    "content": [
+      {
+        "type": "text",
+        "text": "E_RETRY: retry with id=good",
+        "id": "lc_f7492e59-eb86-4a15-905b-b36f0f8ed79d"
+      }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "probe_tool",
+    "id": "581f370c-8e8e-47b4-97c8-254b9f95bd26",
+    "tool_call_id": "call-1",
+    "artifact": null,
+    "status": "error"
+  },
+  "cell_id": "LC-M-D",
+  "verdict": "LEGAL_RECOVERY",
+  "expected_owner": "model",
+  "measurement_strength": "full-loop",
+  "measurement_path": "public MCP converter + ToolNode + StateGraph loop"
+}

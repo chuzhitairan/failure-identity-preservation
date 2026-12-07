@@ -1,0 +1,22 @@
+{
+  "path_id": "P5-02",
+  "framework": "langchain-core",
+  "version": "1.6.2",
+  "source_failure": {
+    "exception_type": "ToolException",
+    "message": "permission denied"
+  },
+  "boundary_output": {
+    "content": "permission denied",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "probe_tool",
+    "id": null,
+    "tool_call_id": "call-1",
+    "artifact": null,
+    "status": "error"
+  },
+  "downstream_status": "error",
+  "verdict": "LEGAL_PRESERVATION"
+}

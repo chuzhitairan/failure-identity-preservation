@@ -1,0 +1,11 @@
+{
+  "path_id": "P3-01",
+  "framework": "microsoft-agent-framework-go",
+  "test": "TestHistoryGateMCPErrorBypassesAutocallErrorPolicy",
+  "test_result": "PASS",
+  "verdict": "STRICT_LAUNDERING",
+  "consumer_transition_class": "error_budget_policy_route",
+  "fresh_go_build_cache": true,
+  "api_calls": 0,
+  "stdout": "=== RUN   TestHistoryGateMCPErrorBypassesAutocallErrorPolicy\n--- PASS: TestHistoryGateMCPErrorBypassesAutocallErrorPolicy (0.00s)\nPASS\nok  \tgithub.com/microsoft/agent-framework-go/agent/harness/toolautocall\t<elapsed>\n"
+}

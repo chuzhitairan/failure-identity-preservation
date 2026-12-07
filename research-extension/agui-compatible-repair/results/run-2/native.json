@@ -1,0 +1,1573 @@
+{
+  "maf_revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+  "agui_revision": "54c155826620892610d6f9cc0d697d0c6f70ae7c",
+  "loaded_sources": [
+    {
+      "path": "python/packages/core/agent_framework/_types.py",
+      "pinned_sha256": "a92b738b01d53228ea3a54d9a0d428fdd7be2fc0e26f5ca389c98cac6ea8d544",
+      "loaded_sha256": "a92b738b01d53228ea3a54d9a0d428fdd7be2fc0e26f5ca389c98cac6ea8d544"
+    },
+    {
+      "path": "python/packages/ag-ui/agent_framework_ag_ui/_message_adapters.py",
+      "pinned_sha256": "a975ff8c799581aae2e3393bd5a34e91b9cab74d9bf52cfabff0c6d19645408d",
+      "loaded_sha256": "a975ff8c799581aae2e3393bd5a34e91b9cab74d9bf52cfabff0c6d19645408d"
+    },
+    {
+      "path": "python/packages/bedrock/agent_framework_bedrock/_chat_client.py",
+      "pinned_sha256": "6c0b6365036f7881d2295bcb124eafaddcf08f99e4a7a32d12194913c45519c7",
+      "loaded_sha256": "6c0b6365036f7881d2295bcb124eafaddcf08f99e4a7a32d12194913c45519c7"
+    }
+  ],
+  "tool_sha256": "33c5dbbd2fbdca83fab32aed24f5183bda8aa56715f61606b49e1aea599bb487",
+  "plan_sha256": "7444e6cc06f31a9261f323e0c7161e2adbe094667dee659c4350fa8294fca822",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "distributions": [
+    [
+      "PyYAML",
+      "6.0.3"
+    ],
+    [
+      "ag-ui-protocol",
+      "0.1.22"
+    ],
+    [
+      "agent-framework-ag-ui",
+      "1.2.2"
+    ],
+    [
+      "agent-framework-bedrock",
+      "1.0.0b260730"
+    ],
+    [
+      "agent-framework-core",
+      "1.17.0"
+    ],
+    [
+      "annotated-doc",
+      "0.0.5"
+    ],
+    [
+      "annotated-types",
+      "0.8.0"
+    ],
+    [
+      "anyio",
+      "4.15.1"
+    ],
+    [
+      "boto3",
+      "1.43.89"
+    ],
+    [
+      "botocore",
+      "1.43.89"
+    ],
+    [
+      "certifi",
+      "2026.7.22"
+    ],
+    [
+      "click",
+      "8.5.0"
+    ],
+    [
+      "fastapi",
+      "0.139.2"
+    ],
+    [
+      "h11",
+      "0.16.0"
+    ],
+    [
+      "httpcore",
+      "1.0.9"
+    ],
+    [
+      "httptools",
+      "0.8.0"
+    ],
+    [
+      "httpx",
+      "0.28.1"
+    ],
+    [
+      "idna",
+      "3.19"
+    ],
+    [
+      "jmespath",
+      "1.1.0"
+    ],
+    [
+      "msgspec",
+      "0.21.1"
+    ],
+    [
+      "opentelemetry-api",
+      "1.44.0"
+    ],
+    [
+      "pydantic",
+      "2.13.5"
+    ],
+    [
+      "pydantic_core",
+      "2.46.5"
+    ],
+    [
+      "python-dateutil",
+      "2.9.0.post0"
+    ],
+    [
+      "python-dotenv",
+      "1.2.3"
+    ],
+    [
+      "s3transfer",
+      "0.19.2"
+    ],
+    [
+      "six",
+      "1.17.0"
+    ],
+    [
+      "sse-starlette",
+      "3.4.11"
+    ],
+    [
+      "starlette",
+      "1.6.0"
+    ],
+    [
+      "typing-inspection",
+      "0.4.4"
+    ],
+    [
+      "typing_extensions",
+      "4.16.0"
+    ],
+    [
+      "urllib3",
+      "2.7.0"
+    ],
+    [
+      "uvicorn",
+      "0.52.4"
+    ],
+    [
+      "watchfiles",
+      "1.2.0"
+    ],
+    [
+      "websockets",
+      "17.1"
+    ]
+  ],
+  "cells": [
+    {
+      "id": "none-empty",
+      "source_exception": null,
+      "source_result": "",
+      "observations": {
+        "original": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "outbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "inbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "candidate": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "historical": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": null
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        }
+      },
+      "candidate_preserves_exception": true,
+      "candidate_bedrock_matches_error_presence": true
+    },
+    {
+      "id": "none-words",
+      "source_exception": null,
+      "source_result": "error failed permission denied",
+      "observations": {
+        "original": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "outbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "inbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "candidate": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "historical": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": null
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        }
+      },
+      "candidate_preserves_exception": true,
+      "candidate_bedrock_matches_error_presence": true
+    },
+    {
+      "id": "empty-empty",
+      "source_exception": "",
+      "source_result": "",
+      "observations": {
+        "original": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "outbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": ""
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "inbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "candidate": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": ""
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "",
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "historical": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": ""
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "",
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        }
+      },
+      "candidate_preserves_exception": true,
+      "candidate_bedrock_matches_error_presence": false
+    },
+    {
+      "id": "empty-words",
+      "source_exception": "",
+      "source_result": "error failed permission denied",
+      "observations": {
+        "original": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "outbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": ""
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "inbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "candidate": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": ""
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "",
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "historical": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": ""
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "",
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        }
+      },
+      "candidate_preserves_exception": true,
+      "candidate_bedrock_matches_error_presence": false
+    },
+    {
+      "id": "text-empty",
+      "source_exception": "permission denied",
+      "source_result": "",
+      "observations": {
+        "original": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "outbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": "permission denied"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "inbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "candidate": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": "permission denied"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "permission denied",
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    },
+                    {
+                      "text": "permission denied"
+                    }
+                  ],
+                  "status": "error"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "historical": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": "permission denied"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "permission denied",
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    },
+                    {
+                      "text": "permission denied"
+                    }
+                  ],
+                  "status": "error"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        }
+      },
+      "candidate_preserves_exception": true,
+      "candidate_bedrock_matches_error_presence": true
+    },
+    {
+      "id": "text-words",
+      "source_exception": "permission denied",
+      "source_result": "error failed permission denied",
+      "observations": {
+        "original": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "outbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": "permission denied"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "inbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "candidate": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": "permission denied"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "permission denied",
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    },
+                    {
+                      "text": "permission denied"
+                    }
+                  ],
+                  "status": "error"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "historical": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": "permission denied"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "permission denied",
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    },
+                    {
+                      "text": "permission denied"
+                    }
+                  ],
+                  "status": "error"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        }
+      },
+      "candidate_preserves_exception": true,
+      "candidate_bedrock_matches_error_presence": true
+    },
+    {
+      "id": "unicode-empty",
+      "source_exception": "\u6743\u9650\u4e0d\u8db3",
+      "source_result": "",
+      "observations": {
+        "original": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "outbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": "\u6743\u9650\u4e0d\u8db3"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "inbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "candidate": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": "\u6743\u9650\u4e0d\u8db3"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "\u6743\u9650\u4e0d\u8db3",
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    },
+                    {
+                      "text": "\u6743\u9650\u4e0d\u8db3"
+                    }
+                  ],
+                  "status": "error"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "historical": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "",
+              "toolCallId": "call-1",
+              "error": "\u6743\u9650\u4e0d\u8db3"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "\u6743\u9650\u4e0d\u8db3",
+              "result": "",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": ""
+                    },
+                    {
+                      "text": "\u6743\u9650\u4e0d\u8db3"
+                    }
+                  ],
+                  "status": "error"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        }
+      },
+      "candidate_preserves_exception": true,
+      "candidate_bedrock_matches_error_presence": true
+    },
+    {
+      "id": "unicode-words",
+      "source_exception": "\u6743\u9650\u4e0d\u8db3",
+      "source_result": "error failed permission denied",
+      "observations": {
+        "original": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "outbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": "\u6743\u9650\u4e0d\u8db3"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "inbound": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": null,
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    }
+                  ],
+                  "status": "success"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "candidate": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": "\u6743\u9650\u4e0d\u8db3"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "\u6743\u9650\u4e0d\u8db3",
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    },
+                    {
+                      "text": "\u6743\u9650\u4e0d\u8db3"
+                    }
+                  ],
+                  "status": "error"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        },
+        "historical": {
+          "wire": [
+            {
+              "id": "m-1",
+              "role": "tool",
+              "content": "error failed permission denied",
+              "toolCallId": "call-1",
+              "error": "\u6743\u9650\u4e0d\u8db3"
+            }
+          ],
+          "states": [
+            {
+              "call_id": "call-1",
+              "exception": "\u6743\u9650\u4e0d\u8db3",
+              "result": "error failed permission denied",
+              "bedrock": {
+                "toolResult": {
+                  "toolUseId": "call-1",
+                  "content": [
+                    {
+                      "text": "error failed permission denied"
+                    },
+                    {
+                      "text": "\u6743\u9650\u4e0d\u8db3"
+                    }
+                  ],
+                  "status": "error"
+                }
+              }
+            }
+          ],
+          "input_unchanged": true
+        }
+      },
+      "candidate_preserves_exception": true,
+      "candidate_bedrock_matches_error_presence": true
+    }
+  ],
+  "mixed": {
+    "wire": [
+      {
+        "id": "mixed",
+        "role": "tool",
+        "content": "same payload",
+        "toolCallId": "call-0",
+        "error": "permission denied"
+      },
+      {
+        "id": "4ae41b4b-48e5-4a43-ad21-d58f440f55f1",
+        "role": "tool",
+        "content": "same payload",
+        "toolCallId": "call-1"
+      },
+      {
+        "id": "d6dcbbb5-817c-4544-8e41-0ab4a70e8f24",
+        "role": "tool",
+        "content": "same payload",
+        "toolCallId": "call-2",
+        "error": ""
+      },
+      {
+        "id": "9e13d44b-ea0b-4efd-883b-ff0281ae9c67",
+        "role": "tool",
+        "content": "same payload",
+        "toolCallId": "call-3"
+      }
+    ],
+    "states": [
+      {
+        "call_id": "call-0",
+        "exception": "permission denied",
+        "result": "same payload",
+        "bedrock": {
+          "toolResult": {
+            "toolUseId": "call-0",
+            "content": [
+              {
+                "text": "same payload"
+              },
+              {
+                "text": "permission denied"
+              }
+            ],
+            "status": "error"
+          }
+        }
+      },
+      {
+        "call_id": "call-1",
+        "exception": null,
+        "result": "same payload",
+        "bedrock": {
+          "toolResult": {
+            "toolUseId": "call-1",
+            "content": [
+              {
+                "text": "same payload"
+              }
+            ],
+            "status": "success"
+          }
+        }
+      },
+      {
+        "call_id": "call-2",
+        "exception": "",
+        "result": "same payload",
+        "bedrock": {
+          "toolResult": {
+            "toolUseId": "call-2",
+            "content": [
+              {
+                "text": "same payload"
+              }
+            ],
+            "status": "success"
+          }
+        }
+      },
+      {
+        "call_id": "call-3",
+        "exception": null,
+        "result": "same payload",
+        "bedrock": {
+          "toolResult": {
+            "toolUseId": "call-3",
+            "content": [
+              {
+                "text": "same payload"
+              }
+            ],
+            "status": "success"
+          }
+        }
+      }
+    ],
+    "input_unchanged": true
+  },
+  "passthrough": [
+    {
+      "wire": {
+        "id": "a",
+        "role": "tool",
+        "toolCallId": "a",
+        "content": "ok"
+      },
+      "unchanged": true
+    },
+    {
+      "wire": {
+        "id": "b",
+        "role": "tool",
+        "toolCallId": "b",
+        "content": "failed",
+        "error": "denied"
+      },
+      "unchanged": true
+    }
+  ],
+  "counts": {
+    "source_cells": 8,
+    "conditions_per_cell": 5,
+    "mixed_batches": 1,
+    "mixed_results": 4,
+    "passthrough_cases": 2
+  },
+  "claim": "Bounded experimental patch compatibility, no production-safety or acceptance claim."
+}

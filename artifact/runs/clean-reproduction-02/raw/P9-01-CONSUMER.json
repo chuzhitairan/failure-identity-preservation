@@ -1,0 +1,55 @@
+{
+  "framework": "llama-index",
+  "framework_version": "core-0.14.24/mcp-0.6.0",
+  "source_commit": null,
+  "stimulus": {
+    "outcome_kind": "ERROR_TEXT",
+    "is_error": true,
+    "text": "E_RETRY: retry with id=good",
+    "structured": null,
+    "exception_type": null
+  },
+  "policy": "function-tool-default",
+  "model_visible_text": "E_RETRY: retry with id=good",
+  "model_visible_error": false,
+  "explicit_error_identity": false,
+  "structured_preserved": null,
+  "structured_loss_changed_control_flow": false,
+  "loop_continued": false,
+  "run_returned": true,
+  "host_exception_type": null,
+  "workflow_status": "success",
+  "retry_triggered": false,
+  "error_triggered": false,
+  "tool_attempts": 1,
+  "success_effects": 0,
+  "upstream_documented": null,
+  "upstream_test_covered": false,
+  "applicable_obligations": [
+    "O3",
+    "O5"
+  ],
+  "violated_obligations": [
+    "O3",
+    "O7"
+  ],
+  "declared_per_call_interface": true,
+  "documented_projection": null,
+  "official_raw_side_channel": null,
+  "configured_owner": "model-adapt",
+  "observed_owner": "aggregate-finalize",
+  "configuration_restores_obligation": false,
+  "material_consequence": true,
+  "notes": [
+    "The downstream consequence is measured with FunctionAgent.aggregate_tool_results and return_direct=True, not inferred from the ToolOutput alone."
+  ],
+  "verdict": "OBLIGATION_VIOLATION",
+  "tool_output": {
+    "content": "E_RETRY: retry with id=good",
+    "is_error": false,
+    "exception_type": null,
+    "raw_output_type": "ToolOutput"
+  },
+  "raw_protocol_result": null,
+  "aggregate_result_type": "StopEvent"
+}

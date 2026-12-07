@@ -1,0 +1,16 @@
+# Generated from ../../environment-matrix.json; do not hand-edit.
+[project]
+name = "failure-identity-maf-agui-provider"
+version = "0.0.0"
+description = "Pinned execution cell for the failure-identity artifact"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "agent-framework-core==1.17.0",
+  "agent-framework-ag-ui==1.2.2",
+  "agent-framework-bedrock==1.0.0b260730",
+  "agent-framework-claude==1.0.0b260813",
+  "agent-framework-declarative==1.0.3",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,14 @@
+# Generated from ../../environment-matrix.json; do not hand-edit.
+[project]
+name = "failure-identity-pydantic-ai"
+version = "0.0.0"
+description = "Pinned execution cell for the failure-identity artifact"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "pydantic-ai==2.40.0",
+  "mcp==1.24.0",
+  "ag-ui-protocol==0.1.22",
+]
+
+[tool.uv]
+package = false

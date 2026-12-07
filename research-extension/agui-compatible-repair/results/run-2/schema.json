@@ -1,0 +1,385 @@
+{
+  "node": "v24.19.0",
+  "zod_version": "3.25.67",
+  "zod_entry_sha256": "d5d39a24c759df40480a4bfc0daffd364489702fdbcbdfc1711cde34f8739995",
+  "sources": [
+    {
+      "file": "metadata.ts",
+      "pinned_sha256": "202861c0d8d082b76d250aaa9869545059f4022e7721c3b9f6587b4439715cea",
+      "transformed_sha256": "2372671a5b86b6ebd42475e18423e28a3d340361da3650fcce76db0c03b0130f"
+    },
+    {
+      "file": "types.ts",
+      "pinned_sha256": "454d1638a94cf35d17b2322f29b7211641dd0df38f986069858956a27da159ef",
+      "transformed_sha256": "ed5b8295ef2c1dbfb08ac69130e2f4c3af374e4e599f4e053df40de6aef81e84"
+    }
+  ],
+  "input_sha256": "ae4db9ae93d45f3b833b35f928c916f7164cacd3fd594953a650eb5f34c92666",
+  "claim": "Pinned ToolMessageSchema checks, not the complete AG-UI conformance suite",
+  "counts": {
+    "original": {
+      "valid": 8,
+      "invalid": 0
+    },
+    "outbound": {
+      "valid": 8,
+      "invalid": 0
+    },
+    "inbound": {
+      "valid": 8,
+      "invalid": 0
+    },
+    "candidate": {
+      "valid": 14,
+      "invalid": 0
+    },
+    "historical": {
+      "valid": 6,
+      "invalid": 2
+    }
+  },
+  "observations": [
+    {
+      "cell": "none-empty",
+      "condition": "original",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "none-empty",
+      "condition": "outbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "none-empty",
+      "condition": "inbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "none-empty",
+      "condition": "candidate",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "none-empty",
+      "condition": "historical",
+      "message_id": "m-1",
+      "valid": false,
+      "issues": [
+        {
+          "code": "invalid_type",
+          "expected": "string",
+          "received": "null",
+          "path": [
+            "error"
+          ],
+          "message": "Expected string, received null"
+        }
+      ]
+    },
+    {
+      "cell": "none-words",
+      "condition": "original",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "none-words",
+      "condition": "outbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "none-words",
+      "condition": "inbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "none-words",
+      "condition": "candidate",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "none-words",
+      "condition": "historical",
+      "message_id": "m-1",
+      "valid": false,
+      "issues": [
+        {
+          "code": "invalid_type",
+          "expected": "string",
+          "received": "null",
+          "path": [
+            "error"
+          ],
+          "message": "Expected string, received null"
+        }
+      ]
+    },
+    {
+      "cell": "empty-empty",
+      "condition": "original",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-empty",
+      "condition": "outbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-empty",
+      "condition": "inbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-empty",
+      "condition": "candidate",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-empty",
+      "condition": "historical",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-words",
+      "condition": "original",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-words",
+      "condition": "outbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-words",
+      "condition": "inbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-words",
+      "condition": "candidate",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "empty-words",
+      "condition": "historical",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-empty",
+      "condition": "original",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-empty",
+      "condition": "outbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-empty",
+      "condition": "inbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-empty",
+      "condition": "candidate",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-empty",
+      "condition": "historical",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-words",
+      "condition": "original",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-words",
+      "condition": "outbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-words",
+      "condition": "inbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-words",
+      "condition": "candidate",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "text-words",
+      "condition": "historical",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-empty",
+      "condition": "original",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-empty",
+      "condition": "outbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-empty",
+      "condition": "inbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-empty",
+      "condition": "candidate",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-empty",
+      "condition": "historical",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-words",
+      "condition": "original",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-words",
+      "condition": "outbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-words",
+      "condition": "inbound",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-words",
+      "condition": "candidate",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "unicode-words",
+      "condition": "historical",
+      "message_id": "m-1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "mixed",
+      "condition": "candidate",
+      "message_id": "mixed",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "mixed",
+      "condition": "candidate",
+      "message_id": "4ae41b4b-48e5-4a43-ad21-d58f440f55f1",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "mixed",
+      "condition": "candidate",
+      "message_id": "d6dcbbb5-817c-4544-8e41-0ab4a70e8f24",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "mixed",
+      "condition": "candidate",
+      "message_id": "9e13d44b-ea0b-4efd-883b-ff0281ae9c67",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "passthrough",
+      "condition": "candidate",
+      "message_id": "a",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "cell": "passthrough",
+      "condition": "candidate",
+      "message_id": "b",
+      "valid": true,
+      "issues": []
+    }
+  ]
+}

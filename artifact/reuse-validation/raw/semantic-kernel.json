@@ -1,0 +1,45 @@
+{
+  "case_id": "R1",
+  "disposition": "INELIGIBLE",
+  "external_api_calls": 0,
+  "native_entry": "_mcp_call_tool_result_to_kernel_contents",
+  "project": "Semantic Kernel",
+  "rows": [
+    {
+      "condition": "observed_failure",
+      "diagnostic_text_preserved": true,
+      "envelope_retained_as_inner_content": false,
+      "source_is_error": true,
+      "target_has_failure_channel": false,
+      "target_text": [
+        "permission denied"
+      ],
+      "target_types": [
+        "TextContent"
+      ]
+    },
+    {
+      "condition": "empty_failure",
+      "diagnostic_text_preserved": true,
+      "envelope_retained_as_inner_content": false,
+      "source_is_error": true,
+      "target_has_failure_channel": false,
+      "target_text": [],
+      "target_types": []
+    },
+    {
+      "condition": "ordinary_success",
+      "diagnostic_text_preserved": true,
+      "envelope_retained_as_inner_content": false,
+      "source_is_error": false,
+      "target_has_failure_channel": false,
+      "target_text": [
+        "error budget healthy"
+      ],
+      "target_types": [
+        "TextContent"
+      ]
+    }
+  ],
+  "stop_gate": "NO_MACHINE_READABLE_TARGET_FAILURE_CHANNEL"
+}

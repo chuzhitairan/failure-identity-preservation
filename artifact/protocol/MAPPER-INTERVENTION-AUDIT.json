@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "interpretation": {
+    "status_isolating_evidence": "matched target-carrier restoration",
+    "real_source_edit_role": "reachability and reversibility at the owned mapper",
+    "claim": "No real-source edit is represented as a field-only production repair.",
+    "maf_python_matched_route": "P2-10 declares the paired AG-UI serializer composition; its target is the round-trip FunctionResultContent.exception read by the fixed Bedrock consumer, while ToolMessage.error is an intermediate carrier.",
+    "maf_python_factorial": "Outbound projection independently exposes the intermediate AG-UI error; outbound and inbound edits are jointly required for the round-trip Bedrock error status."
+  },
+  "cases": [
+    {
+      "implementation": "MAF Python AG-UI",
+      "status_isolation": "Matched target restores round-trip FunctionResultContent.exception before the fixed Bedrock consumer",
+      "real_source_edit_scope": "Adds outbound error projection and inbound exception reconstruction",
+      "real_source_edit_is_status_only": false,
+      "checked_invariants": "intermediate ToolMessage.error; result text; call id; ordinary-success request and Bedrock status",
+      "consumer_reversal": "provider request success -> error"
+    },
+    {
+      "implementation": "MAF Go MCP",
+      "status_isolation": "Matched target carrier sets FunctionResultContent.Error",
+      "real_source_edit_scope": "Routes in-band MCP failure through the existing native error return",
+      "real_source_edit_is_status_only": false,
+      "checked_invariants": "diagnostic content; call id; ordinary-success continuation; configuration",
+      "consumer_reversal": "budget bypass -> budget stop"
+    },
+    {
+      "implementation": "Google ADK Interactions",
+      "status_isolation": "Matched target carrier writes response.error",
+      "real_source_edit_scope": "Selects error rather than result member while rebuilding FunctionResponse",
+      "real_source_edit_is_status_only": false,
+      "checked_invariants": "call id; result meaning; ordinary-success request",
+      "consumer_reversal": "request is_error=false -> true"
+    },
+    {
+      "implementation": "LlamaIndex rewrap",
+      "status_isolation": "Matched ToolOutput differs only in is_error for the declared observation",
+      "real_source_edit_scope": "Preserves an existing ToolOutput; rebuilt MCP outputs additionally project is_error",
+      "real_source_edit_is_status_only": false,
+      "checked_invariants": "diagnostic content; ordinary-success finalization and error policy",
+      "consumer_reversal": "success finalization/policy -> failure branch"
+    },
+    {
+      "implementation": "BeeAI TypeScript MCP",
+      "status_isolation": "Matched failure uses the existing ToolError channel",
+      "real_source_edit_scope": "Throws ToolError instead of returning MCPToolOutput for isError=true",
+      "real_source_edit_is_status_only": false,
+      "checked_invariants": "call id; diagnostic content; explicit and omitted-status successes",
+      "consumer_reversal": "step.error=null -> ToolError"
+    }
+  ]
+}

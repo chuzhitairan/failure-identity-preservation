@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "registered_cases": 6,
+  "original_strict_clusters": 4,
+  "independent_extension_strict_clusters": 1,
+  "independent_extension_legal_controls": 1,
+  "core_conditions": 4,
+  "schema_validation": "PASS_DRAFT_2020_12",
+  "supported_dispositions": [
+    "STRICT_STATUS_LOSS",
+    "LEGAL_PRESERVATION",
+    "LEGAL_TRANSFER",
+    "CARRIER_ONLY",
+    "INELIGIBLE",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "shared_relations_checked": [
+    "STRICT_STATUS_LOSS",
+    "LEGAL_PRESERVATION"
+  ],
+  "executed_extra_control_families": [
+    "call-id-preserved",
+    "diagnostic-text-preserved",
+    "empty-failure",
+    "explicit-false-and-omitted",
+    "failure-success-failure",
+    "public-entry",
+    "stream-and-nonstream",
+    "success-error-words",
+    "sync-and-async",
+    "thresholds-0-1-3"
+  ],
+  "control_coverage": {
+    "explicit-false-and-omitted": {
+      "PASS": 2,
+      "NOT_APPLICABLE": 4,
+      "NOT_TESTED": 0
+    },
+    "empty-failure": {
+      "PASS": 5,
+      "NOT_APPLICABLE": 1,
+      "NOT_TESTED": 0
+    },
+    "success-error-words": {
+      "PASS": 6,
+      "NOT_APPLICABLE": 0,
+      "NOT_TESTED": 0
+    },
+    "stream-and-nonstream": {
+      "PASS": 1,
+      "NOT_APPLICABLE": 5,
+      "NOT_TESTED": 0
+    },
+    "sync-and-async": {
+      "PASS": 1,
+      "NOT_APPLICABLE": 4,
+      "NOT_TESTED": 1
+    },
+    "failure-success-failure": {
+      "PASS": 1,
+      "NOT_APPLICABLE": 5,
+      "NOT_TESTED": 0
+    },
+    "call-id-preserved": {
+      "PASS": 4,
+      "NOT_APPLICABLE": 1,
+      "NOT_TESTED": 1
+    },
+    "diagnostic-text-preserved": {
+      "PASS": 6,
+      "NOT_APPLICABLE": 0,
+      "NOT_TESTED": 0
+    },
+    "public-entry": {
+      "PASS": 5,
+      "NOT_APPLICABLE": 0,
+      "NOT_TESTED": 1
+    },
+    "thresholds-0-1-3": {
+      "PASS": 1,
+      "NOT_APPLICABLE": 5,
+      "NOT_TESTED": 0
+    }
+  },
+  "external_api_calls": 0,
+  "seeded_regression_sensitivity": "STRANDS_STATUS_PROJECTION_MUTANT_DETECTED",
+  "core_condition_executions": 23,
+  "control_case_applications": {
+    "PASS": 32,
+    "NOT_APPLICABLE": 25,
+    "NOT_TESTED": 3
+  },
+  "inputs_sha256": {
+    "data/protocol/cases.jsonl": "FDCD336DF4532975F5FC3DE39361DA82AE7721555520385B588BFCC5F63627A4",
+    "protocol/failure-status-preservation-test-case.schema.json": "B84DDE533FA619305021A689CB75C0314EA2D89840632C16959C560CBDF50820",
+    "artifact/extension/raw/strands-mcp-boundary.json": "DF6B7297D2881609EBD1C4EAE036D417168A3A2FA42DF0019485B27CB974FB94",
+    "artifact/extension/raw/beeai-mcp-baseline.json": "45BEA86059B5D936CAB229567649BF40C21F146D733B9CB9059B2A68504F22FA",
+    "artifact/extension/raw/beeai-mcp-source-patched.json": "02DBE299F843766EC6331B89F512F49F58C316F6AB54A13168ABE04F85F88F25",
+    "artifact/runs/minimal-repair-validation/raw/maf-python.json": "F03E304C591A9F1D923ABD5447C68BF4FFC4256F03BF23143059825277A757CD",
+    "artifact/runs/minimal-repair-validation/raw/google-adk.json": "C8BD9D9767323BA35395544E06FAA8AE6590D8F3CEEA9CB37A0503C1A85EF9A2",
+    "artifact/runs/minimal-repair-validation/raw/llamaindex.json": "EA81B53531F9A4786C6DEC198CD61C644ABE977DEFB913B0BAC3402FA43D8AAB",
+    "artifact/runs/minimal-repair-validation/raw/maf-go-current.log": "39700CE8698A150AFBDB820377F4A2A34DB5C158B95524B148020C03C2D576CB",
+    "artifact/runs/minimal-repair-validation/raw/maf-go-patched.log": "681A274C8D485DDDE4F8C44FC891A0881E270DCAF2614A301B00CA2181C2E2AA",
+    "artifact/protocol/mutation/strands-status-projection.json": "4A7A16255CEE26C1E81C7ACFE53242C1A97D6486A34387F83859DB57AB6B79C0",
+    "artifact/protocol/SUITE-METRICS.json": "726A306BE1C734F46C93A51BCE58E023418F0B0B0543878AEC80CFD54E3BF398"
+  }
+}

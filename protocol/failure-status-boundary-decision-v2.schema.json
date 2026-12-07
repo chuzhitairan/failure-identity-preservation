@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Failure-status boundary decision v2",
+  "type": "object",
+  "required": [
+    "case_id",
+    "project",
+    "configuration",
+    "source_channel",
+    "target_channel",
+    "consumer",
+    "gate_outcome",
+    "boundary_disposition",
+    "relations_checked",
+    "decisive_evidence"
+  ],
+  "properties": {
+    "case_id": {"type": "string"},
+    "project": {"type": "string"},
+    "configuration": {"type": "string"},
+    "source_channel": {"type": "string"},
+    "target_channel": {"type": "string"},
+    "consumer": {"type": "string"},
+    "gate_outcome": {
+      "enum": ["ELIGIBLE", "STOP_NO_TARGET", "STOP_EXPLICIT_TRANSFER", "STOP_NO_CONSUMER", "STOP_INSUFFICIENT_CONTRACT"]
+    },
+    "boundary_disposition": {
+      "enum": ["AFFECTED", "CONFORMING", "TRANSFER_STOP", "INELIGIBLE_STOP", "INSUFFICIENT_EVIDENCE"]
+    },
+    "relations_checked": {
+      "type": "array",
+      "items": {"enum": ["FAILURE_PRESERVATION", "FAILURE_LOSS", "SUCCESS_STABILITY"]},
+      "uniqueItems": true
+    },
+    "decisive_evidence": {"type": "string"},
+    "evidence_level": {"enum": ["EXECUTED_CONSUMER", "EXECUTED_API_BOUNDARY", "SOURCE_AND_TEST", "SOURCE_ONLY"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"gate_outcome": {"const": "ELIGIBLE"}}},
+      "then": {"properties": {"relations_checked": {"minItems": 1}}},
+      "else": {"properties": {"relations_checked": {"maxItems": 0}}}
+    },
+    {
+      "if": {"properties": {"boundary_disposition": {"const": "TRANSFER_STOP"}}},
+      "then": {"properties": {"gate_outcome": {"const": "STOP_EXPLICIT_TRANSFER"}}}
+    }
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,80 @@
+{
+  "status": "FROZEN_FROM_CLEAN_REPRODUCTION_RECEIPTS",
+  "python": "3.12",
+  "go": {
+    "version": "1.26.0",
+    "repository": "https://github.com/microsoft/agent-framework-go.git",
+    "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854"
+  },
+  "environments": [
+    {
+      "id": "ag-ui-strands",
+      "packages": [
+        "ag-ui-a2ui-toolkit>=0.0.4",
+        "ag-ui-protocol>=0.1.22",
+        "fastapi>=0.115.12",
+        "pydantic>=2.11.2",
+        "strands-agents>=1.15.0"
+      ]
+    },
+    {
+      "id": "maf-core-mcp",
+      "packages": ["agent-framework-core==1.17.0", "mcp==1.24.0"]
+    },
+    {
+      "id": "maf-agui-provider",
+      "packages": [
+        "agent-framework-core==1.17.0",
+        "agent-framework-ag-ui==1.2.2",
+        "agent-framework-bedrock==1.0.0b260730",
+        "agent-framework-claude==1.0.0b260813",
+        "agent-framework-declarative==1.0.3"
+      ]
+    },
+    {
+      "id": "pydantic-ai",
+      "packages": [
+        "pydantic-ai==2.40.0",
+        "mcp==1.24.0",
+        "ag-ui-protocol==0.1.22"
+      ]
+    },
+    {
+      "id": "langchain",
+      "packages": [
+        "langchain==1.4.0",
+        "langchain-core==1.6.2",
+        "langgraph==1.2.11",
+        "langchain-mcp-adapters==0.3.2",
+        "mcp==1.24.0"
+      ]
+    },
+    {
+      "id": "crewai",
+      "packages": ["crewai==1.15.20"]
+    },
+    {
+      "id": "google-adk",
+      "packages": ["google-adk==2.8.0", "mcp==1.24.0"]
+    },
+    {
+      "id": "autogen",
+      "packages": [
+        "autogen-agentchat==0.7.5",
+        "autogen-core==0.7.5",
+        "autogen-ext==0.7.5",
+        "mcp==1.24.0"
+      ]
+    },
+    {
+      "id": "llamaindex",
+      "packages": ["llama-index-core==0.14.24", "llama-index-tools-mcp==0.6.0"]
+    }
+  ],
+  "external_model_or_provider_api_calls": 0,
+  "provenance": [
+    "artifact/runs/clean-reproduction-01/",
+    "artifact/runs/clean-reproduction-02/",
+    "artifact/current-reproduction-registry.csv"
+  ]
+}

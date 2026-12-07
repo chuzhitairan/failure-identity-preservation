@@ -1,0 +1,73 @@
+{
+  "project": "Mastra",
+  "profile": "historical_intervened",
+  "package_version": "1.12.0",
+  "package_entry_sha256": "A20813CEA2568C365C400C444C040BC6BADD7EAEE240773C0B1BC62CFDABFB3C",
+  "native_entry": "MCPClient.listTools()->tool.execute",
+  "rows": [
+    {
+      "cell_id": "mastra-historical_intervened-failed-empty-throw",
+      "expected_consumer_class": "REJECTED",
+      "observed_consumer_class": "REJECTED",
+      "returned_is_error": null,
+      "error_text": "MCP tool execution failed"
+    },
+    {
+      "cell_id": "mastra-historical_intervened-failed-diagnostic-throw",
+      "expected_consumer_class": "REJECTED",
+      "observed_consumer_class": "REJECTED",
+      "returned_is_error": null,
+      "error_text": "permission denied"
+    },
+    {
+      "cell_id": "mastra-historical_intervened-failed-success_words-throw",
+      "expected_consumer_class": "REJECTED",
+      "observed_consumer_class": "REJECTED",
+      "returned_is_error": null,
+      "error_text": "success completed"
+    },
+    {
+      "cell_id": "mastra-historical_intervened-success-empty-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-historical_intervened-success-diagnostic-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-historical_intervened-success-success_words-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-historical_intervened-omitted-empty-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-historical_intervened-omitted-diagnostic-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-historical_intervened-omitted-success_words-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    }
+  ],
+  "external_api_calls": 0
+}

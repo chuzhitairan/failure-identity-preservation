@@ -1,0 +1,136 @@
+{
+  "project": "Mastra",
+  "profile": "current",
+  "package_version": "1.17.3",
+  "package_entry_sha256": "F38C10EA8C563D1CE30A69A67E19CA4BE021903E660CC393C64EC733EA849BFD",
+  "native_entry": "MCPClient.listTools()->tool.execute",
+  "rows": [
+    {
+      "cell_id": "mastra-current-failed-empty-throw",
+      "expected_consumer_class": "REJECTED",
+      "observed_consumer_class": "REJECTED",
+      "returned_is_error": null,
+      "error_text": "MCP tool execution failed"
+    },
+    {
+      "cell_id": "mastra-current-failed-empty-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": true,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-failed-diagnostic-throw",
+      "expected_consumer_class": "REJECTED",
+      "observed_consumer_class": "REJECTED",
+      "returned_is_error": null,
+      "error_text": "permission denied"
+    },
+    {
+      "cell_id": "mastra-current-failed-diagnostic-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": true,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-failed-success_words-throw",
+      "expected_consumer_class": "REJECTED",
+      "observed_consumer_class": "REJECTED",
+      "returned_is_error": null,
+      "error_text": "success completed"
+    },
+    {
+      "cell_id": "mastra-current-failed-success_words-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": true,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-success-empty-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-success-empty-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-success-diagnostic-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-success-diagnostic-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-success-success_words-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-success-success_words-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-omitted-empty-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-omitted-empty-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-omitted-diagnostic-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-omitted-diagnostic-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-omitted-success_words-throw",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    },
+    {
+      "cell_id": "mastra-current-omitted-success_words-return",
+      "expected_consumer_class": "RESOLVED",
+      "observed_consumer_class": "RESOLVED",
+      "returned_is_error": null,
+      "error_text": null
+    }
+  ],
+  "external_api_calls": 0
+}

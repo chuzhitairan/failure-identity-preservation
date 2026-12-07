@@ -1,0 +1,69 @@
+{
+  "date": "2026-09-16",
+  "independently_verified": false,
+  "ledger_sha256": "c53ff9abcf860b0c6192a4f2ab1aceaca85472b391c092295cd5fd30363341d0",
+  "paths": [
+    {
+      "path_id": "P2-10",
+      "historical_label": "STRICT_LAUNDERING",
+      "current_evidence_tier": "AUTHOR_TYPE_INTERPRETATION",
+      "implementation": "MAF_AGUI_EXCEPTION_DROP",
+      "lineage": "Microsoft"
+    },
+    {
+      "path_id": "P3-01",
+      "historical_label": "STRICT_LAUNDERING",
+      "current_evidence_tier": "POLICY_COUNTEREVIDENCE",
+      "implementation": "MAF_GO_MCP_INBAND_DROP",
+      "lineage": "Microsoft"
+    },
+    {
+      "path_id": "P7-04",
+      "historical_label": "STRICT_LAUNDERING",
+      "current_evidence_tier": "CONDITIONAL_CORRESPONDENCE",
+      "implementation": "ADK_INTERACTIONS_IS_ERROR_DROP",
+      "lineage": "Google"
+    },
+    {
+      "path_id": "P7-05",
+      "historical_label": "STRICT_LAUNDERING",
+      "current_evidence_tier": "CONDITIONAL_CORRESPONDENCE",
+      "implementation": "ADK_INTERACTIONS_IS_ERROR_DROP",
+      "lineage": "Google"
+    },
+    {
+      "path_id": "P9-01",
+      "historical_label": "STRICT_LAUNDERING",
+      "current_evidence_tier": "AUTHOR_TYPE_INTERPRETATION",
+      "implementation": "LLAMAINDEX_TOOLOUTPUT_REWRAP",
+      "lineage": "LlamaIndex"
+    },
+    {
+      "path_id": "P9-02",
+      "historical_label": "STRICT_LAUNDERING",
+      "current_evidence_tier": "AUTHOR_TYPE_INTERPRETATION",
+      "implementation": "LLAMAINDEX_TOOLOUTPUT_REWRAP",
+      "lineage": "LlamaIndex"
+    },
+    {
+      "path_id": "P9-03",
+      "historical_label": "STRICT_LAUNDERING",
+      "current_evidence_tier": "AUTHOR_TYPE_INTERPRETATION",
+      "implementation": "LLAMAINDEX_TOOLOUTPUT_REWRAP",
+      "lineage": "LlamaIndex"
+    },
+    {
+      "path_id": "P9-04",
+      "historical_label": "STRICT_LAUNDERING",
+      "current_evidence_tier": "AUTHOR_TYPE_INTERPRETATION",
+      "implementation": "LLAMAINDEX_TOOLOUTPUT_REWRAP",
+      "lineage": "LlamaIndex"
+    }
+  ],
+  "counts": {
+    "AUTHOR_TYPE_INTERPRETATION": 5,
+    "POLICY_COUNTEREVIDENCE": 1,
+    "CONDITIONAL_CORRESPONDENCE": 2
+  },
+  "interpretation": "Do not sum these tiers into confirmed defects. BeeAI extension separate."
+}

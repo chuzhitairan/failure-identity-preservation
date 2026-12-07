@@ -1,0 +1,35 @@
+{
+  "path_id": "P8-06",
+  "framework": "autogen-agentchat",
+  "version": "0.7.5",
+  "source_failure": {
+    "exception_type": "RuntimeError",
+    "message": "permission denied"
+  },
+  "terminal_summary": {
+    "id": "bcd83b8c-6c5d-4727-91da-4d22a16d9211",
+    "source": "probe",
+    "models_usage": null,
+    "metadata": {},
+    "created_at": "2026-09-08T06:37:37.675409Z",
+    "content": "permission denied|is_error=True",
+    "type": "ToolCallSummaryMessage",
+    "tool_calls": [
+      {
+        "id": "call-1",
+        "arguments": "{}",
+        "name": "probe_tool"
+      }
+    ],
+    "results": [
+      {
+        "content": "permission denied",
+        "name": "probe_tool",
+        "call_id": "call-1",
+        "is_error": true
+      }
+    ]
+  },
+  "typed_result_is_error": true,
+  "verdict": "LEGAL_PRESERVATION"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "baseline_unchanged": true,
+  "frozen_projects": 3,
+  "dispositions": {
+    "INELIGIBLE": 1,
+    "LEGAL": 1,
+    "STRICT_LAUNDERING": 1
+  },
+  "new_implementation_clusters": 1,
+  "combined_replication_support": {
+    "implementation_clusters": 5,
+    "conservative_lineages": 4
+  },
+  "raw_sha256": {
+    "beeai-mcp-baseline.json": "45BEA86059B5D936CAB229567649BF40C21F146D733B9CB9059B2A68504F22FA",
+    "beeai-mcp-source-patched.json": "02DBE299F843766EC6331B89F512F49F58C316F6AB54A13168ABE04F85F88F25",
+    "strands-mcp-boundary.json": "DF6B7297D2881609EBD1C4EAE036D417168A3A2FA42DF0019485B27CB974FB94"
+  }
+}

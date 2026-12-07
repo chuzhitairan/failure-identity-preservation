@@ -1,0 +1,56 @@
+{
+  "case_id": "P7-05-CONSUMER",
+  "path_id": "P7-05",
+  "framework": "Google ADK Interactions",
+  "version": "2.8.0",
+  "source_failure": {
+    "is_error": true,
+    "result": "permission denied"
+  },
+  "boundary_output": {
+    "will_continue": null,
+    "scheduling": null,
+    "parts": null,
+    "id": "call-1",
+    "name": "probe_tool",
+    "response": {
+      "result": "permission denied"
+    }
+  },
+  "matched_consumer": "interactions_utils._convert_part_to_interaction_content",
+  "laundered_consumer_state": {
+    "type": "function_result",
+    "name": "probe_tool",
+    "call_id": "call-1",
+    "result": {
+      "result": "permission denied"
+    },
+    "is_error": false
+  },
+  "preserved_failure_consumer_state": {
+    "type": "function_result",
+    "name": "probe_tool",
+    "call_id": "call-1",
+    "result": {
+      "error": "permission denied"
+    },
+    "is_error": true
+  },
+  "success_consumer_state": {
+    "type": "function_result",
+    "name": "probe_tool",
+    "call_id": "call-1",
+    "result": {
+      "result": "ok"
+    },
+    "is_error": false
+  },
+  "transition": {
+    "laundered": false,
+    "preserved_failure": true,
+    "ordinary_success": false
+  },
+  "result_level": "STRICT_LAUNDERING",
+  "consumer_transition_class": "provider_wire_failure_status",
+  "api_calls": 0
+}

@@ -1,0 +1,14 @@
+diff --git a/tool/mcptool/mcp.go b/tool/mcptool/mcp.go
+index 8562810..d66be20 100644
+--- a/tool/mcptool/mcp.go
++++ b/tool/mcptool/mcp.go
+@@ -489,6 +489,9 @@ func (w *mcpWrapper) Call(ctx context.Context, args string) (any, error) {
+ 	if err != nil {
+ 		return nil, fmt.Errorf("MCP tool call failed: %w", err)
+ 	}
++	if result.IsError {
++		return nil, fmt.Errorf("MCP tool returned an in-band error: %s", jsonText(result))
++	}
+ 
+ 	contents := mcpCallToolResultToAgentContent(result)
+ 	if contents == nil {

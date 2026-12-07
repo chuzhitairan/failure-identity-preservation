@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "subject": {
+    "repository": "microsoft/agent-framework-go",
+    "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854"
+  },
+  "intervention": {
+    "location": "agent/harness/toolautocall/autocall.go:createFunctionResultContent",
+    "wrapper_changed": false,
+    "target_projection_added": true,
+    "production_repair_claimed": false
+  },
+  "wrapper_contract": {
+    "native_test_passed": true,
+    "go_error_is_nil": true,
+    "raw_mcp_result_preserved": true,
+    "raw_is_error_preserved": true
+  },
+  "policy": {
+    "limit_0_stop_after": 1,
+    "limit_1_stop_after": 2,
+    "limit_3_stop_after": 4,
+    "success_at_limit_0_continues": true,
+    "failure_success_failure_at_limit_1_continues": true,
+    "failure_success_failure_failure_at_limit_1_stops": true
+  },
+  "native_packages": {
+    "tool_mcptool": "PASS",
+    "agent_harness_toolautocall": "PASS"
+  }
+}

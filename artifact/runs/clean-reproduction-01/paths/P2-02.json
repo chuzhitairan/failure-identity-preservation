@@ -1,0 +1,13 @@
+{
+  "path_id": "P2-02",
+  "framework": "agent-framework-core",
+  "version": "1.17.0",
+  "source_failure": {
+    "CallToolResult.isError": true,
+    "text": "permission denied"
+  },
+  "boundary_exception": "ToolExecutionException",
+  "boundary_exception_text": "permission denied",
+  "downstream_owner": "host/tool-failure pipeline",
+  "verdict": "LEGAL_PRESERVATION"
+}

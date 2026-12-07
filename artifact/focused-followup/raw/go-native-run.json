@@ -1,0 +1,26 @@
+{
+  "phase": "native",
+  "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854",
+  "toolchain": "go version go1.26.5 windows/amd64",
+  "tracked_changed_files": [],
+  "commands": [
+    {
+      "label": "native-go-control",
+      "command": [
+        "go",
+        "test",
+        "./agent/harness/toolautocall",
+        "-run",
+        "^TestFocusedNativeControl$",
+        "-count=1",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "artifact/focused-followup/raw/native-go-control.log",
+      "sha256": "9b93840c930c4da6addc98052ac1809dc167d5cb4e09481011718c372aec1654"
+    }
+  ],
+  "matrix_sha256": "c31db401d31c4c5f7f80cfeb9aeabe83fda3aa91b8d513f9f6e4812d2317cbcd",
+  "wrapper_sha256": "027cd0666dd66128b188639444162260fc492fa23a93c9ce5ce18d49a13b6271",
+  "target_constructor_sha256": "2e0f8e29ba1a907d4b09ce62ea95a5e0ea4fb4ed16cd9b0aa3d789a7321a67cc"
+}

@@ -1,0 +1,17 @@
+{
+  "path_id": "P3-01",
+  "framework": "Microsoft Agent Framework Go",
+  "commit": "86079f91803314c1f3a6bbc249b6f3ed0c933854",
+  "probe_sha256": "F8F1B86D655D9DD58ED23C8F2C3A692DCE16CC50B2BCAAECAF8D38008D1EA6FA",
+  "test": "TestHistoryGateMCPErrorBypassesAutocallErrorPolicy",
+  "source_failure": "MCP CallToolResult.IsError=true",
+  "laundered_consumer_state": "second provider turn reached despite MaximumConsecutiveErrorsPerRequest=0",
+  "preserved_failure_consumer_state": "native Go error stops before second provider turn",
+  "ordinary_success_consumer_state": "second provider turn reached",
+  "verdict": "STRICT_LAUNDERING",
+  "consumer_transition_class": "error_budget_policy_route",
+  "test_exit_code": 0,
+  "api_calls": 0,
+  "executed_at_utc": "2026-09-08T06:19:21.9166326Z",
+  "stdout_file": "P3-01-CONSUMER.log"
+}

@@ -1,0 +1,4 @@
+=== RUN   TestHistoryGateMCPErrorBypassesAutocallErrorPolicy
+--- PASS: TestHistoryGateMCPErrorBypassesAutocallErrorPolicy (0.00s)
+PASS
+ok  	github.com/microsoft/agent-framework-go/agent/harness/toolautocall	0.045s

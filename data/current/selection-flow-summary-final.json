@@ -1,0 +1,19 @@
+{
+  "enumerated_candidates": 60,
+  "initially_ineligible": 3,
+  "machine_readable_eligible": 57,
+  "carrier_only_secondary": 16,
+  "four_role_candidates": 41,
+  "documented_lossy_exclusions": 1,
+  "responsibility_transfer_exclusions": 1,
+  "final_analyzed_paths": 39,
+  "final_outcomes": {
+    "LEGAL": 31,
+    "STRICT_LAUNDERING": 8
+  },
+  "source_files": [
+    "selection-ledger.csv",
+    "transfer-stop-reclassification.csv",
+    "boundaries-final.csv"
+  ]
+}

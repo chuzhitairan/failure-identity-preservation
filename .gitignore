@@ -1,0 +1,10 @@
+# Local caches, build outputs, and disposable checkouts
+.tmp/
+tmp/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+Thumbs.db

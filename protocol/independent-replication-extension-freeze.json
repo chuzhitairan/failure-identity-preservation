@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "frozen_at": "2026-09-10T00:00:00+08:00",
+  "status": "FROZEN_BEFORE_SOURCE_OUTCOME_INSPECTION",
+  "baseline": {
+    "paper": "paper/WHEN-FAILURES-BECOME-SUCCESS-DRAFT-2.0.pdf",
+    "sha256": "A9341143BBA8397EA74826380B107E1C8C6C26817B2FB7570FF7687FACD37C33",
+    "paths": 40,
+    "strict_paths": 8,
+    "implementation_clusters": 4,
+    "conservative_lineages": 3
+  },
+  "projects": [
+    {
+      "extension_id": "E1",
+      "repository": "https://github.com/huggingface/smolagents.git",
+      "revision": "30bb1161095dbae2271e6bc3cc4c219cc3897a57",
+      "language": "Python",
+      "scope": "first-party MCP client/tool collection, tool execution result, immediate Agent consumer"
+    },
+    {
+      "extension_id": "E2",
+      "repository": "https://github.com/strands-agents/sdk-python.git",
+      "revision": "66101c7d5f810dc744b5be18b933af3441e00210",
+      "language": "Python",
+      "scope": "first-party MCP client/agent tool, tool result type, immediate Agent loop consumer"
+    },
+    {
+      "extension_id": "E3",
+      "repository": "https://github.com/i-am-bee/beeai-framework.git",
+      "revision": "6a8b28f54073790f9a8135320a0e9ed1d4cef602",
+      "language": "TypeScript",
+      "scope": "TypeScript MCP tool integration, native tool result/error type, immediate Agent consumer"
+    }
+  ],
+  "classification": ["LEGAL", "STRICT_LAUNDERING", "CARRIER_ONLY", "UNCERTAIN", "INELIGIBLE"],
+  "pool_with_original_census": false,
+  "paid_provider_calls": false,
+  "positive_target": null
+}

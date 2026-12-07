@@ -1,0 +1,2 @@
+mechanism_cluster,extension_path_ids,project_family,conservative_lineage,mechanism,matched_consumers,historical_support
+BEEAI_TS_MCP_INBAND_DROP,E3-01,BeeAI Framework,BeeAI,"resolved MCP in-band failure is wrapped as ordinary JSONToolOutput instead of being projected to the framework ToolError channel","RequirementAgent step.error and retry counters; deprecated ToolCallingAgent ToolMessage output.type","BeeAI Python PR #1065 fixed the same obligation while the pre-existing TypeScript MCPTool was unchanged"

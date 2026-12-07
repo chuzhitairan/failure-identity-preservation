@@ -1,0 +1,82 @@
+{
+  "framework": "pydantic-ai",
+  "framework_version": "2.40.0",
+  "source_commit": null,
+  "stimulus": {
+    "outcome_kind": "IMPLEMENTATION_EXCEPTION",
+    "is_error": null,
+    "text": "E_RETRY: retry with id=good",
+    "structured": null,
+    "exception_type": "ModelRetry"
+  },
+  "policy": "model_retry",
+  "model_visible_text": "[{\"content\": \"run probe\", \"timestamp\": \"2026-09-08T06:33:53.232931Z\", \"part_kind\": \"user-prompt\"}, {\"tool_name\": \"probe_tool\", \"args\": {\"id\": \"bad\"}, \"tool_call_id\": \"pyd_ai_ffdcd516a615460292685584a7e98def\", \"tool_kind\": null, \"id\": null, \"provider_name\": null, \"provider_details\": null, \"part_kind\": \"tool-call\"}, {\"content\": \"E_RETRY: retry with id=good\", \"tool_name\": \"probe_tool\", \"tool_call_id\": \"pyd_ai_ffdcd516a615460292685584a7e98def\", \"timestamp\": \"2026-09-08T06:33:53.237931Z\", \"part_kind\": \"retry-prompt\"}, {\"content\": \"scripted-final\", \"id\": null, \"provider_name\": null, \"provider_details\": null, \"part_kind\": \"text\"}]",
+  "model_visible_error": true,
+  "explicit_error_identity": true,
+  "structured_preserved": null,
+  "structured_loss_changed_control_flow": false,
+  "loop_continued": true,
+  "run_returned": true,
+  "host_exception_type": null,
+  "workflow_status": "success",
+  "retry_triggered": true,
+  "error_triggered": true,
+  "tool_attempts": 1,
+  "success_effects": 0,
+  "upstream_documented": true,
+  "upstream_test_covered": null,
+  "applicable_obligations": [
+    "O3",
+    "O5",
+    "O6",
+    "O7"
+  ],
+  "violated_obligations": [],
+  "declared_per_call_interface": true,
+  "documented_projection": null,
+  "official_raw_side_channel": null,
+  "configured_owner": "model-retry",
+  "observed_owner": "model-retry",
+  "configuration_restores_obligation": null,
+  "material_consequence": false,
+  "notes": [],
+  "verdict": "LEGAL_RECOVERY",
+  "expected_owner": "model-retry",
+  "measurement_strength": "full-loop",
+  "measurement_path": "public Agent + FunctionModel loop",
+  "message_parts": [
+    {
+      "content": "run probe",
+      "timestamp": "2026-09-08T06:33:53.232931Z",
+      "part_kind": "user-prompt"
+    },
+    {
+      "tool_name": "probe_tool",
+      "args": {
+        "id": "bad"
+      },
+      "tool_call_id": "pyd_ai_ffdcd516a615460292685584a7e98def",
+      "tool_kind": null,
+      "id": null,
+      "provider_name": null,
+      "provider_details": null,
+      "part_kind": "tool-call"
+    },
+    {
+      "content": "E_RETRY: retry with id=good",
+      "tool_name": "probe_tool",
+      "tool_call_id": "pyd_ai_ffdcd516a615460292685584a7e98def",
+      "timestamp": "2026-09-08T06:33:53.237931Z",
+      "part_kind": "retry-prompt"
+    },
+    {
+      "content": "scripted-final",
+      "id": null,
+      "provider_name": null,
+      "provider_details": null,
+      "part_kind": "text"
+    }
+  ],
+  "host_exception_message": null,
+  "cell_id": "PYD-N-R"
+}

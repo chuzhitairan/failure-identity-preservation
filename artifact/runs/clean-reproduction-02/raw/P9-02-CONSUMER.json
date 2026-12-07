@@ -1,0 +1,20 @@
+{
+  "path_id": "P9-02",
+  "framework": "llama-index-core",
+  "version": "0.14.24",
+  "source_failure": {
+    "ToolOutput.is_error": true,
+    "content": "permission denied"
+  },
+  "boundary_output": {
+    "is_error": false,
+    "content": "permission denied"
+  },
+  "consumer_configuration": {
+    "error_on_tool_error": true
+  },
+  "consumer_raised": null,
+  "consumer_response": "permission denied",
+  "verdict": "LAUNDERING_WITH_CONSEQUENCE",
+  "consequence": "error_on_tool_error=True did not raise because FunctionTool rewrapped the typed failure as success"
+}

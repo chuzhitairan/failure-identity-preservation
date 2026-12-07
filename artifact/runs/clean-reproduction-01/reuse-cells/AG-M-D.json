@@ -1,0 +1,21 @@
+{
+  "cell_id": "AG-M-D",
+  "framework": "autogen-ext",
+  "framework_version": "0.7.5",
+  "boundary": "mcp",
+  "policy": "default-McpWorkbench",
+  "stimulus": {
+    "kind": "ERROR_TEXT",
+    "is_error": true,
+    "text": "E_RETRY: retry with id=good"
+  },
+  "expected_owner": "agent-loop",
+  "observed_owner": "agent-loop",
+  "model_visible_text": "{\"type\": \"ToolResult\", \"name\": \"probe_tool\", \"result\": [{\"type\": \"TextResultContent\", \"content\": \"E_RETRY: retry with id=good\"}], \"is_error\": true}",
+  "explicit_error_identity": true,
+  "tool_attempts": 1,
+  "violated_obligations": [],
+  "verdict": "LEGAL_RECOVERY",
+  "material_consequence": false,
+  "measurement_path": "public McpWorkbench.call_tool conversion with deterministic actor"
+}

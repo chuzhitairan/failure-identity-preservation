@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "APPLIED_AFTER_EVIDENCE_LAYER_AUDIT",
+  "amended_at_utc": "2026-09-13T12:00:00Z",
+  "path_id": "P2-10",
+  "fields": [
+    "source_failure_carrier",
+    "mapper_or_boundary",
+    "target_failure_carrier",
+    "frozen_code_refs",
+    "evidence_basis"
+  ],
+  "reason": "Clarify that the registered route is the paired AG-UI serializer composition: ToolMessage.error is an intermediate wire carrier, while the fixed Bedrock consumer reads the round-trip FunctionResultContent.exception.",
+  "old_boundaries_sha256": "7b5f62dad072afe295f5b23d9b4aabff5dbfc483d8705c232d93bc564fe94cd8",
+  "new_boundaries_sha256": "b2949a467d219bfce12ce999c2b31b9df79038179156399bbb56175acbc8e0b5",
+  "classification_changes": 0,
+  "main_path_count_change": 0,
+  "rq4_final_rows_affected": 0,
+  "execution_receipt": "artifact/runs/minimal-repair-validation/raw/maf-python.json"
+}

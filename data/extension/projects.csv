@@ -1,0 +1,4 @@
+extension_id,project_family,repository,revision,language,selection_basis,original_census_overlap
+E1,Hugging Face smolagents,https://github.com/huggingface/smolagents.git,30bb1161095dbae2271e6bc3cc4c219cc3897a57,Python,"first-party Agent framework with documented MCP tool integration",NONE
+E2,Strands Agents,https://github.com/strands-agents/sdk-python.git,66101c7d5f810dc744b5be18b933af3441e00210,Python,"first-party Agent framework with explicit MCP and ToolResult abstractions",NONE
+E3,BeeAI Framework,https://github.com/i-am-bee/beeai-framework.git,6a8b28f54073790f9a8135320a0e9ed1d4cef602,TypeScript,"first-party Agent framework adding a separate language and error-ownership model",NONE

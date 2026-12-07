@@ -1,0 +1,61 @@
+path_id,project_id,ecosystem,lifecycle,source_status,selection_class,selection_reason
+P1-01,P1,MCP_INBAND,live,INELIGIBLE,INELIGIBLE,Metadata resolver can observe is_error but canonical ToolOutput cannot express it
+P1-02,P1,HARNESS_NATIVE,live,INELIGIBLE,INELIGIBLE,Handled exception is intentionally a text result without a canonical failure carrier
+P1-03,P1,MCP_INBAND,hosted,INELIGIBLE,INELIGIBLE,Provider owns execution and no local source-to-target mapper is available
+P2-01,P2,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P2-02,P2,MCP_INBAND,deferred_resume,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P2-03,P2,MCP_INBAND,deferred_resume,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P2-04,P2,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P2-05,P2,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Anthropic carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P2-06,P2,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Bedrock carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P2-07,P2,PROVIDER_NATIVE,provider_specific,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P2-08,P2,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Gemini carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P2-09,P2,PROVIDER_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P2-10,P2,AG_UI,persistence,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P2-11,P2,MCP_INBAND,workflow,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P3-01,P3,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P3-02,P3,MCP_INBAND,server_export,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P3-03,P3,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P3-04,P3,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Anthropic carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P3-05,P3,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Gemini carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P3-06,P3,AG_UI,persistence,ELIGIBLE,CARRIER_ONLY_SECONDARY,External AG-UI client/replay consumer was not locally executable
+P3-07,P3,HARNESS_NATIVE,persistence,ELIGIBLE,DOCUMENTED_LOSSY_EXCLUSION,Public design contract makes FunctionResultContent.Error local-only diagnostic state
+P4-01,P4,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P4-02,P4,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P4-03,P4,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Anthropic carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P4-04,P4,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Anthropic retry carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P4-05,P4,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Bedrock carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P4-06,P4,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Bedrock retry carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P4-07,P4,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Google carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P4-08,P4,AG_UI,persistence,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P4-09,P4,AG_UI,replay,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P4-10,P4,HARNESS_NATIVE,durable_resume,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P5-01,P5,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P5-02,P5,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P5-03,P5,HARNESS_NATIVE,workflow,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P5-04,P5,HARNESS_NATIVE,middleware,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P5-05,P5,HARNESS_NATIVE,middleware,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P5-06,P5,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Anthropic carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P5-07,P5,PROVIDER_NATIVE,provider_specific,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P6-01,P6,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P6-02,P6,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P6-03,P6,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P6-04,P6,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P7-01,P7,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P7-02,P7,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P7-03,P7,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Interactions carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P7-04,P7,PROVIDER_NATIVE,provider_specific,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P7-05,P7,PROVIDER_NATIVE,stream,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P7-06,P7,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Interactions code-execution carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P8-01,P8,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P8-02,P8,HARNESS_NATIVE,stream,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P8-03,P8,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P8-04,P8,HARNESS_NATIVE,distributed,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P8-05,P8,PROVIDER_NATIVE,provider_specific,ELIGIBLE,CARRIER_ONLY_SECONDARY,Outbound Anthropic carrier is locally assertable but the real provider consumer branch is not deterministically executed
+P8-06,P8,HARNESS_NATIVE,terminal,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P9-01,P9,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P9-02,P9,HARNESS_NATIVE,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P9-03,P9,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P9-04,P9,MCP_INBAND,live,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer
+P10-01,P10,AG_UI,live,ELIGIBLE,CARRIER_ONLY_SECONDARY,AG-UI-to-Bedrock carrier is locally assertable but the actual Bedrock consumer branch is not deterministically executed
+P10-02,P10,AG_UI,persistence,ELIGIBLE,FROZEN_CLOSED_LOOP,Eligible boundary with a locally executable first-party or open-protocol consumer

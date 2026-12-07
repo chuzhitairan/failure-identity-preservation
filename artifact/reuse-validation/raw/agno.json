@@ -1,0 +1,34 @@
+{
+  "case_id": "R2",
+  "disposition": "LEGAL_TRANSFER",
+  "external_api_calls": 0,
+  "native_entry": "get_entrypoint_for_tool(...)->call_tool",
+  "project": "Agno",
+  "responsibility_transfer": "first-party code and test define a failed MCP call as ordinary model-loop traffic",
+  "rows": [
+    {
+      "condition": "observed_failure",
+      "diagnostic_text_preserved": true,
+      "source_is_error": true,
+      "target_content": "Error from MCP tool 'frozen_probe': [TextContent(type='text', text='permission denied', annotations=None, meta=None)]",
+      "target_has_failure_channel": false,
+      "target_type": "ToolResult"
+    },
+    {
+      "condition": "empty_failure",
+      "diagnostic_text_preserved": true,
+      "source_is_error": true,
+      "target_content": "Error from MCP tool 'frozen_probe': []",
+      "target_has_failure_channel": false,
+      "target_type": "ToolResult"
+    },
+    {
+      "condition": "ordinary_success",
+      "diagnostic_text_preserved": true,
+      "source_is_error": false,
+      "target_content": "error budget healthy",
+      "target_has_failure_channel": false,
+      "target_type": "ToolResult"
+    }
+  ]
+}

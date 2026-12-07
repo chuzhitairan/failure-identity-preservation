@@ -1,0 +1,29 @@
+{
+  "boundary_output": {
+    "content": "permission denied",
+    "encryptedValue": "{\"pydantic_ai\": {\"outcome\": \"failed\"}}",
+    "error": "permission denied",
+    "role": "tool",
+    "toolCallId": "call-1"
+  },
+  "framework": "pydantic-ai",
+  "path_id": "P4-08",
+  "source_failure": {
+    "ToolReturnPart.outcome": "failed",
+    "content": "permission denied"
+  },
+  "source_sha256": "940B35BB8F8695928D7DC13D9EBDAD90122C35BF24F5698F416DC17E0C6A1184",
+  "success_control": {
+    "boundary_output": {
+      "content": "ok",
+      "role": "tool",
+      "toolCallId": "call-1"
+    },
+    "error": null,
+    "passed": true
+  },
+  "target_failure_carrier": {
+    "ToolMessage.error": "permission denied"
+  },
+  "verdict": "LEGAL_PRESERVATION"
+}

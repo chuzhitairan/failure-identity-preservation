@@ -1,0 +1,47 @@
+{
+  "case_id": "R3",
+  "project": "Mastra",
+  "package_version": "1.12.0",
+  "package_entry_sha256": "C53C85544373DDFA0895A2558C8ED09CFB79F16F7A0876FE5A183A4F31C956E9",
+  "native_entry": "MCPClient.listTools()->tool.execute",
+  "rows": [
+    {
+      "condition": "observed_failure",
+      "mode": "throw",
+      "source_is_error": true,
+      "consumer_class": "RESOLVED",
+      "diagnostic_text_preserved": true,
+      "returned_is_error": true,
+      "error_text": null
+    },
+    {
+      "condition": "empty_failure",
+      "mode": "throw",
+      "source_is_error": true,
+      "consumer_class": "RESOLVED",
+      "diagnostic_text_preserved": false,
+      "returned_is_error": true,
+      "error_text": null
+    },
+    {
+      "condition": "ordinary_success",
+      "mode": "throw",
+      "source_is_error": false,
+      "consumer_class": "RESOLVED",
+      "diagnostic_text_preserved": true,
+      "returned_is_error": false,
+      "error_text": null
+    },
+    {
+      "condition": "explicit_transfer",
+      "mode": "return",
+      "source_is_error": true,
+      "consumer_class": "RESOLVED",
+      "diagnostic_text_preserved": true,
+      "returned_is_error": true,
+      "error_text": null
+    }
+  ],
+  "disposition": "HISTORICAL_STATUS_LOSS",
+  "external_api_calls": 0
+}

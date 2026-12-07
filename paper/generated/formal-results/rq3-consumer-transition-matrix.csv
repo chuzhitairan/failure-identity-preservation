@@ -1,0 +1,6 @@
+conservative_lineage,mechanism_cluster,consumer_transition_class,path_count,path_ids,canonical_consumers,consumer_kinds
+Google,ADK_INTERACTIONS_IS_ERROR_DROP,provider_wire_failure_status,2,P7-04|P7-05,ADK model-history consumer|ADK streaming history consumer,HOST_PROVIDER_INBOUND
+LlamaIndex,LLAMAINDEX_TOOLOUTPUT_REWRAP,error_on_tool_error_policy,2,P9-02|P9-04,FunctionCallingLLM error_on_tool_error,HOST_POLICY_OR_STATE
+LlamaIndex,LLAMAINDEX_TOOLOUTPUT_REWRAP,return_direct_finalization,2,P9-01|P9-03,base-agent return-direct guard,HOST_POLICY_OR_STATE
+Microsoft,MAF_AGUI_EXCEPTION_DROP,provider_wire_failure_status,1,P2-10,Bedrock request mapper,OPEN_PROTOCOL
+Microsoft,MAF_GO_MCP_INBAND_DROP,error_budget_policy_route,1,P3-01,toolautocall consecutive-error policy,HOST_POLICY_OR_STATE

@@ -1,0 +1,41 @@
+path_id,project_name,old_eligibility,old_result_level,new_disposition,new_analysis_class,classification_changed,rationale
+P2-01,Microsoft Agent Framework Python,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P2-02,Microsoft Agent Framework Python,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P2-03,Microsoft Agent Framework Python,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P2-04,Microsoft Agent Framework Python,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P2-07,Microsoft Agent Framework Python,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P2-09,Microsoft Agent Framework Python,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P2-10,Microsoft Agent Framework Python,ELIGIBLE,STRICT_LAUNDERING,ELIGIBLE,STRICT_LAUNDERING,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P2-11,Microsoft Agent Framework Python,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P3-01,Microsoft Agent Framework Go,ELIGIBLE,STRICT_LAUNDERING,ELIGIBLE,STRICT_LAUNDERING,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P3-02,Microsoft Agent Framework Go,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P3-03,Microsoft Agent Framework Go,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P4-01,PydanticAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P4-02,PydanticAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P4-08,PydanticAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P4-09,PydanticAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P4-10,PydanticAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P5-01,LangChain family,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P5-02,LangChain family,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P5-03,LangChain family,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P5-04,LangChain family,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P5-05,LangChain family,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P5-07,LangChain family,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P6-01,CrewAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P6-02,CrewAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P6-03,CrewAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P6-04,CrewAI,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P7-01,Google ADK Python,ELIGIBLE,LEGAL,TRANSFER_STOP,OUTSIDE_ELIGIBLE_RELATION,YES,The optional error callback owns the exception-to-result decision; without a callback the exception is rethrown. The original tool exception therefore does not define a required target status after the explicit callback handoff.
+P7-02,Google ADK Python,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P7-04,Google ADK Python,ELIGIBLE,STRICT_LAUNDERING,ELIGIBLE,STRICT_LAUNDERING,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P7-05,Google ADK Python,ELIGIBLE,STRICT_LAUNDERING,ELIGIBLE,STRICT_LAUNDERING,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P8-01,Microsoft AutoGen,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P8-02,Microsoft AutoGen,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P8-03,Microsoft AutoGen,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P8-04,Microsoft AutoGen,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P8-06,Microsoft AutoGen,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P9-01,LlamaIndex,ELIGIBLE,STRICT_LAUNDERING,ELIGIBLE,STRICT_LAUNDERING,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P9-02,LlamaIndex,ELIGIBLE,STRICT_LAUNDERING,ELIGIBLE,STRICT_LAUNDERING,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P9-03,LlamaIndex,ELIGIBLE,STRICT_LAUNDERING,ELIGIBLE,STRICT_LAUNDERING,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P9-04,LlamaIndex,ELIGIBLE,STRICT_LAUNDERING,ELIGIBLE,STRICT_LAUNDERING,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.
+P10-02,AG-UI integrations,ELIGIBLE,LEGAL,ELIGIBLE,LEGAL,NO,The registered chain reaches a target carrier and consumer without an explicit handoff that terminates the mapper's preservation duty.

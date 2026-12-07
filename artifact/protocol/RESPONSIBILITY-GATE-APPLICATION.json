@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "all original affected paths plus extension and rule-boundary contrasts",
+  "reviewed_items": 13,
+  "original_affected_with_positive_evidence": 8,
+  "extension_affected_with_positive_evidence": 1,
+  "responsibility_unresolved": 0,
+  "dispositions": {
+    "AFFECTED": 9,
+    "LEGAL_LOSS": 1,
+    "NO_TARGET_STOP": 1,
+    "TRANSFER_STOP": 2
+  },
+  "interpretation": "The new unresolved stop was applied and yielded zero cases; it did not silently alter the original or extension counts.",
+  "source_sha256": "429F498CE184D2CDF773F9897727637D55D01573673733E2F12291849A791AE9"
+}

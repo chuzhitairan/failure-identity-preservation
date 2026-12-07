@@ -1,0 +1,32 @@
+{
+  "api_calls": 0,
+  "failure": {
+    "corrected_ids": [
+      "native-1"
+    ],
+    "input_is_error": true,
+    "live_status": "error",
+    "persisted_content": [
+      {
+        "text": "permission denied"
+      }
+    ],
+    "persisted_status": "error",
+    "repository_update_count": 1
+  },
+  "path_id": "P10-02",
+  "success_control": {
+    "corrected_ids": [
+      "native-1"
+    ],
+    "input_is_error": false,
+    "live_status": "success",
+    "persisted_content": [
+      {
+        "text": "permission denied"
+      }
+    ],
+    "persisted_status": "success",
+    "repository_update_count": 1
+  }
+}

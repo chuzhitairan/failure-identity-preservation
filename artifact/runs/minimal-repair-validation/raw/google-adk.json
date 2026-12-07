@@ -1,0 +1,80 @@
+{
+  "cluster": "ADK_INTERACTIONS_IS_ERROR_DROP",
+  "representative_paths": [
+    "P7-04",
+    "P7-05"
+  ],
+  "package_version": "2.8.0",
+  "patch": {
+    "module": "google.adk.models.interactions_utils",
+    "source_path_suffix": "site-packages/google/adk/models/interactions_utils.py",
+    "source_sha256": "51db807c683cc6ab9ee28538facedfaec270a4b00efd7f7e2dbe3dcdcddd76df",
+    "patched_sha256": "bdf82a9a95bd5abefb59e693e426f0d028920119b567f0997064244420c1cd66",
+    "replacements": [
+      {
+        "old_sha256": "d540eb12336d8a7875ef8d9dae9c3435bab50f25a45b6a9dfb717105968ab4dd",
+        "new_sha256": "fc8cc7057505df4468cb56ff7fb17f20aa94bb6cdf7e4cf5f4fd95292261d736",
+        "occurrences": 1
+      },
+      {
+        "old_sha256": "1a1635f34d19a03ebca4add3f12c30d63daaaa0652e5f61e307f014262110841",
+        "new_sha256": "cb7cc9f5e029b356d009b597f93c211813e16bee9239987fb276c9d4e3405a8b",
+        "occurrences": 1
+      }
+    ]
+  },
+  "nonstream_failure": {
+    "response": {
+      "error": "permission denied"
+    },
+    "consumer_is_error": true
+  },
+  "stream_failure": {
+    "consumer_is_error": true
+  },
+  "success": {
+    "consumer_is_error": false
+  },
+  "controls": {
+    "empty_failure": {
+      "response": {
+        "error": ""
+      },
+      "consumer_is_error": true
+    },
+    "diagnostic_word_success": {
+      "response": {
+        "result": "error failed permission denied"
+      },
+      "consumer_is_error": false
+    },
+    "call_identity": {
+      "source": "call-1",
+      "target": "call-1",
+      "consumer": "call-1"
+    },
+    "public_entry": {
+      "released": {
+        "entry": "generate_content_via_interactions",
+        "first_response_call_id": "call-1",
+        "forwarded_call_id": "call-1",
+        "forwarded_is_error": false,
+        "forwarded_result": {
+          "result": "permission denied"
+        }
+      },
+      "repaired": {
+        "entry": "generate_content_via_interactions",
+        "first_response_call_id": "call-1",
+        "forwarded_call_id": "call-1",
+        "forwarded_is_error": true,
+        "forwarded_result": {
+          "error": "permission denied"
+        }
+      },
+      "transport": "local fake interactions client"
+    }
+  },
+  "repair_validation": "PASS",
+  "api_calls": 0
+}

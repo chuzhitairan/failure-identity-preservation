@@ -1,0 +1,24 @@
+{
+  "cell_id": "PYD-M-H",
+  "framework": "pydantic-ai",
+  "framework_version": "2.40.0",
+  "boundary": "mcp",
+  "policy": "tool_error_behavior=error",
+  "stimulus": {
+    "kind": "ERROR_TEXT",
+    "is_error": true,
+    "text": "E_RETRY: retry with id=good"
+  },
+  "expected_owner": "host",
+  "observed_owner": "host",
+  "model_visible_text": null,
+  "explicit_error_identity": false,
+  "host_exception_type": "ToolError",
+  "host_exception_message": "E_RETRY: retry with id=good",
+  "tool_attempts": 1,
+  "violated_obligations": [],
+  "verdict": "LEGAL_RECOVERY",
+  "material_consequence": false,
+  "raw_return": null,
+  "measurement_path": "public MCPToolset.direct_call_tool policy path with deterministic client"
+}

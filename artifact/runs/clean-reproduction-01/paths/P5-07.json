@@ -1,0 +1,31 @@
+{
+  "path_id": "P5-07",
+  "framework": "langchain-core",
+  "version": "1.6.2",
+  "source_failure": {
+    "mcp_tool_result.is_error": true,
+    "content": "permission denied"
+  },
+  "boundary_output": {
+    "type": "server_tool_result",
+    "tool_call_id": "call-1",
+    "status": "error",
+    "extras": {
+      "block_type": "mcp_tool_result"
+    },
+    "output": "permission denied"
+  },
+  "success_control": {
+    "boundary_output": {
+      "type": "server_tool_result",
+      "tool_call_id": "call-1",
+      "status": "success",
+      "extras": {
+        "block_type": "mcp_tool_result"
+      },
+      "output": "ok"
+    },
+    "passed": true
+  },
+  "verdict": "LEGAL_PRESERVATION"
+}

@@ -1,0 +1,367 @@
+{
+  "status": "PASS",
+  "scope": "31 historical LEGAL comparison records; not 31 validated closed-loop conforming paths",
+  "audit_source": "data/current/consumer-execution-audit.csv",
+  "study_evidence": {
+    "records_with_clean_receipts": 31,
+    "execution_scope": {
+      "DOWNSTREAM_EXECUTED": 8,
+      "PARTIAL_DOWNSTREAM": 4,
+      "TARGET_ONLY": 17,
+      "UNCONFIRMED": 2
+    },
+    "matched_restored_failure_comparisons": 0,
+    "real_mapper_interventions": 0,
+    "ordinary_success_controls": "case-level; not path-exhaustive"
+  },
+  "native_test_scope": {
+    "registered_or_nearby_consumer": 12,
+    "target_or_carrier_only": 13,
+    "alternate_path": 5,
+    "none": 1
+  },
+  "interpretation": "Execution scope and outcome labels are distinct. Twelve records execute downstream code in at least part of the registered chain; four omit another registered component. P5-01 executes a framework loop but its scripted model does not branch on error status. Seventeen stop at target-level observations. Two remain unconfirmed. These counts do not establish a new closed-loop conforming denominator. Design categories are source/probe-based mapper descriptions.",
+  "paths": [
+    {
+      "path_id": "P10-02",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/portable-probes/failure-laundering-history-gate/agui_persistence_probe.py",
+      "evidence_limit": "Reconciliation writes simulated repository and messages; no Strands continuation",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P10-02.json",
+      "native_test_scope": "ALTERNATE_PATH",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P2-01",
+      "execution_scope": "DOWNSTREAM_EXECUTED",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/maf_runner.py",
+      "evidence_limit": "FunctionInvocationLayer reaches second provider turn with exception; helper restored to archive",
+      "historical_label": "LEGAL",
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/MAF-M-G.json|artifact/runs/clean-reproduction-01/reuse-cells/MAF-M-D.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P2-02",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/python_probe.py",
+      "evidence_limit": "Probe catches ToolExecutionException; no middleware or agent loop",
+      "historical_label": "LEGAL",
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P2-02.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P2-03",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/maf_remaining_probe.py",
+      "evidence_limit": "Probe catches terminal-task exception; no agent loop",
+      "historical_label": "LEGAL",
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P2-03.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P2-04",
+      "execution_scope": "DOWNSTREAM_EXECUTED",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/maf_runner.py",
+      "evidence_limit": "FunctionInvocationLayer reaches second provider turn after native tool exception; helper restored",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/MAF-N-G.json|artifact/runs/clean-reproduction-01/reuse-cells/MAF-N-D.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P2-07",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/maf_remaining_probe.py",
+      "evidence_limit": "Parser output exception inspected; no agent loop",
+      "historical_label": "LEGAL",
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P2-07.json",
+      "native_test_scope": "NONE",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P2-09",
+      "execution_scope": "UNCONFIRMED",
+      "probe": "artifact/probes/failure-laundering-incremental/maf_remaining_probe.py",
+      "evidence_limit": "Stream exception observed but registered terminal consumer is not precisely located",
+      "historical_label": "LEGAL",
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P2-09.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P2-11",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/maf_remaining_probe.py",
+      "evidence_limit": "Custom state and context inspected; no workflow router",
+      "historical_label": "LEGAL",
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P2-11.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P3-02",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/go_mcp_probe_test.go",
+      "evidence_limit": "Converter IsError asserted; no MCP client consumer",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P3-02.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P3-03",
+      "execution_scope": "DOWNSTREAM_EXECUTED",
+      "probe": "artifact/probes/failure-laundering-history-gate/maf_go_history_gate_test.go",
+      "evidence_limit": "Real auto-call budget branch stops before second provider turn",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P3-03.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P4-01",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/pydantic_mcp_census_runner.py",
+      "evidence_limit": "Direct tool invocation and exception capture; no agent retry loop",
+      "historical_label": "LEGAL",
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/PYD-M-R.json|artifact/runs/clean-reproduction-01/reuse-cells/PYD-M-F.json|artifact/runs/clean-reproduction-01/reuse-cells/PYD-M-H.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P4-02",
+      "execution_scope": "DOWNSTREAM_EXECUTED",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/pydantic_runner.py",
+      "evidence_limit": "Agent.run_sync consumes retry or failed tool return and proceeds to scripted final",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/PYD-N-R.json|artifact/runs/clean-reproduction-01/reuse-cells/PYD-N-F.json|artifact/runs/clean-reproduction-01/reuse-cells/PYD-N-H.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P4-08",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/portable-probes/failure-laundering-incremental/pydantic_agui_outbound_probe.py",
+      "evidence_limit": "ToolMessage.error asserted; no AG-UI client or history consumer",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P4-08.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P4-09",
+      "execution_scope": "UNCONFIRMED",
+      "probe": "artifact/probes/failure-laundering-history-gate/pydantic_probe.py",
+      "evidence_limit": "Loader and request mapper executed separately with reconstructed input; chain not verified",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P4-09.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P4-10",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/pydantic_durable_probe.py",
+      "evidence_limit": "Codec reconstructs exception caught by probe; no durable retry consumer",
+      "historical_label": "LEGAL",
+      "strategy": "PRESERVE_OR_UNWRAP_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P4-10.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P5-01",
+      "execution_scope": "DOWNSTREAM_EXECUTED",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/langchain_runner.py",
+      "evidence_limit": "Real ToolNode and StateGraph loop; scripted model branches on message presence not error status",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/LC-M-D.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P5-02",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/python_probe.py",
+      "evidence_limit": "Tool.invoke output status inspected; no agent loop",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P5-02.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P5-03",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/python_probe.py",
+      "evidence_limit": "ToolNode output inspected; routing predicate computed by probe not framework graph",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P5-03.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P5-04",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/python_probe.py",
+      "evidence_limit": "Middleware output inspected; no agent loop",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P5-04.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P5-05",
+      "execution_scope": "PARTIAL_DOWNSTREAM",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/langchain_census_runner.py",
+      "evidence_limit": "Real retry middleware executed; subsequent agent loop not executed",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/LC-N-R.json|artifact/runs/clean-reproduction-01/reuse-cells/LC-N-H.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P5-07",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/python_probe.py",
+      "evidence_limit": "Anthropic server_tool_result block inspected; ledger target ToolMessage is imprecise; no history consumer",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P5-07.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P6-01",
+      "execution_scope": "PARTIAL_DOWNSTREAM",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/crewai_census_runner.py",
+      "evidence_limit": "Real failure policy executed; answer guard and agent loop not executed",
+      "historical_label": "LEGAL",
+      "strategy": "STATUS_TO_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/CREW-M-W.json|artifact/runs/clean-reproduction-01/reuse-cells/CREW-M-H.json",
+      "native_test_scope": "ALTERNATE_PATH",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P6-02",
+      "execution_scope": "PARTIAL_DOWNSTREAM",
+      "probe": "artifact/probes/failure-laundering-incremental/crewai_failure_probe.py",
+      "evidence_limit": "Real handle_tool_failure executed; answer predicate computed by probe",
+      "historical_label": "LEGAL",
+      "strategy": "PRESERVE_OR_UNWRAP_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P6-02.json",
+      "native_test_scope": "ALTERNATE_PATH",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P6-03",
+      "execution_scope": "PARTIAL_DOWNSTREAM",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/crewai_census_runner.py",
+      "evidence_limit": "Real failure policy executed; answer guard not executed",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/CREW-N-W.json|artifact/runs/clean-reproduction-01/reuse-cells/CREW-N-H.json",
+      "native_test_scope": "ALTERNATE_PATH",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P6-04",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/crewai_failure_probe.py",
+      "evidence_limit": "ToolFailure construction and detection only; no policy or answer guard",
+      "historical_label": "LEGAL",
+      "strategy": "PRESERVE_OR_UNWRAP_TYPED_FAILURE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P6-04.json",
+      "native_test_scope": "ALTERNATE_PATH",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P7-02",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/google_adk_census_runner.py",
+      "evidence_limit": "McpTool result dict inspected; no registered FunctionResponse or callback/history consumer",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/GADK-M-D.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P8-01",
+      "execution_scope": "DOWNSTREAM_EXECUTED",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/autogen_census_runner.py",
+      "evidence_limit": "AssistantAgent.run and save_state contain failure result and scripted final",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/AG-N-D.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P8-02",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/failure-laundering-incremental/python_probe.py",
+      "evidence_limit": "Workbench terminal ToolResult inspected; no AssistantAgent",
+      "historical_label": "LEGAL",
+      "strategy": "CAUGHT_FAILURE_TO_HOST_STATE",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P8-02.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P8-03",
+      "execution_scope": "TARGET_ONLY",
+      "probe": "artifact/probes/tool-error-observer-gate/runners/autogen_census_runner.py",
+      "evidence_limit": "McpWorkbench ToolResult inspected; owner assigned by probe; no AssistantAgent",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/reuse-cells/AG-M-D.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P8-04",
+      "execution_scope": "DOWNSTREAM_EXECUTED",
+      "probe": "artifact/probes/failure-laundering-incremental/python_probe.py",
+      "evidence_limit": "Real runtime and tool_agent_caller_loop consume failure and reach next model turn",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P8-04.json",
+      "native_test_scope": "CARRIER_ONLY",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    },
+    {
+      "path_id": "P8-06",
+      "execution_scope": "DOWNSTREAM_EXECUTED",
+      "probe": "artifact/probes/failure-laundering-incremental/python_probe.py",
+      "evidence_limit": "AssistantAgent.run returns ToolCallSummaryMessage with failed result",
+      "historical_label": "LEGAL",
+      "strategy": "EXPLICIT_DISCRIMINATOR_PROJECTION",
+      "clean_receipt": "artifact/runs/clean-reproduction-01/paths/P8-06.json",
+      "native_test_scope": "CONSUMER",
+      "formal_closed_loop_classification": "NOT_REESTABLISHED_BY_THIS_SCOPE_AUDIT"
+    }
+  ]
+}

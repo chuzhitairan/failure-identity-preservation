@@ -1,0 +1,65 @@
+{
+  "framework": "llama-index",
+  "framework_version": "core-0.14.24/mcp-0.6.0",
+  "source_commit": null,
+  "stimulus": {
+    "outcome_kind": "SUCCESS_TEXT",
+    "is_error": false,
+    "text": "OK",
+    "structured": null,
+    "exception_type": null
+  },
+  "policy": "mcp-tool-spec-default",
+  "model_visible_text": "meta=None content=[TextContent(type='text', text='OK', annotations=None, meta=None)] structured_content=None is_error=False result_type='complete'",
+  "model_visible_error": false,
+  "explicit_error_identity": false,
+  "structured_preserved": null,
+  "structured_loss_changed_control_flow": false,
+  "loop_continued": false,
+  "run_returned": true,
+  "host_exception_type": null,
+  "workflow_status": "success",
+  "retry_triggered": false,
+  "error_triggered": false,
+  "tool_attempts": 1,
+  "success_effects": 1,
+  "upstream_documented": null,
+  "upstream_test_covered": null,
+  "applicable_obligations": [
+    "O3",
+    "O5"
+  ],
+  "violated_obligations": [],
+  "declared_per_call_interface": true,
+  "documented_projection": null,
+  "official_raw_side_channel": null,
+  "configured_owner": "aggregate-finalize",
+  "observed_owner": "aggregate-finalize",
+  "configuration_restores_obligation": null,
+  "material_consequence": false,
+  "notes": [
+    "The downstream consequence is measured with FunctionAgent.aggregate_tool_results and return_direct=True, not inferred from the ToolOutput alone."
+  ],
+  "verdict": "LEGAL_RECOVERY",
+  "tool_output": {
+    "content": "meta=None content=[TextContent(type='text', text='OK', annotations=None, meta=None)] structured_content=None is_error=False result_type='complete'",
+    "is_error": false,
+    "exception_type": null,
+    "raw_output_type": "CallToolResult"
+  },
+  "raw_protocol_result": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "OK",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "aggregate_result_type": "StopEvent"
+}

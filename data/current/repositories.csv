@@ -1,0 +1,12 @@
+repo_key,project_ids,remote_url,workspace_relative_path,frozen_head,branch,is_shallow_now,reachable_commit_count,cutoff_utc
+maf_python,P2,https://github.com/microsoft/agent-framework.git,.tmp/denom-maf,2c49f50cf08ebb6c1687146336f039051f159333,main,false,2955,2026-09-07T23:59:59Z
+maf_go,P3,https://github.com/microsoft/agent-framework-go.git,.tmp/history-gate/agent-framework-go,86079f91803314c1f3a6bbc249b6f3ed0c933854,main,false,746,2026-09-07T23:59:59Z
+pydantic_ai,P4,https://github.com/pydantic/pydantic-ai.git,.tmp/history-gate/pydantic-ai,c0e4d824eaa0401d4481d401e5b3894ab32ab59d,main,false,2953,2026-09-07T23:59:59Z
+langchain,P5,https://github.com/langchain-ai/langchain.git,.tmp/denom-langchain,16a58955e40fc693ca09654f043745e3ed4aa913,master,false,16730,2026-09-07T23:59:59Z
+langchain_mcp,P5,https://github.com/langchain-ai/langchain-mcp-adapters.git,.tmp/denom-langchain-mcp,cc0f2843fd5becf2cdb641c910533c3747c3b1ef,main,false,204,2026-09-07T23:59:59Z
+langgraph,P5,https://github.com/langchain-ai/langgraph.git,.tmp/denom-langgraph,81bf17b23123e4ef8b9d5f49fa09a0122fc2edd1,main,false,7069,2026-09-07T23:59:59Z
+crewai,P6,https://github.com/crewAIInc/crewAI.git,.tmp/denom-crewai,143e902178a07d0f13f9db2308f983aaacaaf0f8,main,false,2827,2026-09-07T23:59:59Z
+google_adk,P7,https://github.com/google/adk-python.git,.tmp/denom-adk,a119dd7751082dbbd9a65f71e359abdc2be659cc,main,false,4115,2026-09-07T23:59:59Z
+autogen,P8,https://github.com/microsoft/autogen.git,.tmp/denom-autogen,027ecf0a379bcc1d09956d46d12d44a3ad9cee14,main,false,3782,2026-09-07T23:59:59Z
+llamaindex,P9,https://github.com/run-llama/llama_index.git,.tmp/denom-llamaindex,d2ac544a27c73d2a68e9c57efec4b2ac0ef99892,main,false,7928,2026-09-07T23:59:59Z
+ag_ui,P10,https://github.com/ag-ui-protocol/ag-ui.git,.tmp/history-gate/ag-ui,54c155826620892610d6f9cc0d697d0c6f70ae7c,main,false,3840,2026-09-07T23:59:59Z

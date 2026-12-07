@@ -1,0 +1,13 @@
+{
+  "path_id": "P3-03",
+  "framework": "microsoft-agent-framework-go",
+  "revision": "86079f91803314c1f3a6bbc249b6f3ed0c933854",
+  "test": "TestHistoryGateNativeErrorTriggersAutocallErrorPolicy",
+  "test_result": "PASS",
+  "verdict": "LEGAL_PRESERVATION",
+  "command": "test ./agent/harness/toolautocall -run ^TestHistoryGateNativeErrorTriggersAutocallErrorPolicy$ -count=1 -v",
+  "probe_source": "agent/harness/toolautocall/history_gate_mcp_error_test.go",
+  "probe_sha256": "F8F1B86D655D9DD58ED23C8F2C3A692DCE16CC50B2BCAAECAF8D38008D1EA6FA",
+  "stdout": "=== RUN   TestHistoryGateNativeErrorTriggersAutocallErrorPolicy\n--- PASS: TestHistoryGateNativeErrorTriggersAutocallErrorPolicy (0.00s)\nPASS\nok  \tgithub.com/microsoft/agent-framework-go/agent/harness/toolautocall\t0.046s\n",
+  "api_calls": 0
+}

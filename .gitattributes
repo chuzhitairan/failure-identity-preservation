@@ -1,0 +1,7 @@
+# Preserve exact byte-for-byte line endings across OSes so SHA-256 receipts and
+# SANER2027-MANIFEST.sha256 verify cleanly after any git clone.
+* -text
+*.pdf binary
+*.png binary
+*.xlsx binary
+*.zip binary

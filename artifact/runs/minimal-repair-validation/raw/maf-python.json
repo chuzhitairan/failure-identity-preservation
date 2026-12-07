@@ -1,0 +1,155 @@
+{
+  "cluster": "MAF_AGUI_EXCEPTION_DROP",
+  "representative_path": "P2-10",
+  "package_version": "1.2.2",
+  "patch": {
+    "module": "agent_framework_ag_ui._message_adapters",
+    "source_path_suffix": ".venv/Lib/site-packages/agent_framework_ag_ui/_message_adapters.py",
+    "source_sha256": "a975ff8c799581aae2e3393bd5a34e91b9cab74d9bf52cfabff0c6d19645408d",
+    "patched_sha256": "002e9dc0bb98670645be6fed57ff62c40e5a892232813e5ae80b0de09f7b0323",
+    "replacements": [
+      {
+        "old_sha256": "843aa36741b5bda6fe1f3c67a8ac77ca4282545fc30e618500ba0799556662d1",
+        "new_sha256": "76d6c2792014c1ee5eb6081a6518f91785d64359269692be1ef607a5ac68b5bb",
+        "occurrences": 1
+      },
+      {
+        "old_sha256": "d1a4d2d7b054f19ed6e6dfbaaedaa9ad9a9a036255b38c403f83a9febfd16e3b",
+        "new_sha256": "e895c1a394c2a5f6c1b747794256d6be2c85f8db8fe259fae2cb5b3eab44ba28",
+        "occurrences": 1
+      }
+    ]
+  },
+  "matched_comparison": {
+    "registered_route": "FunctionResultContent.exception -> AG-UI outbound -> ToolMessage.error -> AG-UI inbound -> FunctionResultContent.exception",
+    "matched_consumer": "BedrockChatClient._convert_content_to_bedrock_block",
+    "evaluated_failure": {
+      "intermediate_wire_error": null,
+      "target_exception": null,
+      "consumer_status": "success"
+    },
+    "preserved_failure": {
+      "target_exception": "permission denied",
+      "consumer_status": "error"
+    },
+    "ordinary_success": {
+      "target_exception": null,
+      "consumer_status": "success"
+    }
+  },
+  "factorial_intervention": {
+    "design": "outbound_projection x inbound_reconstruction",
+    "outbound_patch": {
+      "module": "agent_framework_ag_ui._message_adapters",
+      "source_path_suffix": ".venv/Lib/site-packages/agent_framework_ag_ui/_message_adapters.py",
+      "source_sha256": "a975ff8c799581aae2e3393bd5a34e91b9cab74d9bf52cfabff0c6d19645408d",
+      "patched_sha256": "d8f214c5f0c93caff6ae5bf6ce5f05d6acba1f3621f3cf7601e0b08b8ccdc931",
+      "replacements": [
+        {
+          "old_sha256": "843aa36741b5bda6fe1f3c67a8ac77ca4282545fc30e618500ba0799556662d1",
+          "new_sha256": "76d6c2792014c1ee5eb6081a6518f91785d64359269692be1ef607a5ac68b5bb",
+          "occurrences": 1
+        }
+      ]
+    },
+    "inbound_patch": {
+      "module": "agent_framework_ag_ui._message_adapters",
+      "source_path_suffix": ".venv/Lib/site-packages/agent_framework_ag_ui/_message_adapters.py",
+      "source_sha256": "a975ff8c799581aae2e3393bd5a34e91b9cab74d9bf52cfabff0c6d19645408d",
+      "patched_sha256": "42a0fe8b0d18e92152c67bb3a798792f8d166550adec014e89ae6c32fee6e21d",
+      "replacements": [
+        {
+          "old_sha256": "d1a4d2d7b054f19ed6e6dfbaaedaa9ad9a9a036255b38c403f83a9febfd16e3b",
+          "new_sha256": "e895c1a394c2a5f6c1b747794256d6be2c85f8db8fe259fae2cb5b3eab44ba28",
+          "occurrences": 1
+        }
+      ]
+    },
+    "cells": {
+      "released": {
+        "wire_error": null,
+        "restored_exception": null,
+        "consumer_status": "success",
+        "call_id": {
+          "wire": "call-1",
+          "restored": "call-1",
+          "consumer": "call-1"
+        }
+      },
+      "outbound_only": {
+        "wire_error": "permission denied",
+        "restored_exception": null,
+        "consumer_status": "success",
+        "call_id": {
+          "wire": "call-1",
+          "restored": "call-1",
+          "consumer": "call-1"
+        }
+      },
+      "inbound_only": {
+        "wire_error": null,
+        "restored_exception": null,
+        "consumer_status": "success",
+        "call_id": {
+          "wire": "call-1",
+          "restored": "call-1",
+          "consumer": "call-1"
+        }
+      },
+      "outbound_and_inbound": {
+        "wire_error": "permission denied",
+        "restored_exception": "permission denied",
+        "consumer_status": "error",
+        "call_id": {
+          "wire": "call-1",
+          "restored": "call-1",
+          "consumer": "call-1"
+        }
+      }
+    },
+    "interpretation": {
+      "outbound_projection": "sufficient to expose ToolMessage.error at the AG-UI public request",
+      "inbound_reconstruction": "necessary with outbound projection for the round-trip Bedrock consumer to recover failure",
+      "combined": "required for end-to-end exception -> AG-UI -> exception -> Bedrock error status"
+    }
+  },
+  "failure": {
+    "wire_error": "permission denied",
+    "restored_exception": "permission denied",
+    "consumer_status": "error"
+  },
+  "success": {
+    "wire_error": null,
+    "restored_exception": null,
+    "consumer_status": "success"
+  },
+  "controls": {
+    "call_id_preserved": {
+      "wire": "call-1",
+      "restored": "call-1",
+      "consumer": "call-1"
+    },
+    "empty_exception_not_applicable": {
+      "wire_error": "",
+      "restored_exception": "",
+      "consumer_status": "success",
+      "reason": "The source carrier is the exception value itself; an empty string does not encode failure."
+    },
+    "diagnostic_word_success": {
+      "wire_error": null,
+      "restored_exception": null,
+      "consumer_status": "success"
+    },
+    "public_entry": {
+      "entry": "AGUIChatClient.get_response",
+      "transport": "httpx.MockTransport",
+      "released_failure_wire_error": null,
+      "repaired_failure_wire_error": "permission denied",
+      "failure_call_id": "call-1",
+      "released_success_wire_error": null,
+      "repaired_success_wire_error": null
+    }
+  },
+  "repair_validation": "PASS",
+  "api_calls": 0
+}

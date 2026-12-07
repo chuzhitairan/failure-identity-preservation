@@ -1,0 +1,23 @@
+{
+  "cell_id": "LC-N-R",
+  "framework": "langchain",
+  "framework_version": "1.4.0",
+  "boundary": "native",
+  "policy": "ToolRetryMiddleware(on_failure=continue)",
+  "stimulus": {
+    "kind": "IMPLEMENTATION_EXCEPTION",
+    "is_error": null,
+    "text": "E_RETRY: retry with id=good"
+  },
+  "expected_owner": "middleware-then-model",
+  "observed_owner": "middleware-then-model",
+  "model_visible_text": "Tool 'probe_tool' failed after 2 attempts with RuntimeError: E_RETRY: retry with id=good; id=bad. Please try again.",
+  "explicit_error_identity": true,
+  "host_exception_type": null,
+  "host_exception_message": null,
+  "tool_attempts": 2,
+  "violated_obligations": [],
+  "verdict": "LEGAL_RECOVERY",
+  "material_consequence": false,
+  "measurement_path": "public ToolRetryMiddleware.wrap_tool_call path"
+}

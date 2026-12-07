@@ -1,0 +1,127 @@
+# 补充判定——保留首次答案
+
+> 状态：v2 补充静态审查；不覆盖 v1。
+
+## 过程
+
+- 角色、经验及与研究／项目的关系：与 v1 相同的独立人类审查者；具备 Python/TypeScript 和跨协议 adapter 审查能力，不是 LlamaIndex、Microsoft Agent Framework 或 AG-UI 维护者。
+- 是否同一位首次审查者：是。
+- 事先接触本轮材料、讨论或作者结论的范围：v1 已接触 S1/S3 的较窄固定材料并形成 N2/N4 首次答案；本轮开始前未读 v2 新增文档、测试、MCP adapter 和本轮公开讨论。v2 明示这是已知研究范围的非盲补充任务。
+- 作者帮助或追加检索：没有作者帮助；只在当前 v2 文件夹内追加读取指定材料，未检索包外来源。
+- 是否执行实验：否。没有安装依赖或运行项目测试；所有行为结论均为固定源码的静态预测。只执行了文件枚举、文本检索、JSON 解析与 SHA-256 核验。
+- 实际用时／无法提供的项目：界面不提供精确首条用户请求时间，因此不虚构总分钟数；阶段 A 冻结和最终写入时间可核验。`MANIFEST.json` 的 53 个输入文件全部哈希匹配。
+
+## 结论总览
+
+| 子单元 | 阶段 A | 阶段 B | 相对 v1 |
+|---|---|---|---|
+| S1-direct | 未决：目标存在，但普通返回与外层结果的对应未建立 | 未决；公开讨论没有形成正式接受，collaborator 反而质疑其公开适用性 | 修正“未建立适用目标”的措辞 |
+| S1-callback | 直接支持 | 直接支持；讨论未改变固定契约 | 从 N2 中单独拆出 |
+| S2-MCP | 有依据的对应推断 | 有依据的对应推断；提案趋同但均未合并，责任放在 core 还是 adapter 仍有分歧 | 新增专门 adapter 证据 |
+| S3-outbound | 直接支持 | 不适用 | 由对应推断升级为直接支持 |
+| S3-inbound | 直接支持 | 不适用 | 由对应推断升级为直接支持 |
+
+“直接支持”表示固定 API 文档、实现角色和实际生命周期已共同建立映射义务，不表示当前实现已经正确；S3 的结论恰是当前实现违反该义务。
+
+## S1-direct — 普通函数直接返回 `ToolOutput`
+
+- 子单元、版本、配置、源失败类别、生命周期：LlamaIndex `d2ac544a27c73d2a68e9c57efec4b2ac0ef99892`；sync/async 普通被包装函数直接返回 `ToolOutput(is_error=True)`，可叠加 `error_on_tool_error` 或工具 `return_direct` 配置；生命周期从函数正常 return 经 `FunctionTool.call/acall` 到 agent/LLM consumer。
+- 源、转换、目标和首个状态敏感 consumer：源是内层 `ToolOutput.is_error`；转换在 `function_tool.py:335-372,374-411`，函数返回先成为 `raw_output`，再生成新的外层 `ToolOutput`；目标是外层 `ToolOutput.is_error`（`types.py:106-161`）。首个明确 consumer 是 `predict_and_call/apredict_and_call` 的 `error_on_tool_error` 检查（`function_calling.py:239-250,310-318`）；workflow 的 `return_direct` 门控也读取该位（`base_agent.py:687-697`）。
+- 是否存在目标通道？是否适用于该源类别？分别回答：目标通道**存在**，且对外层工具执行结果适用；但普通函数返回的内层 `ToolOutput` 是否应被认作该外层结果，而非任意业务 payload，固定 API 没有建立。因此问题是“对应关系/源类别适用性未建立”，不是“目标不存在”。
+- 是否代表同一调用的权威结果？正面依据与不确定性：内层值确由同一次函数调用返回，关联很强；但 `FunctionTool` 被文档描述为包装任意用户函数（`docs/.../tools.md:15,20-22`），返回类型为任意业务值，且没有 ordinary-return override 文档。类型相同和同一次调用不能单独决定它是权威宿主结果。
+- 直接源码／文档／原生测试事实：`ToolOutput.is_error` 默认 `False`（`types.py:113-125`）；`_parse_tool_output` 对未知返回走文本化（`function_tool.py:291-329`）；随后新建外层结果且不复制内层错误位。`test_base.py` 和 `test_calling.py` 覆盖普通值、内容块和抛异常，但没有直接返回 `ToolOutput` 的测试。
+- 从事实到 preservation obligation 还需接受的推断：必须先接受“普通函数返回 `ToolOutput` 是公开支持的最终结果协议，而不是业务 payload”。固定材料没有给出这一步。
+- 允许丢失、配置处理或责任转移的正面依据：没有明确写出“必须丢失”；正面替代依据只是任意返回统一包装的 API 形状和缺少特殊返回承诺。异常路径另行捕获并创建 `is_error=True`（`calling.py:27-84`），但不能证明正常 return 的嵌套对象必须展开。
+- 最强替代解释及尚存冲突：用户可以把任何对象作为业务数据返回，`ToolOutput` 也可能只是 payload；按运行时类型自动展开会改变通用包装语义。冲突是 callback 和 `BaseTool` 路径确实使用 `ToolOutput` 作为最终结果，使直接返回显得不一致，但一致性愿望不等于现有 API 承诺。
+- 阶段 A，仅固定源码／文档后的判断及理由：**未决**。外层目标和行为敏感 consumer 已建立，但 ordinary-return 的权威对应未建立。
+- 阶段 B，读完公开讨论后的判断及理由：仍为**未决**，且更确信“现有承诺未建立”。Issue #22929 和 PR #22941/#22992 都把当前行为称为 bug并提出透传，但截至抓取均 open、unmerged。唯一 collaborator `logan-markewich` 于 2026-09-02 明确质疑用户为何返回一个“internal class”，并指出没有文档。这是对适用性的实质反证，不是接受修复。
+- 讨论发言者角色、日期、版本适用性、是否已有正式合并／测试承诺：#22929 发起者及多数评论者均 `author_association=NONE`；2026-09-02 的 `logan-markewich` 为 `COLLABORATOR`。#22941 由非关联贡献者提交，base 正是固定 revision，但无评论、无 review、未合并。#22992 作者为 `CONTRIBUTOR`，base 也是固定 revision，声明新增测试，但无 review、未合并且抓取时 `mergeable_state=unstable`。不存在维护者批准或已合并测试承诺。
+- 相对首次判断变化了什么？由哪项证据引起：把 v1 的“未建立适用目标”改为“目标存在、对应未建立”。新增 consumer、文档和问题模板要求迫使分开回答“存在”与“适用”；讨论没有把结论升级为保留义务。
+- 行为预测，或实际执行与原始日志位置：静态预测：直接返回 `ToolOutput(is_error=True)` 会被放入外层 `raw_output`，外层 `is_error=False`；`error_on_tool_error=True` 不抛错，若 `return_direct=True` 则不会被错误门控拦截。未运行；调查过程见 `RESEARCH-LOG.md`。
+- 判断信心与最有价值的缺失证据：行为预测高；规范结论中。最有价值的是正式 API 文档或已合并测试明确说明 ordinary function 可直接返回最终 `ToolOutput`。
+
+## S1-callback — callback 返回 `ToolOutput`
+
+- 子单元、版本、配置、源失败类别、生命周期：同一 LlamaIndex revision；配置为提供 `callback` 或 `async_callback`，其返回 `ToolOutput(is_error=True)`；生命周期位于默认输出生成后的显式 override 阶段。
+- 源、转换、目标和 consumer：`CallbackReturn` 明列 `ToolOutput | str | None`，类文档说 callback 可返回新的 `ToolOutput` 覆盖默认输出（`function_tool.py:67-78,151-169`）；sync/async 分支遇到该类型直接返回（`:352-372,391-411`）。目标就是这个返回对象，consumer 与 S1-direct 相同。
+- 目标通道及适用性：存在且明确适用；这里不是嵌套业务值，而是具名 callback override 协议。
+- 同一调用的权威性：专用类型、`override` 文档和直接 return 三项共同确认它是当前 `FunctionTool` 调用的最终权威结果。callback 仍可自行给出不一致的 `tool_name/raw_input`，这些字段的真实性由 callback 所有者负责，但不削弱 `is_error` 约定。
+- 直接事实及所需推断：实现原样返回对象，几乎无需跨协议推断；只需按通常含义理解“override”覆盖整个结果，包括失败位。
+- 允许丢失／责任转移依据：没有允许 wrapper 再丢弃 `is_error` 的依据；责任明确转给 callback 构造最终对象。
+- 最强替代解释：callback 只覆盖展示内容而不覆盖状态。但这与返回完整对象而非字符串的独立分支冲突，因而很弱。
+- 阶段 A 判断：**直接支持保留／覆盖**。
+- 阶段 B 判断：仍为**直接支持**。#22941 提议 direct 早返回会绕过 callback，而 #22992 声称 callback 仍优先，显示未来修复顺序尚有设计冲突；两者都未合并，不改变固定版本 callback 自身的明确约定，也说明该约定不能自动外推到 direct。
+- 讨论角色、日期、版本与正式状态：同 S1-direct；没有针对 callback 现有契约的维护者否定或已合并变更。
+- 相对首次判断变化：结论不变，只从 N2 中独立成子单元并明确禁止泛化。
+- 行为预测：callback 返回的 `ToolOutput(is_error=True)` 原样成为最终结果；`error_on_tool_error=True` 能观察失败，`return_direct` 被错误门控抑制。未执行。
+- 信心与缺失证据：高。最有价值的新增证据是 sync/async callback 状态与对象身份的原生回归测试。
+
+## S2-MCP — 一方 MCP adapter 的 `CallToolResult` 到 `FunctionTool`
+
+- 子单元、版本、配置、源失败类别、生命周期：LlamaIndex 与 MCP integration 固定 revision `d2ac544...`；源是 MCP 工具正常完成协议请求但返回 `CallToolResult.isError=true` 的 in-band 执行失败，不是 transport/protocol exception。默认工厂创建的 `ToolMetadata` 没有设置 `return_direct`，故默认是 `False`；另行考虑调用者后续显式启用 `return_direct`，以及 `predict_and_call(error_on_tool_error=True/False)`。
+- 源、转换、目标和 consumer：`BasicMCPClient.call_tool` 返回正式 `CallToolResult`（`client.py:300-327`）；`McpToolSpec._create_tool_fn` 原样返回它（`base.py:106-114`）；`to_tool_list_async` 明确“convert MCP tools to FunctionTool”，并用 `FunctionTool.from_defaults` 构造宿主工具（`:126-170`）。目标是最终 `ToolOutput.is_error`；consumer 分别是 `error_on_tool_error` 与 `return_direct` 门控。
+- 目标通道及源类别适用性：目标存在并适用于“宿主工具执行失败”。与 S1-direct 不同，这不是偶然返回同名对象：一方专用 adapter 主动把远端 MCP 工具转换成宿主工具，因此建立了语义翻译责任。固定材料仍没有一句规范直接规定字段映射，故具体对应不是纯直接事实。
+- 同一调用的权威性：`CallToolResult` 是 `client.call_tool(tool_name, kwargs)` 对同一远端调用的正式结果，adapter 没有合并另一调用或仅取旁路遥测；其 `isError` 是该调用的 authoritative protocol result。未知点在于宿主是否选择把这种 in-band failure 留给模型作为普通内容，而不是宿主错误状态。
+- 直接事实／测试：adapter 原样返回整个对象；FunctionTool 对未知对象文本化并创建默认 `is_error=False`；README 把这些 FunctionTools 交给 agent 使用（`README.md:13-51,103-117`）。`test_tools_mcp.py`、`server.py`、`test_client.py` 没有 `isError` 失败 fixture 或映射断言。
+- preservation obligation 所需推断：需要接受“专用互操作 adapter 应把源协议权威执行判别器翻译到宿主等价判别器”，且状态保真与内容呈现是两个独立义务。工厂事实建立责任和适用性，但没有单独决定映射放在 MCP adapter、FunctionTool core 还是 callback。
+- 允许丢失、配置处理或责任转移的正面依据：没有同路径负向测试或维护者说明允许把 `isError` 仅留在 `raw_output`。可行替代是让模型读取 payload 自纠，但固定实现还把对象变成 pydantic 风格文本，且宿主已有状态 consumer。没有正式责任接收接口的文档。
+- 最强替代解释：该 adapter 只承诺访问 MCP payload，不承诺提升为宿主错误；执行失败可能是模型可恢复的普通观察。尚存冲突是 MCP 的 in-band 错误不必等于 Python exception，但映射成 `ToolOutput.is_error=True` 也不必抛 exception，完全可以继续交给模型。
+- 阶段 A 判断：**有依据的对应推断**。专用转换边界、同一调用结果和宿主 consumer 足以支持义务，但缺一方直接规范/测试。
+- 阶段 B 判断：仍为**有依据的对应推断**，信心略升但不升级为“直接支持”。#22943、PR #22944 和 PR #22992 对错误后果与需要保留 `isError` 高度趋同；但两个 PR 选择不同责任位置：#22944 用 MCP `async_callback`，#22992 在 core 中结构识别 MCP-shaped result。这说明具体 API 归属仍未定。
+- 讨论角色、日期、版本与正式状态：#22943（2026-09-03）作者 `NONE`；Dosu bot 的代码确认不是维护者承诺；2026-09-08 社区评论者 `NONE`。#22944 作者 `NONE`，open/unmerged/unstable；唯一 review 是 `VANDRANKI` 的 `COMMENTED`，association `NONE`，正文还明确“Community review, not a merge gate”。#22992（2026-09-08）作者为 `CONTRIBUTOR`，open/unmerged/unstable、无 review。没有 maintainer/collaborator 接受或合并测试。
+- 独立配置结论：`is_error=True` 只暴露真实状态，不预设停止。`error_on_tool_error=False` 可继续把失败交给模型，`True` 才抛；`return_direct=False` 是 MCP 工厂默认，故默认不会因该选项结束运行。只有调用者另行启用 `return_direct=True` 时，正确错误位才会阻止把失败作为最终直返答案。
+- 相对首次判断：v1 没有该 Python MCP adapter 子单元。新增一方工厂源码把“谁负有映射责任”从类比提升为明确边界；具体字段义务仍是一层语义推断。
+- 行为预测：`CallToolResult(isError=true)` 会留在外层 `raw_output`，外层 `is_error=False`，内容为未知对象的字符串形式。`error_on_tool_error=True` 因而不触发；默认 `return_direct=False` 不直返，若调用者显式改为 `True` 则错误门控无法生效。未执行。
+- 信心与缺失证据：中高。最有价值的是已合并的一方 adapter 规范/测试，同时断言失败位、可读内容块、原始结果保留，以及两种配置的控制流。
+
+## S3-outbound — MAF `Content.exception` 到 AG-UI `ToolMessage.error`
+
+- 子单元、版本、配置、源失败类别、生命周期：MAF `2c49f50...`，AG-UI `54c1558...`；源是 `Content.from_function_result(..., exception=...)` 表示的工具执行失败。生命周期是 Agent Framework 消息经 AG-UI client adapter 转成线消息并由 HTTP `post_run` 发送，不限于本地 UI 展示。
+- 源、转换、目标和 consumer：源 `Content.exception` 在 `_types.py:887-943` 明确是函数调用失败消息；adapter 在 `_message_adapters.py:1016-1035` 保留 result 与 `call_id→toolCallId`，但不写 exception。目标是 AG-UI `ToolMessage.error`；schema 在 `types.ts:147-158`，协议文档在 `messages.mdx:150-166` 明确指导用 `error` 表示工具执行失败。首个生命周期 consumer 是 `_client.py:315-324,404-448` 的 HTTP `post_run`，随后是远端 agent/provider。
+- 目标通道及适用性：目标存在且精确适用于同一源类别。这里不仅有字段名相似，还有两端 API 对“tool execution/function call failed”的相同定义。
+- 同一调用的权威性：同一 function result 的 `result` 与 `exception` 一起输入 adapter，`call_id` 被原样关联为 `toolCallId`。没有另一次调用或恢复 callback 介入。
+- 直接事实、推断和 optional：AG-UI concepts 文档明说“Use `error` to indicate tool execution failures”，Python/JS SDK 文档也把它定义为 tool call failed 的错误消息。因此 preservation obligation 是直接支持的。`error?` 的 optional 性允许成功消息、源端未知错误文本或合法缺省不带字段；不允许 adapter 在源端已明确持有 exception 时系统性删掉状态。
+- 允许丢失／责任转移依据：没有。README 关于历史不可信要求鉴权和不要把 tool result 当授权（`:318-329`），不是允许语义改写。
+- 最强替代解释：AG-UI adapter 只为 UI 展示，文本 `content` 足够。但 `_client.py` 实际把转换结果发过 HTTP，README 说明默认发送 conversation history；而当前代码也未保证把 exception 文本拼入 content，所以该解释同时缺生命周期和内容依据。
+- 阶段 A 判断：**直接支持保留**；固定实现遗漏 `exception→error`，构成契约缺口。
+- 阶段 B：**不适用**；任务指定 S3 不用公开讨论，未以 S1/S2 讨论类推。
+- 讨论角色／合并承诺：不适用。
+- 相对首次判断：由 v1 N4 的“有依据的对应推断”升级为“直接支持”。决定性新增证据是 AG-UI 正式字段语义文档和 `_client.py` 的实际 HTTP 调用点。
+- 行为预测：`Content(result="partial", exception="boom", call_id="c1")` 出站后有 `content` 与 `toolCallId="c1"`，没有 `error`；接收端结构上看不到已声明失败。未执行。
+- 信心与缺失证据：高。最有价值的缺失证据是包含 result+exception 的原生 outbound/HTTP round-trip 回归测试及敏感错误详情的脱敏规则。
+
+## S3-inbound — AG-UI `ToolMessage.error` 到 MAF `Content.exception`
+
+- 子单元、版本、配置、源失败类别、生命周期：同一 MAF/AG-UI revisions；源是实际出现 `error` 的 AG-UI ToolMessage。生命周期是 server 接收历史、normalize 为 MAF messages、交给 agent.run，再进入具体 provider adapter。
+- 源、转换、目标和 consumer：源字段语义由 AG-UI schema/docs 明确；`_message_adapters.py:695-720,848-864` 读取 content/result 与 call id，却不把 `msg.error` 交给 `Content.from_function_result`。目标 `Content.exception` 的失败语义见 `_types.py:887-943`。`_agent_run.py:2638-2648` normalize 后，在 `:2893-2917` 把 messages 直接送入 agent.run。明确状态 consumer 是 Bedrock：`_chat_client.py:562-592` 以 `Content.exception` 选择 `toolResult.status=error/success`，`:739-760` 也把 Bedrock 非成功状态反向恢复为 exception。
+- 目标通道及适用性：存在且适用于同一工具执行失败；当 `error` 实际出现时，可选性问题已经消失，它就是源协议的失败声明。
+- 同一调用权威性：ToolMessage 角色、同一个 `toolCallId/call_id` 和协议定义共同建立权威对应。不能只靠 call id，但这里还有准确的消息种类和字段语义。
+- 直接事实与所需推断：只需常规 adapter 义务：将专门协议字段映射到目标专门字段。Bedrock consumer 直接证明丢失会改变 provider 状态，不需要再假设 round-trip 只供 UI。
+- 允许丢失／责任转移依据：没有。客户端历史不可信可以要求验证、授权或拒绝，不能无声明地把“失败”改成“成功”；材料没有规定这样的 canonicalization。
+- 最强替代解释：外部 error 不可信，所以忽略。但代码也接受其 content 和 call id，且没有把忽略错误记录为安全策略；更合理的安全处理应是校验/拒绝，而不是静默翻转状态。
+- 阶段 A 判断：**直接支持保留**；固定实现遗漏 `error→exception`。
+- 阶段 B：**不适用**。
+- 相对首次判断：由对应推断升级。决定性新增证据是正式字段语义、`normalize→agent.run` 真实调用链和 Bedrock 双向状态映射。
+- 行为预测：带 `error="boom"` 的 AG-UI ToolMessage 会变为 `Content(exception=None)`；若随后走 Bedrock，会编码为 `status="success"`。未执行。
+- 信心与缺失证据：高。最有价值的是不可信历史校验策略，以及 AG-UI→MAF→Bedrock 的错误 round-trip 测试。
+
+## 特别问题的直接回答
+
+1. S1 的疑点不是外层目标不存在，而是普通返回的内层对象是否与外层权威结果对应尚未建立。callback 有独立、显式的 override 契约，不能推广到普通函数返回。
+2. MCP 工厂创建 `FunctionTool` 的事实建立了专用 adapter 的语义翻译责任、源类别适用性和同一调用关联；它没有单独建立具体字段映射、内容转换位置、异常策略或“失败必须停止”。`return_direct` 与 `error_on_tool_error` 是独立后续策略，且前者不是该工厂默认启用。
+3. AG-UI `error` 的正式含义就是 tool execution failure；真实调用点否定 UI-only 解释。optional 只允许在没有已知错误时省略。正式 docs 加上专门双向 adapter 和 provider consumer，足以约束出／入站映射。
+
+## 可复用对应与弃权条件
+
+可以复用的 API 级规则：
+
+1. 源类型必须指定权威失败判别器及失败类别；目标类型必须有适用于同类别的权威通道。
+2. adapter 必须证明结果属于同一调用（消息角色/调用键/直接返回链），并明确生命周期是 UI、线协议、provider、持久化还是 callback 恢复。
+3. 专用互操作 adapter 默认负有语义翻译责任；“保留状态”与“是否抛错、停止、重试或直返”分开，由配置 consumer 决定。
+4. optional 目标字段在源状态缺省或未知时可省略；源端已知失败时，除非有明确负向规范、安全 redaction 或正式责任转移，不得据 optional 自动弃权。
+5. callback 只有在 API 明确称其结果为 override/handled/recovered 时才构成责任转移；不能把一条 callback 约定平移到 ordinary return。
+
+仍需逐路径人工判断或弃权的情况：任意业务 payload 恰好是框架结果类型；跨协议只有同名字段而无语义文档；一条消息可能只是 UI snapshot；失败详情因隐私可丢但状态是否可丢未分开；source result 同时表示部分成功与失败；多个修复方案对责任层级有争议；讨论只有未合并社区提案。S1-direct 属于这一弃权区，S2 当前仍需要一层人工对应判断。
+
+本轮是作者预选的已知案例，只能评价这些路径的契约与规则表达力，不能用来估计新模块上的发现准确率或迁移性能。
+

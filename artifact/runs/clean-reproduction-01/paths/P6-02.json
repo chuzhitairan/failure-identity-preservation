@@ -1,0 +1,25 @@
+{
+  "path_id": "P6-02",
+  "framework": "crewai",
+  "version": "1.15.20",
+  "source_failure": {
+    "message": "permission denied",
+    "reason": "tool_reported",
+    "code": "permission_denied",
+    "retryable": false,
+    "details": {}
+  },
+  "detected_failure": {
+    "message": "permission denied",
+    "reason": "tool_reported",
+    "code": "permission_denied",
+    "retryable": false,
+    "details": {}
+  },
+  "policy_recorded": true,
+  "result_as_answer_allowed": false,
+  "success_control": {
+    "detected_failure": false
+  },
+  "verdict": "LEGAL_PRESERVATION"
+}

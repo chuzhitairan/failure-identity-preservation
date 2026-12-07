@@ -1,0 +1,274 @@
+=== RUN   TestSystematicFailureSequences
+=== RUN   TestSystematicFailureSequences/maf-go-F-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-F-limit-0 sequence=F threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-F-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-F-limit-1 sequence=F threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-F-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-F-limit-3 sequence=F threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-S-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-S-limit-0 sequence=S threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-S-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-S-limit-1 sequence=S threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-S-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-S-limit-3 sequence=S threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FF-limit-0 sequence=FF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FF-limit-1 sequence=FF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FF-limit-3 sequence=FF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FS-limit-0 sequence=FS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FS-limit-1 sequence=FS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FS-limit-3 sequence=FS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SF-limit-0 sequence=SF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SF-limit-1 sequence=SF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SF-limit-3 sequence=SF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SS-limit-0 sequence=SS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SS-limit-1 sequence=SS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SS-limit-3 sequence=SS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFF-limit-0 sequence=FFF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFF-limit-1 sequence=FFF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFF-limit-3 sequence=FFF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFS-limit-0 sequence=FFS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFS-limit-1 sequence=FFS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFS-limit-3 sequence=FFS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSF-limit-0 sequence=FSF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSF-limit-1 sequence=FSF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSF-limit-3 sequence=FSF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSS-limit-0 sequence=FSS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSS-limit-1 sequence=FSS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSS-limit-3 sequence=FSS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFF-limit-0 sequence=SFF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFF-limit-1 sequence=SFF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFF-limit-3 sequence=SFF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFS-limit-0 sequence=SFS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFS-limit-1 sequence=SFS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFS-limit-3 sequence=SFS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSF-limit-0 sequence=SSF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSF-limit-1 sequence=SSF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSF-limit-3 sequence=SSF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSS-limit-0 sequence=SSS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSS-limit-1 sequence=SSS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSS-limit-3 sequence=SSS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFFF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFFF-limit-0 sequence=FFFF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFFF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFFF-limit-1 sequence=FFFF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFFF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFFF-limit-3 sequence=FFFF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFFS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFFS-limit-0 sequence=FFFS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFFS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFFS-limit-1 sequence=FFFS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFFS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFFS-limit-3 sequence=FFFS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFSF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFSF-limit-0 sequence=FFSF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFSF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFSF-limit-1 sequence=FFSF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFSF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFSF-limit-3 sequence=FFSF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFSS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFSS-limit-0 sequence=FFSS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFSS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFSS-limit-1 sequence=FFSS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FFSS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FFSS-limit-3 sequence=FFSS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSFF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSFF-limit-0 sequence=FSFF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSFF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSFF-limit-1 sequence=FSFF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSFF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSFF-limit-3 sequence=FSFF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSFS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSFS-limit-0 sequence=FSFS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSFS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSFS-limit-1 sequence=FSFS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSFS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSFS-limit-3 sequence=FSFS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSSF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSSF-limit-0 sequence=FSSF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSSF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSSF-limit-1 sequence=FSSF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSSF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSSF-limit-3 sequence=FSSF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSSS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSSS-limit-0 sequence=FSSS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSSS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSSS-limit-1 sequence=FSSS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-FSSS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-FSSS-limit-3 sequence=FSSS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFFF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFFF-limit-0 sequence=SFFF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFFF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFFF-limit-1 sequence=SFFF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFFF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFFF-limit-3 sequence=SFFF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFFS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFFS-limit-0 sequence=SFFS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFFS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFFS-limit-1 sequence=SFFS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFFS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFFS-limit-3 sequence=SFFS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFSF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFSF-limit-0 sequence=SFSF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFSF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFSF-limit-1 sequence=SFSF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFSF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFSF-limit-3 sequence=SFSF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFSS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFSS-limit-0 sequence=SFSS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFSS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFSS-limit-1 sequence=SFSS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SFSS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SFSS-limit-3 sequence=SFSS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSFF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSFF-limit-0 sequence=SSFF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSFF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSFF-limit-1 sequence=SSFF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSFF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSFF-limit-3 sequence=SSFF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSFS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSFS-limit-0 sequence=SSFS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSFS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSFS-limit-1 sequence=SSFS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSFS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSFS-limit-3 sequence=SSFS threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSSF-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSSF-limit-0 sequence=SSSF threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSSF-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSSF-limit-1 sequence=SSSF threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSSF-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSSF-limit-3 sequence=SSSF threshold=3 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSSS-limit-0
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSSS-limit-0 sequence=SSSS threshold=0 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSSS-limit-1
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSSS-limit-1 sequence=SSSS threshold=1 intervened=false observed_stop=0 final=true
+=== RUN   TestSystematicFailureSequences/maf-go-SSSS-limit-3
+    research_systematic_validation_test.go:128: MATRIX_RESULT cell=maf-go-SSSS-limit-3 sequence=SSSS threshold=3 intervened=false observed_stop=0 final=true
+--- PASS: TestSystematicFailureSequences (0.15s)
+    --- PASS: TestSystematicFailureSequences/maf-go-F-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-F-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-F-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-S-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-S-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-S-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFFF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFFF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFFF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFFS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFFS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFFS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFSF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFSF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFSF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFSS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFSS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FFSS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSFF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSFF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSFF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSFS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSFS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSFS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSSF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSSF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSSF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSSS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSSS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-FSSS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFFF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFFF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFFF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFFS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFFS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFFS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFSF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFSF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFSF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFSS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFSS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SFSS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSFF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSFF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSFF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSFS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSFS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSFS-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSSF-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSSF-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSSF-limit-3 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSSS-limit-0 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSSS-limit-1 (0.00s)
+    --- PASS: TestSystematicFailureSequences/maf-go-SSSS-limit-3 (0.00s)
+PASS
+ok  	github.com/microsoft/agent-framework-go/agent/harness/toolautocall	1.421s

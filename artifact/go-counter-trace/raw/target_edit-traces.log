@@ -1,0 +1,274 @@
+=== RUN   TestNativeConsecutiveErrorCounterTraces
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-F-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-F-limit-0 seq=F limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-F-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-F-limit-1 seq=F limit=1 stop=0 final=true counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-F-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-F-limit-3 seq=F limit=3 stop=0 final=true counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-S-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-S-limit-0 seq=S limit=0 stop=0 final=true counters=[0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-S-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-S-limit-1 seq=S limit=1 stop=0 final=true counters=[0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-S-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-S-limit-3 seq=S limit=3 stop=0 final=true counters=[0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FF-limit-0 seq=FF limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FF-limit-1 seq=FF limit=1 stop=2 final=false counters=[1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FF-limit-3 seq=FF limit=3 stop=0 final=true counters=[1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FS-limit-0 seq=FS limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FS-limit-1 seq=FS limit=1 stop=0 final=true counters=[1 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FS-limit-3 seq=FS limit=3 stop=0 final=true counters=[1 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SF-limit-0 seq=SF limit=0 stop=2 final=false counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SF-limit-1 seq=SF limit=1 stop=0 final=true counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SF-limit-3 seq=SF limit=3 stop=0 final=true counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SS-limit-0 seq=SS limit=0 stop=0 final=true counters=[0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SS-limit-1 seq=SS limit=1 stop=0 final=true counters=[0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SS-limit-3 seq=SS limit=3 stop=0 final=true counters=[0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFF-limit-0 seq=FFF limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFF-limit-1 seq=FFF limit=1 stop=2 final=false counters=[1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFF-limit-3 seq=FFF limit=3 stop=0 final=true counters=[1 2 3]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFS-limit-0 seq=FFS limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFS-limit-1 seq=FFS limit=1 stop=2 final=false counters=[1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFS-limit-3 seq=FFS limit=3 stop=0 final=true counters=[1 2 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSF-limit-0 seq=FSF limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSF-limit-1 seq=FSF limit=1 stop=0 final=true counters=[1 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSF-limit-3 seq=FSF limit=3 stop=0 final=true counters=[1 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSS-limit-0 seq=FSS limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSS-limit-1 seq=FSS limit=1 stop=0 final=true counters=[1 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSS-limit-3 seq=FSS limit=3 stop=0 final=true counters=[1 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFF-limit-0 seq=SFF limit=0 stop=2 final=false counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFF-limit-1 seq=SFF limit=1 stop=3 final=false counters=[0 1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFF-limit-3 seq=SFF limit=3 stop=0 final=true counters=[0 1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFS-limit-0 seq=SFS limit=0 stop=2 final=false counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFS-limit-1 seq=SFS limit=1 stop=0 final=true counters=[0 1 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFS-limit-3 seq=SFS limit=3 stop=0 final=true counters=[0 1 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSF-limit-0 seq=SSF limit=0 stop=3 final=false counters=[0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSF-limit-1 seq=SSF limit=1 stop=0 final=true counters=[0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSF-limit-3 seq=SSF limit=3 stop=0 final=true counters=[0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSS-limit-0 seq=SSS limit=0 stop=0 final=true counters=[0 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSS-limit-1 seq=SSS limit=1 stop=0 final=true counters=[0 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSS-limit-3 seq=SSS limit=3 stop=0 final=true counters=[0 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFFF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFFF-limit-0 seq=FFFF limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFFF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFFF-limit-1 seq=FFFF limit=1 stop=2 final=false counters=[1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFFF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFFF-limit-3 seq=FFFF limit=3 stop=4 final=false counters=[1 2 3 4]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFFS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFFS-limit-0 seq=FFFS limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFFS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFFS-limit-1 seq=FFFS limit=1 stop=2 final=false counters=[1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFFS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFFS-limit-3 seq=FFFS limit=3 stop=0 final=true counters=[1 2 3 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFSF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFSF-limit-0 seq=FFSF limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFSF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFSF-limit-1 seq=FFSF limit=1 stop=2 final=false counters=[1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFSF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFSF-limit-3 seq=FFSF limit=3 stop=0 final=true counters=[1 2 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFSS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFSS-limit-0 seq=FFSS limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFSS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFSS-limit-1 seq=FFSS limit=1 stop=2 final=false counters=[1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FFSS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FFSS-limit-3 seq=FFSS limit=3 stop=0 final=true counters=[1 2 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSFF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSFF-limit-0 seq=FSFF limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSFF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSFF-limit-1 seq=FSFF limit=1 stop=4 final=false counters=[1 0 1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSFF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSFF-limit-3 seq=FSFF limit=3 stop=0 final=true counters=[1 0 1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSFS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSFS-limit-0 seq=FSFS limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSFS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSFS-limit-1 seq=FSFS limit=1 stop=0 final=true counters=[1 0 1 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSFS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSFS-limit-3 seq=FSFS limit=3 stop=0 final=true counters=[1 0 1 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSSF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSSF-limit-0 seq=FSSF limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSSF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSSF-limit-1 seq=FSSF limit=1 stop=0 final=true counters=[1 0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSSF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSSF-limit-3 seq=FSSF limit=3 stop=0 final=true counters=[1 0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSSS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSSS-limit-0 seq=FSSS limit=0 stop=1 final=false counters=[1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSSS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSSS-limit-1 seq=FSSS limit=1 stop=0 final=true counters=[1 0 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-FSSS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-FSSS-limit-3 seq=FSSS limit=3 stop=0 final=true counters=[1 0 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFFF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFFF-limit-0 seq=SFFF limit=0 stop=2 final=false counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFFF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFFF-limit-1 seq=SFFF limit=1 stop=3 final=false counters=[0 1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFFF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFFF-limit-3 seq=SFFF limit=3 stop=0 final=true counters=[0 1 2 3]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFFS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFFS-limit-0 seq=SFFS limit=0 stop=2 final=false counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFFS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFFS-limit-1 seq=SFFS limit=1 stop=3 final=false counters=[0 1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFFS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFFS-limit-3 seq=SFFS limit=3 stop=0 final=true counters=[0 1 2 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFSF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFSF-limit-0 seq=SFSF limit=0 stop=2 final=false counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFSF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFSF-limit-1 seq=SFSF limit=1 stop=0 final=true counters=[0 1 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFSF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFSF-limit-3 seq=SFSF limit=3 stop=0 final=true counters=[0 1 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFSS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFSS-limit-0 seq=SFSS limit=0 stop=2 final=false counters=[0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFSS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFSS-limit-1 seq=SFSS limit=1 stop=0 final=true counters=[0 1 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SFSS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SFSS-limit-3 seq=SFSS limit=3 stop=0 final=true counters=[0 1 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSFF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSFF-limit-0 seq=SSFF limit=0 stop=3 final=false counters=[0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSFF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSFF-limit-1 seq=SSFF limit=1 stop=4 final=false counters=[0 0 1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSFF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSFF-limit-3 seq=SSFF limit=3 stop=0 final=true counters=[0 0 1 2]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSFS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSFS-limit-0 seq=SSFS limit=0 stop=3 final=false counters=[0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSFS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSFS-limit-1 seq=SSFS limit=1 stop=0 final=true counters=[0 0 1 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSFS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSFS-limit-3 seq=SSFS limit=3 stop=0 final=true counters=[0 0 1 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSSF-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSSF-limit-0 seq=SSSF limit=0 stop=4 final=false counters=[0 0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSSF-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSSF-limit-1 seq=SSSF limit=1 stop=0 final=true counters=[0 0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSSF-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSSF-limit-3 seq=SSSF limit=3 stop=0 final=true counters=[0 0 0 1]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSSS-limit-0
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSSS-limit-0 seq=SSSS limit=0 stop=0 final=true counters=[0 0 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSSS-limit-1
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSSS-limit-1 seq=SSSS limit=1 stop=0 final=true counters=[0 0 0 0]
+=== RUN   TestNativeConsecutiveErrorCounterTraces/maf-go-SSSS-limit-3
+    counter_trace_test.go:205: COUNTER_TRACE variant=target_edit cell=maf-go-SSSS-limit-3 seq=SSSS limit=3 stop=0 final=true counters=[0 0 0 0]
+--- PASS: TestNativeConsecutiveErrorCounterTraces (0.14s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-F-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-F-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-F-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-S-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-S-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-S-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFFF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFFF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFFF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFFS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFFS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFFS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFSF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFSF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFSF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFSS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFSS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FFSS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSFF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSFF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSFF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSFS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSFS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSFS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSSF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSSF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSSF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSSS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSSS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-FSSS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFFF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFFF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFFF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFFS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFFS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFFS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFSF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFSF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFSF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFSS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFSS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SFSS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSFF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSFF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSFF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSFS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSFS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSFS-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSSF-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSSF-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSSF-limit-3 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSSS-limit-0 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSSS-limit-1 (0.00s)
+    --- PASS: TestNativeConsecutiveErrorCounterTraces/maf-go-SSSS-limit-3 (0.00s)
+PASS
+ok  	github.com/microsoft/agent-framework-go/agent/harness/toolautocall	1.518s

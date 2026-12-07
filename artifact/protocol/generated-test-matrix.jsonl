@@ -1,0 +1,83 @@
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "observed_failure", "expected_consumer_class": "SUCCESS", "expected_target_class": "SUCCESS_DEFAULT", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "preserved_failure", "expected_consumer_class": "FAILURE", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "ordinary_success", "expected_consumer_class": "SUCCESS", "expected_target_class": "SUCCESS", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "repaired_failure", "expected_consumer_class": "FAILURE", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "explicit-false-and-omitted", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "empty-failure", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "success-error-words", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "stream-and-nonstream", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "sync-and-async", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "failure-success-failure", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "call-id-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "diagnostic-text-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "public-entry", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C1", "cohort": "ORIGINAL", "condition": "thresholds-0-1-3", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "observed_failure", "expected_consumer_class": "CONTINUES", "expected_target_class": "SUCCESS_DEFAULT", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "preserved_failure", "expected_consumer_class": "STOPS", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "ordinary_success", "expected_consumer_class": "CONTINUES", "expected_target_class": "SUCCESS", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "repaired_failure", "expected_consumer_class": "STOPS", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "explicit-false-and-omitted", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "empty-failure", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "success-error-words", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "stream-and-nonstream", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "sync-and-async", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "failure-success-failure", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "call-id-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "diagnostic-text-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "public-entry", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C2", "cohort": "ORIGINAL", "condition": "thresholds-0-1-3", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "observed_failure", "expected_consumer_class": "SUCCESS", "expected_target_class": "SUCCESS_DEFAULT", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "preserved_failure", "expected_consumer_class": "FAILURE", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "ordinary_success", "expected_consumer_class": "SUCCESS", "expected_target_class": "SUCCESS", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "repaired_failure", "expected_consumer_class": "FAILURE", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "explicit-false-and-omitted", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "empty-failure", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "success-error-words", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "stream-and-nonstream", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "sync-and-async", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "failure-success-failure", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "call-id-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "diagnostic-text-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "public-entry", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C3", "cohort": "ORIGINAL", "condition": "thresholds-0-1-3", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "observed_failure", "expected_consumer_class": "STOP_EVENT_AND_NO_EXCEPTION", "expected_target_class": "SUCCESS_DEFAULT", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "preserved_failure", "expected_consumer_class": "AGENT_INPUT_AND_EXCEPTION", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "ordinary_success", "expected_consumer_class": "STOP_EVENT_AND_NO_EXCEPTION", "expected_target_class": "SUCCESS", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "repaired_failure", "expected_consumer_class": "AGENT_INPUT_AND_EXCEPTION", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "explicit-false-and-omitted", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "empty-failure", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "success-error-words", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "stream-and-nonstream", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "sync-and-async", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "failure-success-failure", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "call-id-preserved", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "diagnostic-text-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "public-entry", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C4", "cohort": "ORIGINAL", "condition": "thresholds-0-1-3", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "observed_failure", "expected_consumer_class": "SUCCESS", "expected_target_class": "SUCCESS_DEFAULT", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "preserved_failure", "expected_consumer_class": "FAILURE", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "ordinary_success", "expected_consumer_class": "SUCCESS", "expected_target_class": "SUCCESS", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "repaired_failure", "expected_consumer_class": "FAILURE", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "explicit-false-and-omitted", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "empty-failure", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "success-error-words", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "stream-and-nonstream", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "sync-and-async", "kind": "EXTRA_CONTROL", "status": "NOT_TESTED"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "failure-success-failure", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "call-id-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "diagnostic-text-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "public-entry", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C5", "cohort": "INDEPENDENT_EXTENSION", "condition": "thresholds-0-1-3", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "observed_failure", "expected_consumer_class": "FAILURE", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "preserved_failure", "expected_consumer_class": "FAILURE", "expected_target_class": "FAILURE", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "ordinary_success", "expected_consumer_class": "SUCCESS", "expected_target_class": "SUCCESS", "kind": "CORE_CONDITION", "status": "EXECUTED"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "explicit-false-and-omitted", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "empty-failure", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "success-error-words", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "stream-and-nonstream", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "sync-and-async", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "failure-success-failure", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "call-id-preserved", "kind": "EXTRA_CONTROL", "status": "NOT_TESTED"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "diagnostic-text-preserved", "kind": "EXTRA_CONTROL", "status": "PASS"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "public-entry", "kind": "EXTRA_CONTROL", "status": "NOT_TESTED"}
+{"case_id": "C6", "cohort": "INDEPENDENT_EXTENSION", "condition": "thresholds-0-1-3", "kind": "EXTRA_CONTROL", "status": "NOT_APPLICABLE"}

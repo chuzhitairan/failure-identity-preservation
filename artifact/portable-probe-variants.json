@@ -1,0 +1,23 @@
+{
+  "status": "PORTABLE_VARIANT_GENERATED",
+  "variants": [
+    {
+      "path_id": "P4-08",
+      "source": "artifact/probes/failure-laundering-incremental/pydantic_agui_outbound_probe.py",
+      "source_sha256": "B7DB88A463D43A2D8DCE3AF0ED41162F37F1E7FC0653BD43BBBE7832F0FAD88A",
+      "variant": "artifact/portable-probes/failure-laundering-incremental/pydantic_agui_outbound_probe.py",
+      "variant_sha256": "2D132DC30CBAC5DBA01BEAB6685E73EE2993E5A39D4EB4C32C15AF75B277BC82",
+      "semantic_change": "NONE",
+      "receipt_only_change": "hash executed installed adapter instead of a workspace-relative checkout"
+    },
+    {
+      "path_id": "P10-02",
+      "source": "artifact/probes/failure-laundering-history-gate/agui_persistence_probe.py",
+      "source_sha256": "AA358FF4D6FC935DF9FA28790DE354A75CFD7ED0F0B275A1B5436D204026AB12",
+      "variant": "artifact/portable-probes/failure-laundering-history-gate/agui_persistence_probe.py",
+      "variant_sha256": "4A82CE0DBC81CEBF19E1190A097A3D2F05D9B0E5A3B5EC7B4D1F77A1A0C1BAAE",
+      "semantic_change": "NONE",
+      "adapter_only_change": "construct the current revision's documented native-id pending-results mapping directly"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+path_id,analysis_role,observation_level,exclusion_reason,idea_stage_evidence_locator,formal_clean_status,formal_clean_locator,formal_clean_receipt_sha256
+P3-06,SUPPLEMENTAL_OUTSIDE_CLOSED_LOOP_DENOMINATOR,CARRIER_LOSS,NO_LOCALLY_EXECUTABLE_DEPENDENT_CONSUMER,../results/failure-laundering-incremental-sample-2026-09-07/raw/P3-06.json,SUPPLEMENTAL_CLEAN_RERUN_PASS,artifact/runs/clean-reproduction-01/paths/P3-06.json,06B4B75B1C1D5908EA0CE21B65E9BF7FC585E9B74FD5B2A6804E386AF4B15170

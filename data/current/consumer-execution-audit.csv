@@ -1,0 +1,32 @@
+path_id,execution_scope,probe,evidence_limit
+P2-01,DOWNSTREAM_EXECUTED,artifact/probes/tool-error-observer-gate/runners/maf_runner.py,FunctionInvocationLayer reaches second provider turn with exception; helper restored to archive
+P2-02,TARGET_ONLY,artifact/probes/failure-laundering-incremental/python_probe.py,Probe catches ToolExecutionException; no middleware or agent loop
+P2-03,TARGET_ONLY,artifact/probes/failure-laundering-incremental/maf_remaining_probe.py,Probe catches terminal-task exception; no agent loop
+P2-04,DOWNSTREAM_EXECUTED,artifact/probes/tool-error-observer-gate/runners/maf_runner.py,FunctionInvocationLayer reaches second provider turn after native tool exception; helper restored
+P2-07,TARGET_ONLY,artifact/probes/failure-laundering-incremental/maf_remaining_probe.py,Parser output exception inspected; no agent loop
+P2-09,UNCONFIRMED,artifact/probes/failure-laundering-incremental/maf_remaining_probe.py,Stream exception observed but registered terminal consumer is not precisely located
+P2-11,TARGET_ONLY,artifact/probes/failure-laundering-incremental/maf_remaining_probe.py,Custom state and context inspected; no workflow router
+P3-02,TARGET_ONLY,artifact/probes/failure-laundering-incremental/go_mcp_probe_test.go,Converter IsError asserted; no MCP client consumer
+P3-03,DOWNSTREAM_EXECUTED,artifact/probes/failure-laundering-history-gate/maf_go_history_gate_test.go,Real auto-call budget branch stops before second provider turn
+P4-01,TARGET_ONLY,artifact/probes/tool-error-observer-gate/runners/pydantic_mcp_census_runner.py,Direct tool invocation and exception capture; no agent retry loop
+P4-02,DOWNSTREAM_EXECUTED,artifact/probes/tool-error-observer-gate/runners/pydantic_runner.py,Agent.run_sync consumes retry or failed tool return and proceeds to scripted final
+P4-08,TARGET_ONLY,artifact/portable-probes/failure-laundering-incremental/pydantic_agui_outbound_probe.py,ToolMessage.error asserted; no AG-UI client or history consumer
+P4-09,UNCONFIRMED,artifact/probes/failure-laundering-history-gate/pydantic_probe.py,Loader and request mapper executed separately with reconstructed input; chain not verified
+P4-10,TARGET_ONLY,artifact/probes/failure-laundering-incremental/pydantic_durable_probe.py,Codec reconstructs exception caught by probe; no durable retry consumer
+P5-01,DOWNSTREAM_EXECUTED,artifact/probes/tool-error-observer-gate/runners/langchain_runner.py,Real ToolNode and StateGraph loop; scripted model branches on message presence not error status
+P5-02,TARGET_ONLY,artifact/probes/failure-laundering-incremental/python_probe.py,Tool.invoke output status inspected; no agent loop
+P5-03,TARGET_ONLY,artifact/probes/failure-laundering-incremental/python_probe.py,ToolNode output inspected; routing predicate computed by probe not framework graph
+P5-04,TARGET_ONLY,artifact/probes/failure-laundering-incremental/python_probe.py,Middleware output inspected; no agent loop
+P5-05,PARTIAL_DOWNSTREAM,artifact/probes/tool-error-observer-gate/runners/langchain_census_runner.py,Real retry middleware executed; subsequent agent loop not executed
+P5-07,TARGET_ONLY,artifact/probes/failure-laundering-incremental/python_probe.py,Anthropic server_tool_result block inspected; ledger target ToolMessage is imprecise; no history consumer
+P6-01,PARTIAL_DOWNSTREAM,artifact/probes/tool-error-observer-gate/runners/crewai_census_runner.py,Real failure policy executed; answer guard and agent loop not executed
+P6-02,PARTIAL_DOWNSTREAM,artifact/probes/failure-laundering-incremental/crewai_failure_probe.py,Real handle_tool_failure executed; answer predicate computed by probe
+P6-03,PARTIAL_DOWNSTREAM,artifact/probes/tool-error-observer-gate/runners/crewai_census_runner.py,Real failure policy executed; answer guard not executed
+P6-04,TARGET_ONLY,artifact/probes/failure-laundering-incremental/crewai_failure_probe.py,ToolFailure construction and detection only; no policy or answer guard
+P7-02,TARGET_ONLY,artifact/probes/tool-error-observer-gate/runners/google_adk_census_runner.py,McpTool result dict inspected; no registered FunctionResponse or callback/history consumer
+P8-01,DOWNSTREAM_EXECUTED,artifact/probes/tool-error-observer-gate/runners/autogen_census_runner.py,AssistantAgent.run and save_state contain failure result and scripted final
+P8-02,TARGET_ONLY,artifact/probes/failure-laundering-incremental/python_probe.py,Workbench terminal ToolResult inspected; no AssistantAgent
+P8-03,TARGET_ONLY,artifact/probes/tool-error-observer-gate/runners/autogen_census_runner.py,McpWorkbench ToolResult inspected; owner assigned by probe; no AssistantAgent
+P8-04,DOWNSTREAM_EXECUTED,artifact/probes/failure-laundering-incremental/python_probe.py,Real runtime and tool_agent_caller_loop consume failure and reach next model turn
+P8-06,DOWNSTREAM_EXECUTED,artifact/probes/failure-laundering-incremental/python_probe.py,AssistantAgent.run returns ToolCallSummaryMessage with failed result
+P10-02,TARGET_ONLY,artifact/portable-probes/failure-laundering-history-gate/agui_persistence_probe.py,Reconciliation writes simulated repository and messages; no Strands continuation

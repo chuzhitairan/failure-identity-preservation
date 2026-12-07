@@ -1,0 +1,19 @@
+{
+  "path_id": "P6-04",
+  "framework": "crewai",
+  "version": "1.15.20",
+  "source_failure": {
+    "kind": "usage_limit_exhaustion",
+    "max_usage_count": 1
+  },
+  "first_output": "ok:first",
+  "boundary_output": {
+    "message": "Tool 'probe_working' has reached its usage limit of 1 times and cannot be used anymore.",
+    "reason": "usage_limit",
+    "code": null,
+    "retryable": false,
+    "details": {}
+  },
+  "detected_failure_reason": "usage_limit",
+  "verdict": "LEGAL_PRESERVATION"
+}

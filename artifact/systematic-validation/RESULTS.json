@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "matrix_bounds": {
+    "mastra_statuses": [
+      "failed",
+      "success",
+      "omitted"
+    ],
+    "mastra_contents": [
+      "empty",
+      "diagnostic",
+      "success_words"
+    ],
+    "mastra_modes_current": [
+      "throw",
+      "return"
+    ],
+    "maf_go_alphabet": [
+      "F",
+      "S"
+    ],
+    "maf_go_max_sequence_length": 4,
+    "maf_go_thresholds": [
+      0,
+      1,
+      3
+    ]
+  },
+  "native_condition_executions": 216,
+  "mastra": {
+    "cells": {
+      "current": 18,
+      "historical": 9,
+      "historical_intervened": 9
+    },
+    "failed_status_cells": {
+      "current": 6,
+      "historical": 3,
+      "historical_intervened": 3
+    },
+    "failed_status_cells_by_mode": {
+      "current": {
+        "throw": 3,
+        "return": 3
+      },
+      "historical": {
+        "throw": 3
+      },
+      "historical_intervened": {
+        "throw": 3
+      }
+    },
+    "all_expected_relations_satisfied": true
+  },
+  "maf_go": {
+    "cells_per_build": 90,
+    "baseline_cells": 90,
+    "intervened_cells": 90,
+    "failed_input_cells": 78,
+    "intervention_changes_consumer_outcome": 39,
+    "intervention_changes_by_threshold": {
+      "0": 26,
+      "1": 12,
+      "3": 1
+    },
+    "failed_inputs_without_final_stop_divergence_by_threshold": {
+      "0": 0,
+      "1": 14,
+      "3": 25
+    },
+    "failed_inputs_without_final_stop_divergence": 39,
+    "all_reference_model_predictions_satisfied": true
+  },
+  "strong_baseline": {
+    "direct_target_status_assertion_detects_affected_status_cells": true,
+    "systematic_increment": "bounded content/configuration coverage and consumer-state sequence coverage, not higher raw detection on the known omissions"
+  },
+  "external_api_calls": 0,
+  "sha256": {
+    "artifact/systematic-validation/raw/maf-go-baseline.log": "4F60C649E42DEAED78479712C5261F1064F32365B3173FA4B5B47213F18467E9",
+    "artifact/systematic-validation/raw/maf-go-intervened.log": "EAC19C673485CBE87435EF201BD6485550C6B06C3B92C79AFB9E935E99DCC22D",
+    "artifact/systematic-validation/raw/mastra-current.json": "9BFA25F14B41C2CE3E3ED05B47BDF2AC92590900F88516D5F872F469EFA02CB9",
+    "artifact/systematic-validation/raw/mastra-historical-intervened.json": "135BBC370E44FE1954E72276625FEAB981FD6D86019AF13290D284F5CCC45074",
+    "artifact/systematic-validation/raw/mastra-historical.json": "1A66061D566F3A51780A8701535C539AC07E024E9B683250D82C55BC69DE9623"
+  }
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "unit": "S1",
+    "path": "sources/llama/llama-index-core/llama_index/core/tools/types.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-core/llama_index/core/tools/types.py",
+    "locator": "ToolOutput / AsyncBaseTool",
+    "sha256": "c21b951230490202009b5760eb7fa23424a946abb4b8742c10b3dafa499beadf",
+    "git_blob": "fdb91922bbdcc17c9e9c52e07bb02bda2c08afbe"
+  },
+  {
+    "unit": "S1",
+    "path": "sources/llama/llama-index-core/llama_index/core/tools/function_tool.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-core/llama_index/core/tools/function_tool.py",
+    "locator": "class FunctionTool; callback docs; call / acall",
+    "sha256": "a41e33f3812bda6820a4568b74d74842ae3556ca59ce060c81fd609be51fac97",
+    "git_blob": "b0dca5926b2ddd3d608ab069f2ab44ccf0f961fc"
+  },
+  {
+    "unit": "S1",
+    "path": "sources/llama/llama-index-core/llama_index/core/tools/calling.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-core/llama_index/core/tools/calling.py",
+    "locator": "call_tool / acall_tool",
+    "sha256": "68776e36e8dc4a4ddf6b4bb190fa65f9b703b816f2a9a142073ce4de62483e30",
+    "git_blob": "d6dd79e0d984a2e05f6bd5f792d13b45b195f35d"
+  },
+  {
+    "unit": "S1",
+    "path": "sources/llama/llama-index-core/llama_index/core/llms/function_calling.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-core/llama_index/core/llms/function_calling.py",
+    "locator": "predict_and_call / apredict_and_call",
+    "sha256": "51c1801b74f2da23cfbf2b4049811f3b55a6e72617aaf8b94674a3f275da86a1",
+    "git_blob": "7d9ec6c0dba089ea700c34c4deb22d35879dec02"
+  },
+  {
+    "unit": "S1",
+    "path": "sources/llama/llama-index-core/llama_index/core/agent/workflow/base_agent.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-core/llama_index/core/agent/workflow/base_agent.py",
+    "locator": "aggregate_tool_results",
+    "sha256": "99a704200628ca06f110beee22ce50da3cb1640bd406afa29806da6cf5d11cb7",
+    "git_blob": "015d964e49549f8fd33e1d0b311ac6fdbc333947"
+  },
+  {
+    "unit": "S1",
+    "path": "sources/llama/docs/src/content/docs/framework/module_guides/deploying/agents/tools.md",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/docs/src/content/docs/framework/module_guides/deploying/agents/tools.md",
+    "locator": "FunctionTool / Return Direct",
+    "sha256": "4bea6015de40566d56dbb023bf5ed8475505bed2a0fdc5c3e3eee4a6406fc030",
+    "git_blob": "87e4ff382aeea32e114331a82b9ab966522568ef"
+  },
+  {
+    "unit": "S1",
+    "path": "sources/llama/llama-index-core/tests/tools/test_base.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-core/tests/tools/test_base.py",
+    "locator": "full file",
+    "sha256": "470b7686dd169948f51194864782e9ec927e58bebe7e437fa180a2542383e3b4",
+    "git_blob": "a27e55cc622d38536a6085a9add423651f19e603"
+  },
+  {
+    "unit": "S1",
+    "path": "sources/llama/llama-index-core/tests/tools/test_calling.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-core/tests/tools/test_calling.py",
+    "locator": "full file",
+    "sha256": "97abff8a30f8ecd00f46e21ed3b8a27740b0fdf66804e915127109ec98255431",
+    "git_blob": "00978c7c9871ad6c1135f735e2c03eb621890df7"
+  },
+  {
+    "unit": "S2",
+    "path": "sources/llama/llama-index-integrations/tools/llama-index-tools-mcp/llama_index/tools/mcp/base.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-integrations/tools/llama-index-tools-mcp/llama_index/tools/mcp/base.py",
+    "locator": "_create_tool_fn / to_tool_list_async",
+    "sha256": "d2dbca1304abc17b837b0db1e2a2bb057086036888d86303eba90b5e4019fbc3",
+    "git_blob": "08b994ad55547acebc5249c444bb9c24d924c54f"
+  },
+  {
+    "unit": "S2",
+    "path": "sources/llama/llama-index-integrations/tools/llama-index-tools-mcp/llama_index/tools/mcp/client.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-integrations/tools/llama-index-tools-mcp/llama_index/tools/mcp/client.py",
+    "locator": "BasicMCPClient.call_tool",
+    "sha256": "597b5ff3f9b753b582d0ff712fa89a309b91f12af72ccf552866fef31bfd1d45",
+    "git_blob": "286118f1fe754ffa28e8a8259af11d09fc7abb44"
+  },
+  {
+    "unit": "S2",
+    "path": "sources/llama/llama-index-integrations/tools/llama-index-tools-mcp/README.md",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-integrations/tools/llama-index-tools-mcp/README.md",
+    "locator": "Usage / MCP Client Usage",
+    "sha256": "14bc0b5c50329a1ff235db814dd9d0c542b7f0d9102c5760aef4a60f721be13e",
+    "git_blob": "fb749af3b4434fde1d9084da9dae63eb0661660e"
+  },
+  {
+    "unit": "S2",
+    "path": "sources/llama/llama-index-integrations/tools/llama-index-tools-mcp/tests/test_tools_mcp.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-integrations/tools/llama-index-tools-mcp/tests/test_tools_mcp.py",
+    "locator": "full file",
+    "sha256": "9f2eda8a8bfcbf01bf664199cc7c7d12b6c295ffb3863d756a32a2d7684e9f87",
+    "git_blob": "aaa48f135c95b78ef3e18c1e68833dff60f54293"
+  },
+  {
+    "unit": "S2",
+    "path": "sources/llama/llama-index-integrations/tools/llama-index-tools-mcp/tests/server.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-integrations/tools/llama-index-tools-mcp/tests/server.py",
+    "locator": "tool fixtures",
+    "sha256": "efb3444026496a010126b17af56927341312539558a570b497dc2f21641c9070",
+    "git_blob": "26d01d772dfa926d45947733e9e5d7c5ec3632a2"
+  },
+  {
+    "unit": "S2",
+    "path": "sources/llama/llama-index-integrations/tools/llama-index-tools-mcp/tests/test_client.py",
+    "revision": "d2ac544a27c73d2a68e9c57efec4b2ac0ef99892",
+    "source_url": "https://github.com/run-llama/llama_index/blob/d2ac544a27c73d2a68e9c57efec4b2ac0ef99892/llama-index-integrations/tools/llama-index-tools-mcp/tests/test_client.py",
+    "locator": "full file",
+    "sha256": "3672b90d838d7f55d54bce80bf14fe9118ee08da95c98037798d75052f19540d",
+    "git_blob": "432d0246908dbb18d380b34d95f366f20607f61a"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/maf/python/packages/core/agent_framework/_types.py",
+    "revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+    "source_url": "https://github.com/microsoft/agent-framework/blob/2c49f50cf08ebb6c1687146336f039051f159333/python/packages/core/agent_framework/_types.py",
+    "locator": "Content.from_function_result",
+    "sha256": "a92b738b01d53228ea3a54d9a0d428fdd7be2fc0e26f5ca389c98cac6ea8d544",
+    "git_blob": "e4fadb00a37f917c2ab13cff896fc027e4e2da56"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/maf/python/packages/ag-ui/agent_framework_ag_ui/_message_adapters.py",
+    "revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+    "source_url": "https://github.com/microsoft/agent-framework/blob/2c49f50cf08ebb6c1687146336f039051f159333/python/packages/ag-ui/agent_framework_ag_ui/_message_adapters.py",
+    "locator": "normalize_agui_input_messages / both conversions",
+    "sha256": "a975ff8c799581aae2e3393bd5a34e91b9cab74d9bf52cfabff0c6d19645408d",
+    "git_blob": "48e2f45e3500aeb3c00fafa72b213fe27ce04f3f"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/maf/python/packages/ag-ui/agent_framework_ag_ui/_client.py",
+    "revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+    "source_url": "https://github.com/microsoft/agent-framework/blob/2c49f50cf08ebb6c1687146336f039051f159333/python/packages/ag-ui/agent_framework_ag_ui/_client.py",
+    "locator": "_convert_messages_to_agui_format and its call sites",
+    "sha256": "2c5cc1b771fc241b9da1064e375ec954c582aecfa842a970b7e560dbca4eaf7c",
+    "git_blob": "f7edb4582773ccb42850db094a649409802d7625"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/maf/python/packages/ag-ui/agent_framework_ag_ui/_agent_run.py",
+    "revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+    "source_url": "https://github.com/microsoft/agent-framework/blob/2c49f50cf08ebb6c1687146336f039051f159333/python/packages/ag-ui/agent_framework_ag_ui/_agent_run.py",
+    "locator": "normalize_agui_input_messages and agent.run call sites",
+    "sha256": "a0c1c22bb6468a78d320b724a176679e2dd5b85083835dfc7323cd5b18f36a03",
+    "git_blob": "f577cab705bba6db85ae649674d25f1c72d44d17"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/maf/python/packages/ag-ui/README.md",
+    "revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+    "source_url": "https://github.com/microsoft/agent-framework/blob/2c49f50cf08ebb6c1687146336f039051f159333/python/packages/ag-ui/README.md",
+    "locator": "client/server setup and conversation history",
+    "sha256": "c21e5f78e074a25da1168a6576dbb85643ebde93ee20b1e71195c6c785c850a8",
+    "git_blob": "7b93c64a5c67926b10b24d555b97b31f3b747dc3"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/maf/python/packages/ag-ui/tests/ag_ui/test_message_adapters.py",
+    "revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+    "source_url": "https://github.com/microsoft/agent-framework/blob/2c49f50cf08ebb6c1687146336f039051f159333/python/packages/ag-ui/tests/ag_ui/test_message_adapters.py",
+    "locator": "full file",
+    "sha256": "dd9dc8cda031db3a250c74c12179e5e4bb9c444be199d20e45d2b70589e08b13",
+    "git_blob": "1749cafe7244bad95581c81dc747ceff3f2866fc"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/maf/python/packages/ag-ui/tests/ag_ui/test_http_round_trip.py",
+    "revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+    "source_url": "https://github.com/microsoft/agent-framework/blob/2c49f50cf08ebb6c1687146336f039051f159333/python/packages/ag-ui/tests/ag_ui/test_http_round_trip.py",
+    "locator": "full file",
+    "sha256": "1bdcc6b7a137fa3d8bf6bd90184376d2f9b53972d94544df492985a9885b8d52",
+    "git_blob": "115bb46b5d6560d549a0b2ebe1c08d4e100b2851"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/maf/python/packages/bedrock/agent_framework_bedrock/_chat_client.py",
+    "revision": "2c49f50cf08ebb6c1687146336f039051f159333",
+    "source_url": "https://github.com/microsoft/agent-framework/blob/2c49f50cf08ebb6c1687146336f039051f159333/python/packages/bedrock/agent_framework_bedrock/_chat_client.py",
+    "locator": "toolResult.status and content.exception",
+    "sha256": "6c0b6365036f7881d2295bcb124eafaddcf08f99e4a7a32d12194913c45519c7",
+    "git_blob": "c38b813fdae85687b02e855a2daedaafcd4c23b2"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/agui/sdks/typescript/packages/core/src/types.ts",
+    "revision": "54c155826620892610d6f9cc0d697d0c6f70ae7c",
+    "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/54c155826620892610d6f9cc0d697d0c6f70ae7c/sdks/typescript/packages/core/src/types.ts",
+    "locator": "ToolMessageSchema",
+    "sha256": "454d1638a94cf35d17b2322f29b7211641dd0df38f986069858956a27da159ef",
+    "git_blob": "3a830db6ca2dad4771dc73d3a507f21086abd8d4"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/agui/docs/concepts/messages.mdx",
+    "revision": "54c155826620892610d6f9cc0d697d0c6f70ae7c",
+    "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/54c155826620892610d6f9cc0d697d0c6f70ae7c/docs/concepts/messages.mdx",
+    "locator": "Tool Messages",
+    "sha256": "d231e06c97f6123bf74a2ad5866d8beb2c2be4687bc502c0f48a2ec345d33fb3",
+    "git_blob": "f5430529eee1b16adfcd10fd947025789a622de1"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/agui/docs/sdk/python/core/types.mdx",
+    "revision": "54c155826620892610d6f9cc0d697d0c6f70ae7c",
+    "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/54c155826620892610d6f9cc0d697d0c6f70ae7c/docs/sdk/python/core/types.mdx",
+    "locator": "ToolMessage",
+    "sha256": "8488e031cf9fc2573ab7150f11763187bb912670d6e802040b9c448b9e6ca92a",
+    "git_blob": "5d7f8c1e190b0230d493476cb9dfd435cca7f535"
+  },
+  {
+    "unit": "S3",
+    "path": "sources/agui/docs/sdk/js/core/types.mdx",
+    "revision": "54c155826620892610d6f9cc0d697d0c6f70ae7c",
+    "source_url": "https://github.com/ag-ui-protocol/ag-ui/blob/54c155826620892610d6f9cc0d697d0c6f70ae7c/docs/sdk/js/core/types.mdx",
+    "locator": "ToolMessage",
+    "sha256": "dc72b9d06d8a24a4b9d6fda25372a1f6d67cb7c3a1e78b553706c0410ea1d062",
+    "git_blob": "20b1b0fa66b4915248be09b8604248b0b57cfb8d"
+  }
+]

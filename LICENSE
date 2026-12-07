@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Tairan Dan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+THIRD-PARTY MATERIALS NOTICE
+-------------------------------------------------------------------------------
+
+The MIT License above applies to all author-created scripts, probes, patches,
+datasets, figures, validation code, and documentation in this artifact.
+
+This repository also archives pinned excerpts, issue/PR snapshots, and
+third-party open-source files for reproducibility and static contract review
+(for example under `research-extension/contract-guided-checks/human-review-v1/`,
+`research-extension/contract-guided-checks/human-review-v2/sources/`,
+`artifact/contract-audit-20260916/`, and `artifact/environments/`). Those
+third-party materials remain governed by their respective upstream open-source
+licenses (retained alongside the archived snapshots where applicable, including
+MIT and Apache-2.0 upstream licenses).
